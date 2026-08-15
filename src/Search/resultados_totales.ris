@@ -1,0 +1,1205 @@
+TY  - JOUR
+TI  - Virtual Human: A Comprehensive Survey on Academic and Applications
+AU  - Lipeng Cui
+AU  - Jiarui Liu
+PY  - 2023
+JO  - IEEE Access
+DO  - https://doi.org/10.1109/access.2023.3329573
+AB  - As a creative method for virtual human individuals based on multiple fusion technologies such as artificial intelligence, computer graphics, and speech synthesis, virtual human technology has developed rapidly since its birth, and continuous discussions and studies have been conducted in both academia and industry. Starting from the film and television industries, the cross-disciplinary application of virtual human has been continuously recognized and applied in fields such as media, games, and finance. Although virtual human has achieved sufficient development and innovation, it faces many challenges such as emotion recognition, privacy, and security, as well as the uncanny valley effect. This article starts with the development history of virtual human and analyzes the current academic research status and application scenarios in combination with the characteristics, technical architecture, and application of virtual human technology. At the same time, this article sorts out seven mainstream application scenarios of virtual human and analyzes their main advantages and possible future challenges. This article provides a valuable reference for subsequent related research by exploring development trends, application fields, and future research trends in virtual human.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - A Novel Speech to Mouth Articulation System for Realistic Humanoid Robots
+AU  - Carl Strathearn
+AU  - Minhua Ma
+PY  - 2021
+JO  - Journal of Intelligent & Robotic Systems
+DO  - https://doi.org/10.1007/s10846-021-01332-2
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Construction of the Virtual Embodiment Questionnaire (VEQ)
+AU  - Daniel Roth
+AU  - Marc Erich Latoschik
+PY  - 2020
+JO  - IEEE Transactions on Visualization and Computer Graphics
+DO  - https://doi.org/10.1109/tvcg.2020.3023603
+AB  - User embodiment is important for many virtual reality (VR) applications, for example, in the context of social interaction, therapy, training, or entertainment. However, there is no data-driven and validated instrument to empirically measure the perceptual aspects of embodiment, necessary to reliably evaluate this important phenomenon. To provide a method to assess components of virtual embodiment in a reliable and consistent fashion, we constructed a Virtual Embodiment Questionnaire (VEQ). We reviewed previous literature to identify applicable constructs and questionnaire items, and performed a confirmatory factor analysis (CFA) on the data from three experiments ( N=196). The analysis confirmed three factors: (1) ownership of a virtual body, (2) agency over a virtual body, and (3) the perceived change in the body schema. A fourth study ( N=22) was conducted to confirm the reliability and validity of the scale, by investigating the impacts of latency and latency jitter present in the simulation. We present the proposed scale and study results and discuss resulting implications.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - GPT-4o System Card
+AU  - OpenAI
+AU  - :
+AU  - A. M. Hurst
+AU  - Adam Lerer
+AU  - Adam P. Goucher
+AU  - Adam Perelman
+AU  - Aditya Ramesh
+AU  - Aidan Clark
+AU  - AJ Ostrow
+AU  - Akila Welihinda
+AU  - Alan Hayes
+AU  - Alec Radford
+AU  - Aleksander Mądry
+AU  - Alex Baker-Whitcomb
+AU  - Alex Beutel
+AU  - Alex Borzunov
+AU  - Alex Carney
+AU  - Chow, Alex
+AU  - Alex Kirillov
+AU  - Alex Nichol
+AU  - Alex Paino
+AU  - Alex Renzin
+AU  - Alex Tachard Passos
+AU  - Alexander M. Kirillov
+AU  - Alexi Christakis
+AU  - Alexis Conneau
+AU  - Ali Reza Kamali
+AU  - Allan Jabri
+AU  - Allison Moyer
+AU  - Allison Tam
+AU  - Amadou Crookes
+AU  - Amin Tootoochian
+AU  - Amin Tootoonchian
+AU  - Ananya Kumar
+AU  - Andrea Vallone
+AU  - Andrej Karpathy
+AU  - Andrew Braunstein
+AU  - A Mc Cann
+AU  - Andrew Codispoti
+AU  - Andrew Galu
+AU  - Andrew Kondrich
+AU  - Andrew Tulloch
+AU  - Mishchenko, Andrey
+AU  - Baek, Angela
+AU  - Angela Jiang
+AU  - Antoine Pelisse
+AU  - Antonia Woodford
+AU  - Anuj Gosalia
+AU  - Dhar, Arka
+AU  - Ashley Pantuliano
+AU  - Nayak, Avi
+AU  - Avital Oliver
+AU  - Barret Zoph
+AU  - Behrooz Ghorbani
+AU  - Ben Leimberger
+AU  - Ben Rossen
+AU  - Ben Sokolowsky
+AU  - Ben Wang
+AU  - Benjamin Zweig
+AU  - Hoover, Beth
+AU  - Blake Samic
+AU  - Bob McGrew
+AU  - Bobby Spero
+AU  - Bogo Giertler
+AU  - Bowen Cheng
+AU  - Brad Lightcap
+AU  - Brandon Walkin
+AU  - B. Quinn
+AU  - Brian Guarraci
+AU  - Brian Hsu
+AU  - Bright Kellogg
+AU  - Brydon Eastman
+AU  - Camillo Lugaresi
+AU  - Carroll L. Wainwright
+AU  - Cary Bassin
+AU  - Hudson, Cary
+AU  - Casey Chu
+AU  - Nelson, Chad
+AU  - Chak Li
+AU  - Chan Jun Shern
+AU  - Channing Conger
+AU  - Charlotte Barette
+AU  - Chelsea Voss
+AU  - Chen Ding
+AU  - Chang Lu
+AU  - Chong Zhang
+AU  - Beaumont, Chris
+AU  - Chris Hallacy
+AU  - Christopher Koch
+AU  - Gibson, Christian
+AU  - Christina Kim
+AU  - Choi, Christine
+AU  - Christine McLeavey
+AU  - Christopher Hesse
+AU  - C. Fischer
+AU  - Clemens Winter
+AU  - Coley Czarnecki
+AU  - C. Jarvis
+AU  - Colin Wei
+AU  - Constantin Koumouzelis
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2410.21276
+AB  - GPT-4o is an autoregressive omni model that accepts as input any combination of text, audio, image, and video, and generates any combination of text, audio, and image outputs. It's trained end-to-end across text, vision, and audio, meaning all inputs and outputs are processed by the same neural network. GPT-4o can respond to audio inputs in as little as 232 milliseconds, with an average of 320 milliseconds, which is similar to human response time in conversation. It matches GPT-4 Turbo performance on text in English and code, with significant improvement on text in non-English languages, while also being much faster and 50\% cheaper in the API. GPT-4o is especially better at vision and audio understanding compared to existing models. In line with our commitment to building AI safely and consistent with our voluntary commitments to the White House, we are sharing the GPT-4o System Card, which includes our Preparedness Framework evaluations. In this System Card, we provide a detailed look at GPT-4o's capabilities, limitations, and safety evaluations across multiple categories, focusing on speech-to-speech while also evaluating text and image capabilities, and measures we've implemented to ensure the model is safe and aligned. We also include third-party assessments on dangerous capabilities, as well as discussion of potential societal impacts of GPT-4o's text and vision capabilities.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Flamingo: a Visual Language Model for Few-Shot Learning
+AU  - Jean-Baptiste Alayrac
+AU  - Jeff Donahue
+AU  - Pauline Luc
+AU  - Antoine Miech
+AU  - Iain Barr
+AU  - Yana Hasson
+AU  - Karel Lenc
+AU  - Arthur Mensch
+AU  - Katie Millican
+AU  - Malcolm Reynolds
+AU  - Roman Ring
+AU  - Eliza Rutherford
+AU  - Serkan Cabi
+AU  - Tengda Han
+AU  - Zhitao Gong
+AU  - Sina Samangooei
+AU  - Marianne Monteiro
+AU  - Jacob Menick
+AU  - Sebastian Borgeaud
+AU  - Andrew Brock
+AU  - Aida Nematzadeh
+AU  - Sahand Sharifzadeh
+AU  - Mikołaj Bińkowski
+AU  - Ricardo Barreira
+AU  - Oriol Vinyals
+AU  - Andrew Zisserman
+AU  - Karen Simonyan
+PY  - 2022
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2204.14198
+AB  - Building models that can be rapidly adapted to novel tasks using only a handful of annotated examples is an open challenge for multimodal machine learning research. We introduce Flamingo, a family of Visual Language Models (VLM) with this ability. We propose key architectural innovations to: (i) bridge powerful pretrained vision-only and language-only models, (ii) handle sequences of arbitrarily interleaved visual and textual data, and (iii) seamlessly ingest images or videos as inputs. Thanks to their flexibility, Flamingo models can be trained on large-scale multimodal web corpora containing arbitrarily interleaved text and images, which is key to endow them with in-context few-shot learning capabilities. We perform a thorough evaluation of our models, exploring and measuring their ability to rapidly adapt to a variety of image and video tasks. These include open-ended tasks such as visual question-answering, where the model is prompted with a question which it has to answer; captioning tasks, which evaluate the ability to describe a scene or an event; and close-ended tasks such as multiple-choice visual question-answering. For tasks lying anywhere on this spectrum, a single Flamingo model can achieve a new state of the art with few-shot learning, simply by prompting the model with task-specific examples. On numerous benchmarks, Flamingo outperforms models fine-tuned on thousands of times more task-specific data.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Deepfake detection using deep learning methods: A systematic and comprehensive review
+AU  - Arash Heidari
+AU  - Nima Jafari Navimipour
+AU  - Hasan Dağ
+AU  - Mehmet Ünal
+PY  - 2023
+JO  - Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery
+DO  - https://doi.org/10.1002/widm.1520
+AB  - Abstract Deep Learning (DL) has been effectively utilized in various complicated challenges in healthcare, industry, and academia for various purposes, including thyroid diagnosis, lung nodule recognition, computer vision, large data analytics, and human‐level control. Nevertheless, developments in digital technology have been used to produce software that poses a threat to democracy, national security, and confidentiality. Deepfake is one of those DL‐powered apps that has lately surfaced. So, deepfake systems can create fake images primarily by replacement of scenes or images, movies, and sounds that humans cannot tell apart from real ones. Various technologies have brought the capacity to change a synthetic speech, image, or video to our fingers. Furthermore, video and image frauds are now so convincing that it is hard to distinguish between false and authentic content with the naked eye. It might result in various issues and ranging from deceiving public opinion to using doctored evidence in a court. For such considerations, it is critical to have technologies that can assist us in discerning reality. This study gives a complete assessment of the literature on deepfake detection strategies using DL‐based algorithms. We categorize deepfake detection methods in this work based on their applications, which include video detection, image detection, audio detection, and hybrid multimedia detection. The objective of this paper is to give the reader a better knowledge of (1) how deepfakes are generated and identified, (2) the latest developments and breakthroughs in this realm, (3) weaknesses of existing security methods, and (4) areas requiring more investigation and consideration. The results suggest that the Conventional Neural Networks (CNN) methodology is the most often employed DL method in publications. According to research, the majority of the articles are on the subject of video deepfake detection. The majority of the articles focused on enhancing only one parameter, with the accuracy parameter receiving the most attention. This article is categorized under: Technologies &gt; Machine Learning Algorithmic Development &gt; Multimedia Application Areas &gt; Science and Technology
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Religion and Artificial Intelligence
+AU  - Beth Singler
+PY  - 2024
+DO  - https://doi.org/10.4324/9781003256113
+AB  - International Society for Science & Religion's 2025 Book Prize recipient, in the category of books for professionals and educators Artificial intelligence (AI) is rarely out of the news or the public imagination. Images of red-eyed Terminators illustrate press accounts of incremental advances in medical diagnosis, facial recognition, natural language processing, and robotics. Such advances are transforming society through measurable impacts on people’s decisions and opportunities. Religion and Artificial Intelligence: An Introduction explores an emerging field with a religious studies approach, drawing on cultural and digital anthropological methods to demonstrate the entanglements of religion and AI, our imaginaries of these objects and our ideas about their utopian or dystopian futures. It addresses key topics, including the following: What AI is and is not. How religions are reacting to AI with examples of rejection, adoption, and adaptation. How established religions understand creation and place human-like AI within that. How overtly secular and even ‘new atheist’ groups understand AI as a tool for liberation from human evolution and religion. Religious visions of superintelligent AI. This engaging book is essential for anyone considering the relationship between religion, science and technology, and interested in the questions raised by transhumanism, posthumanism, and new religious movements. The Open Access version of this book, available at https://www.taylorfrancis.com, has been made available under A creative Commons Attribution-Non Commercial-No Derivatives (CC-BY-NC-ND) 4.0 license.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Voice-Cloning Artificial-Intelligence Speakers Can Also Mimic Human-Specific Vocal Expression
+AU  - Wenjun Chen
+AU  - Xiaoming Jiang
+PY  - 2023
+JO  - Preprints.org
+DO  - https://doi.org/10.20944/preprints202312.0807.v1
+AB  - This study investigated the capability of vocal-identity-cloning Artificial Intelligence (AI) to encode human-specific confident, doubtful, and neutral-intending emotive states. Linear mixed-effects models and machine learning classification with eXtreme Gradient Boosting were employed to examine the underlying acoustic signatures from 2,700 audio clips, comprising of sentences spoken by human speakers and two sets of equivalences (AI-Geography/AI-Trivia, based on the trained text) generated by voice-cloning models designed to clone human speakers&amp;rsquo; identities. Compared with neutral-intending voice, human speakers lengthened their vocal tract, raised the fundamental frequency, and increased Chroma constant-Q transform when they intended to be confident; An opposite pattern was shown when they intended to be doubtful. The two sets of AI sounds displayed a similar pattern to human speech, suggesting a shared mechanism for encoding vocal expression across sources. The 1,000 times training-testing classification models reported an in-group advantage for AI sources. The algorithms, trained on AI-Geography/AI-Trivia, resulted in higher accuracies when tested within these AI sources than when tested on human audio. All between-source classifications reported above-chance-level (1/3) accuracies. These findings highlighted that voice-cloning AI, the widely used conversational agent, can learn and generate human-specific vocally-expressed confidence.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Artificial sounds following biological rules: A novel approach for non-verbal communication in HRI
+AU  - Beáta Korcsok
+AU  - Tamás Faragó
+AU  - Bence Ferdinandy
+AU  - Ádám Miklósi
+AU  - Péter Köröndi
+AU  - Márta Gácsi
+PY  - 2020
+JO  - Scientific Reports
+DO  - https://doi.org/10.1038/s41598-020-63504-8
+AB  - Emotionally expressive non-verbal vocalizations can play a major role in human-robot interactions. Humans can assess the intensity and emotional valence of animal vocalizations based on simple acoustic features such as call length and fundamental frequency. These simple encoding rules are suggested to be general across terrestrial vertebrates. To test the degree of this generalizability, our aim was to synthesize a set of artificial sounds by systematically changing the call length and fundamental frequency, and examine how emotional valence and intensity is attributed to them by humans. Based on sine wave sounds, we generated sound samples in seven categories by increasing complexity via incorporating different characteristics of animal vocalizations. We used an online questionnaire to measure the perceived emotional valence and intensity of the sounds in a two-dimensional model of emotions. The results show that sounds with low fundamental frequency and shorter call lengths were considered to have a more positive valence, and samples with high fundamental frequency were rated as more intense across all categories, regardless of the sound complexity. We conclude that applying the basic rules of vocal emotion encoding can be a good starting point for the development of novel non-verbal vocalizations for artificial agents.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - User Representations in Human-Computer Interaction
+AU  - Sofía Seinfeld
+AU  - Tiare Feuchtner
+AU  - Antonella Maselli
+AU  - Jörg Müller
+PY  - 2020
+JO  - Human-Computer Interaction
+DO  - https://doi.org/10.1080/07370024.2020.1724790
+AB  - Cursors, avatars, virtual hands or tools, and other rendered graphical objects, enable users to interact with computers such as PCs, game consoles or virtual reality systems. We analyze the role of these various objects from a user perspective under the unifying concept of “User Representations”. These representations are virtual objects that artificially extend the users’ physical bodies, enabling them to manipulate the virtual environment by performing motor actions that are continuously mapped to their User Representations. In this paper, we identify a set of concepts that are relevant for different User Representations, and provide a multidisciplinary review of the multisensory and cognitive factors underlying the control and subjective experience of User Representations. These concepts include visual appearance, multimodal feedback, sense of agency, input methods, peripersonal space, visual perspective, and body ownership. We further suggest a research agenda for these concepts, which can lead the human-computer interaction community towards a wider perspective of how users perceive and interact through their User Representations.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Synaesthesia: An exploration of machine learning image synthesis for soundscape audio visualisation
+AU  - Stacey Willcox
+PY  - 2020
+DO  - https://doi.org/10.26686/wgtn.20409282
+AB  - &lt;p&gt;&lt;b&gt;Within soundscape research, audio visualisations are generally targeted towards scientific audiences and not produced with artistic intentions. Machine learning is utilised in this field to increase efficiency when dealing with large amounts of data, recognizing patterns, and classifying audio. Although machine learning is effective for these purposes, it also offers image synthesis capabilities which have not been taken advantage of in current audio visualisation production. This research aims to answer the question, ‘How might machine learning image synthesis be used to visualise soundscape audio?’.&lt;/b&gt;&lt;/p&gt; &lt;p&gt;Through an iterative design process, a design pipeline was developed to generate visualisations of audio using Pix2Pix (Isola, et al., 2016), a conditional adversarial neural network. Through a process of extracting audio features, converting these into simple grid images and feeding them into a trained machine learning model, a new visual interpretation of the audio can be experienced in the form of images and videos. The video design outputs communicate visual change of audio through the interrelated transformation of colour, shape, detail, and size of flower-like figures. These outputs aim to bring attention to the value of soundscapes through visually demonstrating their unique qualities. The method developed has not been previously documented according to the available literature and marks an exciting exploration of the new application of machine learning image-to-image translation as a creative tool for audio visualisation.&lt;/p&gt;
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Model-based synthesis of visual speech movements from 3D video
+AU  - James D. Edge
+AU  - Adrian Hilton
+AU  - Philip J. B. Jackson
+PY  - 2009
+DO  - https://doi.org/10.1145/1599301.1599309
+AB  - We describe a method for the synthesis of visual speech movements using a hybrid unit selection/model-based approach. Speech lip movements are captured using a 3D stereo face capture system and split up into phonetic units. A dynamic parameterisation of this data is constructed which maintains the relationship between lip shapes and velocities; within this parameterisation a model of how lips move is built and is used in the animation of visual speech movements from speech audio input. The mapping from audio parameters to lip movements is disambiguated by selecting only the most similar stored phonetic units to the target utterance during synthesis. By combining properties of model-based synthesis (e.g., HMMs, neural nets) with unit selection we improve the quality of our speech synthesis.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Computational charisma—A brick by brick blueprint for building charismatic artificial intelligence
+AU  - Björn W. Schuller
+AU  - Shahin Amiriparian
+AU  - Anton Batliner
+AU  - Alexander Gebhard
+AU  - Maurice Gerczuk
+AU  - Vincent Karas
+AU  - Alexander Kathan
+AU  - Lennart Seizer
+AU  - Johanna Löchner
+PY  - 2023
+JO  - Frontiers in Computer Science
+DO  - https://doi.org/10.3389/fcomp.2023.1135201
+AB  - Charisma is considered as one's ability to attract and potentially influence others. Clearly, there can be considerable interest from an artificial intelligence's (AI) perspective to provide it with such skill. Beyond, a plethora of use cases opens up for computational measurement of human charisma, such as for tutoring humans in the acquisition of charisma, mediating human-to-human conversation, or identifying charismatic individuals in big social data. While charisma is a subject of research in its own right, a number of models exist that base it on various “pillars,” that is, dimensions, often following the idea that charisma is given if someone could and would help others. Examples of such pillars, therefore, include influence (could help) and affability (would help) in scientific studies, or power (could help), presence, and warmth (both would help) as a popular concept. Modeling high levels in these dimensions, i. e., high influence and high affability, or high power, presence, and warmth for charismatic AI of the future, e. g., for humanoid robots or virtual agents, seems accomplishable. Beyond, also automatic measurement appears quite feasible with the recent advances in the related fields of Affective Computing and Social Signal Processing. Here, we therefore present a brick by brick blueprint for building machines that can appear charismatic, but also analyse the charisma of others. We first approach the topic very broadly and discuss how the foundation of charisma is defined from a psychological perspective. Throughout the manuscript, the building blocks (bricks) then become more specific and provide concrete groundwork for capturing charisma through artificial intelligence (AI). Following the introduction of the concept of charisma, we switch to charisma in spoken language as an exemplary modality that is essential for human-human and human-computer conversations. The computational perspective then deals with the recognition and generation of charismatic behavior by AI. This includes an overview of the state of play in the field and the aforementioned blueprint. We then list exemplary use cases of computational charismatic skills. The building blocks of application domains and ethics conclude the article.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Talking Faces: Audio-to-Video Face Generation
+AU  - Yuxin Wang
+AU  - Linsen Song
+AU  - Wayne Wu
+AU  - Chen Qian
+AU  - Ran He
+AU  - Chen Change Loy
+PY  - 2022
+JO  - Advances in computer vision and pattern recognition
+DO  - https://doi.org/10.1007/978-3-030-87664-7_8
+AB  - Abstract Talking face generation aims at synthesizing coherent and realistic face sequences given an input speech. The task enjoys a wide spectrum of downstream applications, such as teleconferencing, movie dubbing, and virtual assistant. The emergence of deep learning and cross-modality research has led to many interesting works that address talking face generation. Despite great research efforts in talking face generation, the problem remains challenging due to the need for fine-grained control of face components and the generalization to arbitrary sentences. In this chapter, we first discuss the definition and underlying challenges of the problem. Then, we present an overview of recent progress in talking face generation. In addition, we introduce some widely used datasets and performance metrics. Finally, we discuss open questions, potential future directions, and ethical considerations in this task.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Machine Learning-Based Expression Generation Technology for Virtual Characters in Film and Television Art
+AU  - Yi Zhang
+AU  - Junting Qian
+PY  - 2025
+JO  - International Journal of Computational Intelligence Systems
+DO  - https://doi.org/10.1007/s44196-025-00952-y
+AB  - Facial expression generation played an essential role in virtual avatars, television, film art, and human–computer interaction. The existing synthesis model faces difficulties due to poor generalization, unnatural distortion, identity inconsistency, and weak lip synchronization with audio. In addition, conventional approaches fail to balance expression fidelity, real-time synthesis, and identity preservation. The research difficulties are addressed by introducing the Machine Learning-based Expression Generation Model to improve the expression generation accuracy. The ML-EGM model uses spatial and temporal features to generate expression by integrating generative adversarial networks, transformer encoding, and lip synchronization. A generator synthesizes expressive face outputs in the generative framework, while the discriminator is trained to distinguish actual and created expressions. This adversarial process teaches the generator to mimic actual facial emotions. During this process, transformer encoding is applied to manage the temporal consistency using the self-attention mechanism to minimize the error and improve the similarity rate. Further, the expressions are integrated with the speech synthesis process to enhance the overall frame expression generation efficiency. The system uses the MEAD dataset to evaluate the system efficiency, in which the model attains 99.1% expression generation accuracy, which is a 5.7% improvement compared to the MFA methods. The ML-EGM model proposal sets a new standard in achieving realism in expression generation, consistency of emotion realism, and speed of synthesis; its possible use cases include virtual aides, AI avatars, deepfake image detection, robotics systems that convey expression, and emotion-sensitive human–computer systems.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Expression Control in Singing Voice Synthesis: Features, approaches, evaluation, and challenges
+AU  - Martí Umbert
+AU  - Jordi Bonada
+AU  - Masataka Goto
+AU  - Tomoyasu Nakano
+AU  - Johan Sundberg
+PY  - 2015
+JO  - IEEE Signal Processing Magazine
+DO  - https://doi.org/10.1109/msp.2015.2424572
+AB  - In the context of singing voice synthesis, expression control manipulates a set of voice features related to a particular emotion, style, or singer. Also known as performance modeling, it has been approached from different perspectives and for different purposes, and different projects have shown a wide extent of applicability. The aim of this article is to provide an overview of approaches to expression control in singing voice synthesis. We introduce some musical applications that use singing voice synthesis techniques to justify the need for an accurate control of expression. Then, expression is defined and related to speech and instrument performance modeling. Next, we present the commonly studied set of voice parameters that can change perceptual aspects of synthesized voices. After that, we provide an up-to-date classification, comparison, and description of a selection of approaches to expression control. Then, we describe how these approaches are currently evaluated and discuss the benefits of building a common evaluation framework and adopting perceptually-motivated objective measures. Finally, we discuss the challenges that we currently foresee.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Real-time Detection of AI-Generated Speech for DeepFake Voice Conversion
+AU  - Jordan J. Bird
+AU  - Ahmad Lotfi
+PY  - 2023
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2308.12734
+AB  - There are growing implications surrounding generative AI in the speech domain that enable voice cloning and real-time voice conversion from one individual to another. This technology poses a significant ethical threat and could lead to breaches of privacy and misrepresentation, thus there is an urgent need for real-time detection of AI-generated speech for DeepFake Voice Conversion. To address the above emerging issues, the DEEP-VOICE dataset is generated in this study, comprised of real human speech from eight well-known figures and their speech converted to one another using Retrieval-based Voice Conversion. Presenting as a binary classification problem of whether the speech is real or AI-generated, statistical analysis of temporal audio features through t-testing reveals that there are significantly different distributions. Hyperparameter optimisation is implemented for machine learning models to identify the source of speech. Following the training of 208 individual machine learning models over 10-fold cross validation, it is found that the Extreme Gradient Boosting model can achieve an average classification accuracy of 99.3% and can classify speech in real-time, at around 0.004 milliseconds given one second of speech. All data generated for this study is released publicly for future research on AI speech detection.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Emotion Modelling for Social Robotics Applications: A Review
+AU  - Filippo Cavallo
+AU  - Francesco Semeraro
+AU  - Laura Fiorini
+AU  - Gergely Magyar
+AU  - Peter Sinčák
+AU  - Paolo Dario
+PY  - 2018
+JO  - Journal of Bionic Engineering
+DO  - https://doi.org/10.1007/s42235-018-0015-y
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Cortical-striatal brain network distinguishes deepfake from real speaker identity
+AU  - Claudia Roswandowitz
+AU  - Thayabaran Kathiresan
+AU  - Elisa Pellegrino
+AU  - Volker Dellwo
+AU  - Sascha Frühholz
+PY  - 2024
+JO  - Communications Biology
+DO  - https://doi.org/10.1038/s42003-024-06372-6
+AB  - Deepfakes are viral ingredients of digital environments, and they can trick human cognition into misperceiving the fake as real. Here, we test the neurocognitive sensitivity of 25 participants to accept or reject person identities as recreated in audio deepfakes. We generate high-quality voice identity clones from natural speakers by using advanced deepfake technologies. During an identity matching task, participants show intermediate performance with deepfake voices, indicating levels of deception and resistance to deepfake identity spoofing. On the brain level, univariate and multivariate analyses consistently reveal a central cortico-striatal network that decoded the vocal acoustic pattern and deepfake-level (auditory cortex), as well as natural speaker identities (nucleus accumbens), which are valued for their social relevance. This network is embedded in a broader neural identity and object recognition network. Humans can thus be partly tricked by deepfakes, but the neurocognitive mechanisms identified during deepfake processing open windows for strengthening human resilience to fake information.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Breaking Bad Behaviors: A New Tool for Learning Classroom Management Using Virtual Reality
+AU  - Jean-Luc Lugrin
+AU  - Marc Erich Latoschik
+AU  - Michael Habel
+AU  - Daniel Roth
+AU  - Christian Seufert
+AU  - Silke Grafe
+PY  - 2016
+JO  - Frontiers in ICT
+DO  - https://doi.org/10.3389/fict.2016.00026
+AB  - This article presents an immersive Virtual Reality (VR) system for training classroom management skills, with a specific focus on learning to manage disruptive student behaviour in face-to-face, one-to-many teaching scenarios. The core of the system is a real-time 3D virtual simulation of a classroom, populated by twenty-four semi-autonomous virtual students. The system has been designed as a companion tool for classroom management seminars in a syllabus for primary and secondary school teachers. Whereby, it will allow lecturers to link theory with practice, using the medium of VR. The system is therefore designed for two users: a trainee teacher and an instructor supervising the training session. The teacher is immersed in a real-time 3D simulation of a classroom by means of a head-mounted display and headphone. The instructor operates a graphical desktop console which renders a view of the class and the teacher, whose avatar movements are captured by a marker-less tracking system. This console includes a 2D graphics menu with convenient behaviour and feedback control mechanisms to provide human-guided training sessions. The system is built using low-cost consumer hardware and software. Its architecture and technical design are described in detail. A first evaluation confirms its conformance to critical usability requirements (i.e., safety and comfort, believability, simplicity, acceptability, extensibility, affordability and mobility). Our initial results are promising, and constitute the necessary first step toward a possible investigation of the efficiency and effectiveness of such a system in terms of learning outcomes and experience.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Toward clinical integration of generative AI in mental health: personalization, multimodality and inter-entity experience
+AU  - Fabio Frisone
+AU  - Chiara Pupillo
+AU  - Chiara Rossi
+AU  - Giuseppe Riva
+PY  - 2026
+JO  - Frontiers in Public Health
+DO  - https://doi.org/10.3389/fpubh.2026.1603238
+AB  - The integration of conversational agents (CAs) into mental health care presents a promising yet complex frontier. These systems have demonstrated potential in expanding access, enhancing user engagement and providing scalable support, particularly in contexts where human clinicians are unavailable. Despite these advantages, CAs face two fundamental limitations: their quality of interaction and the ability to facilitate self-reflection. This perspective article provides a theoretical framework with clinical relevance, identifying the critical challenges that must be addressed to transition Generative Artificial Intelligence (GenAI) from a conversational tool to an adjunctive psychological support. Firstly, personalization is essential. Advances in retrieval-augmented generation (RAG), fine-tuning, and emotional reasoning are necessary to enable context-aware and ethically grounded responses tailored to individual users. In addition, multimodal interaction (particularly through improvements in speech synthesis, prosody, and expressive dialogue) can help bridge the gap between human and AI communication, fostering greater emotional resonance and natural flow. Lastly, immersive environments, including embodied CA and virtual reality settings, may amplify presence, potentially engaging neural and psychological mechanisms typically associated with human-to-human interaction. These innovations must be accompanied by a strong ethical and regulatory foundation. Systems must ensure transparency, informed consent, and compliance with data privacy standards such as GDPR and HIPAA. Crucially, AI should not be viewed as a replacement for psychologists, but as an adaptive and supportive layer within a broader care ecosystem. By aligning technological capabilities with clinical intent, the future of GenAI in mental health may lie in its ability to complement human expertise and meaningfully extend psychological support.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - The Psychophysiology Primer: A Guide to Methods and a Broad Review with a Focus on Human–Computer Interaction
+AU  - Benjamin Ultan Cowley
+AU  - Marco Filetti
+AU  - Kristian Lukander
+AU  - Jari Torniainen
+AU  - Andreas Henelius
+AU  - Lauri Ahonen
+AU  - Oswald Barral
+AU  - Ilkka Kosunen
+AU  - Teppo Valtonen
+AU  - Minna Huotilainen
+AU  - Niklas Ravaja
+AU  - Giulio Jacucci
+PY  - 2016
+JO  - Foundations and Trends® in Human–Computer Interaction
+DO  - https://doi.org/10.1561/1100000065
+AB  - Digital monitoring of physiological signals can allow computer systems to adapt unobtrusively to users, so as to enhance personalised ‘smart’ interactions. In recent years, physiological computing has grown as a research field, and it is increasingly considered in diverse applications, ranging from specialised work contexts to consumer electronics. Working in this emerging field requires comprehension of several physiological signals, psychophysiological states or ‘indices’, and analysis techniques. The resulting literature encompasses a complex array of knowledge and techniques, presenting a clear challenge to the practitioner. We provide a foundational review of the field of psychophysiology to serve as a primer for the novice, enabling rapid familiarisation with the core concepts, or as a quick-reference resource for advanced readers. We place special emphasis on everyday human–computer interface applications, drawing a distinction from clinical or sports applications, which are more commonplace. The review provides a framework of commonly understood terms associated with experiential constructs and physiological signals. Then, 12 short and precisely focused review chapters describe 10 individual signals or signal sources and present two technical discussions of online data fusion and processing. A systematic review of multimodal studies is provided in the form of a reference table. We conclude with a general discussion of the application of psychophysiology to human–computer interaction, including guidelines and challenges.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - The Design and Observed Effects of Robot-performed Manual Gestures: A Systematic Review
+AU  - Jan de Wit
+AU  - Paul Vogt
+AU  - Emiel Krahmer
+PY  - 2022
+JO  - ACM Transactions on Human-Robot Interaction
+DO  - https://doi.org/10.1145/3549530
+AB  - Communication using manual (hand) gestures is considered a defining property of social robots, and their physical embodiment and presence, therefore, we see a need for a comprehensive overview of the state-of-the-art in social robots that use gestures. This systematic literature review aims to address this need by (1) describing the gesture production process of a social robot, including the design and planning steps, and (2) providing a survey of the effects of robot-performed gestures on human-robot interactions in a multitude of domains. We identify patterns and themes from the existing body of literature, resulting in nine outstanding questions for research on robot-performed gestures regarding: developments in sensor technology and AI, structuring the gesture design and evaluation process, the relationship between physical appearance and gestures, the effects of planning on the overall interaction, standardizing measurements of gesture “quality,” individual differences, gesture mirroring, whether human-likeness is desirable, and universal accessibility of robots. We also reflect on current methodological practices in studies of robot-performed gestures and suggest improvements regarding replicability, external validity, measurement instruments used, and connections with other disciplines. These outstanding questions and methodological suggestions can guide future work in this field of research.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Enhancing Human–Robot Interaction: Development of Multimodal Robotic Assistant for User Emotion Recognition
+AU  - Sergio García-García
+AU  - Francisco Gomez‐Donoso
+AU  - Miguel Cazorla
+PY  - 2024
+JO  - Applied Sciences
+DO  - https://doi.org/10.3390/app142411914
+AB  - This paper presents a study on enhancing human–robot interaction (HRI) through multimodal emotional recognition within social robotics. Using the humanoid robot Pepper as a testbed, we integrate visual, auditory, and textual analysis to improve emotion recognition accuracy and contextual understanding. The proposed framework combines pretrained neural networks with fine-tuning techniques tailored to specific users, demonstrating that high accuracy in emotion recognition can be achieved by adapting the models to the individual emotional expressions of each user. This approach addresses the inherent variability in emotional expression across individuals, making it feasible to deploy personalized emotion recognition systems. Our experiments validate the effectiveness of this methodology, achieving high precision in multimodal emotion recognition through fine-tuning, while maintaining adaptability in real-world scenarios. These enhancements significantly improve Pepper’s interactive and empathetic capabilities, allowing it to engage more naturally with users in assistive, educational, and healthcare settings. This study not only advances the field of HRI but also provides a reproducible framework for integrating multimodal emotion recognition into commercial humanoid robots, bridging the gap between research prototypes and practical applications.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Reconnaissance automatique des dimensions affectives dans l'interaction orale homme-machine pour des personnes dépendantes
+AU  - Clément Chastagnol
+PY  - 2013
+JO  - HAL (Le Centre pour la Communication Scientifique Directe)
+AB  - Most of the affective states recognition systems are trained on artificial data, without any realistic context. Moreover the evaluations are done with pre-recorded data of the same quality. This thesis seeks to tackle the various challenges resulting from the confrontation of these systems with real situations and users.In order to obtain close-to-reality spontaneous emotional data, a data-collection system simulating a natural interaction was developed. It uses an expressive virtual character to conduct the interaction. Two emotional corpora where gathered with this system, with almost 80 patients from medical centers of the region of Montpellier, France, participating in. This work was carried out as part of the French ANR ARMEN collaborative project.This data was used to explore approaches to solve the problem of performance generalization for emotion detection systems. Most of the work in this part deals with cross-corpus strategies and automatic selection of the best features. An hybrid algorithm combining floating selection techniques with similarity measures and multi-scale heuristics was proposed and used in the frame of the InterSpeech 2012 Emotino Challenge. The results and insights gained with the help of this algorithm suggest ways of distinguishing between emotional corpora using their most relevant features.A prototype of the complete dialog system, including the emotion detection module and the virtual agent was also implemented.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Toward Fine-Grained Facial Control in 3D Talking Head Generation
+AU  - Shaoyang Xie
+AU  - Xiaofeng Cong
+AU  - Baosheng Yu
+AU  - Zhipeng Gui
+AU  - Jie Gui
+AU  - Yuan Yan Tang
+AU  - James Tin-Yau Kwok
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Audio-driven talking head generation is a core component of digital avatars, and 3D Gaussian Splatting has shown strong performance in real-time rendering of high-fidelity talking heads. However, achieving precise control over fine-grained facial movements remains a significant challenge, particularly due to lip-synchronization inaccuracies and facial jitter, both of which can contribute to the uncanny valley effect. To address these challenges, we propose Fine-Grained 3D Gaussian Splatting (FG-3DGS), a novel framework that enables temporally consistent and high-fidelity talking head generation. Our method introduces a frequency-aware disentanglement strategy to explicitly model facial regions based on their motion characteristics. Low-frequency regions, such as the cheeks, nose, and forehead, are jointly modeled using a standard MLP, while high-frequency regions, including the eyes and mouth, are captured separately using a dedicated network guided by facial area masks. The predicted motion dynamics, represented as Gaussian deltas, are applied to the static Gaussians to generate the final head frames, which are rendered via a rasterizer using frame-specific camera parameters. Additionally, a high-frequency-refined post-rendering alignment mechanism, learned from large-scale audio-video pairs by a pretrained model, is incorporated to enhance per-frame generation and achieve more accurate lip synchronization. Extensive experiments on widely used datasets for talking head generation demonstrate that our method outperforms recent state-of-the-art approaches in producing high-fidelity, lip-synced talking head videos.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - A survey on the pipeline evolution of facial capture and tracking for digital humans
+AU  - Carlos Vilchis
+AU  - Carmina Pérez-Guerrero
+AU  - Mauricio Méndez-Ruiz
+AU  - Miguel González-Mendoza
+PY  - 2023
+JO  - Multimedia Systems
+DO  - https://doi.org/10.1007/s00530-023-01081-2
+AB  - Abstract With the introduction of concepts for virtual interaction and digital doubles, a rich scenario has been created for embodied avatars to strive. These avatars, more recently referred to as digital humans, have become a popular area of research, resulting in various techniques and methods that focus on improving the perception of their realism, fidelity, emphatic response, and interactivity. This survey aims to explore the literature and recent advancements on the key processes behind the creation and animation of digital human faces through the view of a general pipeline. The extensive review carried out in this study explores the usual data collection protocols, the main facial codification paradigms and databases, the approaches for digital human asset creation, facial tracking solutions for performance-driven animation, the solving process, and the final rendering delivery. Different quantitative evaluation methods, visual perception tests, and empathetic response evaluations for digital humans are also included in the survey. Additionally, the paper presents an updated summary of public and private frameworks for digital humans that go through the complete general pipeline presented. Finally, the condensed knowledge is discussed, inquiring into the possible direction of future developments in the field.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - A qualitative systematic review of intra-speaker variation in the human voice
+AU  - Eugenia San Segundo
+AU  - Jonathan Delgado Hernández
+PY  - 2025
+JO  - Journal of Speech Sciences
+DO  - https://doi.org/10.20396/joss.v14i00.20738
+AB  - Audio deepfake detection is essential for addressing societal challenges such as differentiating real news from fake content or authenticating voice recordings in legal contexts. However, identifying whether a voice is human or AI-generated requires knowing which characteristics to examine, and the choice of voice features for this task is relatively unguided. This justifies the systematic review presented in this paper. Hypothesizing that human voices exhibit more intra-speaker variation than deepfakes, the aim of this review has been to summarize and analyze the published studies on the topic of intra-speaker variation in human voice. A systematic search was conducted in Web of Science, the Cochrane Library, and the electronic database of the International Journal of Speech Language and the Law, initially identifying 305 studies. After removing duplicates and applying inclusion/exclusion criteria, 36 articles were selected for analysis. Findings highlight speaking style as a major factor in intra-speaker variation affecting various acoustic parameters. This review suggests that experts may prioritize features that show higher within-speaker variation, while noting that their utility for deepfake detection must be verified on deepfake datasets.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Identity-Preserving Realistic Talking Face Generation
+AU  - Sanjana Sinha
+AU  - Sandika Biswas
+AU  - Brojeshwar Bhowmick
+PY  - 2020
+DO  - https://doi.org/10.1109/ijcnn48605.2020.9206665
+AB  - Speech-driven facial animation is useful for a variety of applications such as telepresence, chatbots, etc. The necessary attributes of having a realistic face animation are 1) audiovisual synchronization (2) identity preservation of the target individual (3) plausible mouth movements (4) presence of natural eye blinks. The existing methods mostly address the audiovisual lip synchronization, and few recent works have addressed synthesis of natural eye blinks for overall video realism. In this paper, we propose a method for identity-preserving realistic facial animation from speech. We first generate person-independent facial landmarks from audio using DeepSpeech features for invariance to different voices, accents, etc. To add realism, we impose eye blinks on facial landmarks using unsupervised learning and retarget the person-independent landmarks to person-specific landmarks to preserve the identity-related facial structure which helps in generation of plausible mouth shapes of the target identity. Finally, we use LSGAN to generate the facial texture from person-specific facial landmarks, using an attention mechanism that helps to preserve identity-related texture. An extensive comparison of our proposed method with the current state-of-the-art methods demonstrate a significant improvement in terms of lip synchronization accuracy, image reconstruction quality, sharpness, and identity-preservation. A user study also reveals improved realism of our animation results over the state-of-the-art methods. To the best of our knowledge, this is the first work in speech-driven 2D facial animation that simultaneously addresses all the above-mentioned attributes of a realistic speech driven face animation.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Challenges in Implementing Low-Latency Holographic-Type Communication Systems
+AU  - Radostina Petkova
+AU  - Vladimir Poulkov
+AU  - Agata Manolova
+AU  - Krasimir Tonchev
+PY  - 2022
+JO  - Sensors
+DO  - https://doi.org/10.3390/s22249617
+AB  - Holographic-type communication (HTC) permits new levels of engagement between remote users. It is anticipated that it will give a very immersive experience while enhancing the sense of spatial co-presence. In addition to the newly revealed advantages, however, stringent system requirements are imposed, such as multi-sensory and multi-dimensional data capture and reproduction, ultra-lightweight processing, ultra-low-latency transmission, realistic avatar embodiment conveying gestures and facial expressions, support for an arbitrary number of participants, etc. In this paper, we review the current limitations to the HTC system implementation and systemize the main challenges into a few major groups. Furthermore, we propose a conceptual framework for the realization of an HTC system that will guarantee the desired low-latency transmission, lightweight processing, and ease of scalability, all accompanied with a higher level of realism in human body appearance and dynamics.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Deepfake detection: critical review of state-of-the-art approaches and future perspectives
+AU  - B. C. Soundarya
+AU  - H. L. Gururaj
+PY  - 2026
+JO  - Discover Applied Sciences
+DO  - https://doi.org/10.1007/s42452-025-08174-9
+AB  - Abstract In recent years, the advancement of technology, particularly in domains such as AI, machine learning, and deep learning, has fostered the development of novel tools for altering visual media, including images, audios, and videos. Among these tools, deepfakes have emerged as a prominent example, leveraging generative adversarial networks to autonomously create deceptive visual content. The proliferation of deepfake technology has raised significant concerns due to its potential for misuse, such as in elections and social media platforms. This review provides an in-depth exploration of deepfakes, including their generation process, various detection methodologies, and established performance benchmarks. We examine primary methods employed to manipulate facial features within deepfake content, encompassing complete facial synthesis, identity swapping, attribute alteration, and expression substitution. The review also discusses the challenges associated with deepfake detection, highlighting the continuous evolution of deepfake generation techniques and tools, making detection increasingly challenging. Our findings underscore the importance of ongoing research in developing robust deepfake detection methods to mitigate potential harms associated with the spread of deceptive visual content.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Reactive Statistical Mapping: Towards the Sketching of Performative Control with Data
+AU  - Nicolas d’Alessandro
+AU  - Joëlle Tilmanne
+AU  - Maria Astrinaki
+AU  - Thomas Hueber
+AU  - Rasmus Dall
+AU  - Thierry Ravet
+AU  - Alexis Moinet
+AU  - Hüseyin Çakmak
+AU  - Onur Babacan
+AU  - Adela Barbulescu
+AU  - Valentin Parfait
+AU  - Victor Huguenin
+AU  - Emine Sümeyye Kalaycı
+AU  - Qiong Hu
+PY  - 2014
+JO  - IFIP advances in information and communication technology
+DO  - https://doi.org/10.1007/978-3-642-55143-7_2
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Considerations on creating conversational agents for multiple environments and users
+AU  - Javier Cebrián
+AU  - Ramón Martínez
+AU  - Natalia Díaz-Rodríguez
+AU  - Luis Fernando D’Haro
+PY  - 2021
+JO  - AI Magazine
+DO  - https://doi.org/10.1609/aimag.v42i2.7484
+AB  - Abstract Advances in artificial intelligence algorithms and expansion of straightforward cloud‐based platforms have enabled the adoption of conversational assistants by both, medium and large companies, to facilitate interaction between clients and employees. The interactions are possible through the use of ubiquitous devices (e.g., Amazon Echo, Apple HomePod, Google Nest), virtual assistants (e.g., Apple Siri, Google Assistant, Samsung Bixby, or Microsoft Cortana), chat windows on the corporate website, or social network applications (e.g. Facebook Messenger, Telegram, Slack, WeChat). Creating a useful, personalized conversational agent that is also robust and popular is nonetheless challenging work. It requires picking the right algorithm, framework, and/or communication channel, but perhaps more importantly, consideration of the specific task, user needs, environment, available training data, budget, and a thoughtful design. In this paper, we will consider the elements necessary to create a conversational agent for different types of users, environments, and tasks. The elements will account for the limited amount of data available for specific tasks within a company and for non‐English languages. We are confident that we can provide a useful resource for the new practitioner developing an agent. We can point out novice problems/traps to avoid, create consciousness that the development of the technology is achievable despite comprehensive and significant challenges, and raise awareness about different ethical issues that may be associated with this technology. We have compiled our experience with deploying conversational systems for daily use in multicultural, multilingual, and intergenerational settings. Additionally, we will give insight on how to scale the proposed solutions.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Neural Face Models for Example-Based Visual Speech Synthesis
+AU  - Wolfgang Paier
+AU  - Anna Hilsmann
+AU  - Peter Eisert
+PY  - 2020
+DO  - https://doi.org/10.1145/3429341.3429356
+AB  - Creating realistic animations of human faces with computer graphic models is still a challenging task. It is often solved either with tedious manual work or motion capture based techniques that require specialised and costly hardware. Example based animation approaches circumvent these problems by re-using captured data of real people. This data is split into short motion samples that can be looped or concatenated in order to create novel motion sequences. The obvious advantages of this approach are the simplicity of use and the high realism, since the data exhibits only real deformations. Rather than tuning weights of a complex face rig, the animation task is performed on a higher level by arranging typical motion samples in a way such that the desired facial performance is achieved. Two difficulties with example based approaches, however, are high memory requirements as well as the creation of artefact-free and realistic transitions between motion samples. We solve these problems by combining the realism and simplicity of example-based animations with the advantages of neural face models. Our neural face model is capable of synthesising high quality 3D face geometry and texture according to a compact latent parameter vector. This latent representation reduces memory requirements by a factor of 100 and helps creating seamless transitions between concatenated motion samples. In this paper, we present a marker-less approach for facial motion capture based on multi-view video. Based on the captured data, we learn a neural representation of facial expressions, which is used to seamlessly concatenate facial performances during the animation procedure. We demonstrate the effectiveness of our approach by synthesising mouthings for Swiss-German sign language based on viseme query sequences.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Voks: Digital instruments for chironomic control of voice samples
+AU  - Grégoire Locqueville
+AU  - Christophe d’Alessandro
+AU  - Samuel Delalez
+AU  - Boris Doval
+AU  - Xiao Xiao
+PY  - 2020
+JO  - Speech Communication
+DO  - https://doi.org/10.1016/j.specom.2020.10.002
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Extrovert or Introvert? GAN-Based Humanoid Upper-Body Gesture Generation for Different Impressions
+AU  - Bowen Wu
+AU  - Chaoran Liu
+AU  - Carlos Toshinori Ishi
+AU  - Jiaqi Shi
+AU  - Hiroshi Ishiguro
+PY  - 2023
+JO  - International Journal of Social Robotics
+DO  - https://doi.org/10.1007/s12369-023-01051-8
+AB  - Abstract Gestures, a form of body language, significantly influence how users perceive humanoid robots. Recent data-driven methods for co-speech gestures have successfully enhanced the naturalness of the generated gestures. Moreover, compared to rule-based systems, these methods are more generalizable for unseen speech input. However, many of these methods cannot directly influence people’s perceptions of robots. The primary challenge lies in the intricacy of constructing a dataset with varied impression labels to develop a conditional generation model. In our prior work ([22]) Controlling the impression of robots via gan-based gesture generation. In:Proceedings of the international conference on intelligent robots and systems. IEEE, pp 9288-9295), we introduced a heuristic approach for automatic labeling, training a deep learning model to control robot impressions. We demonstrated the model’s effectiveness on both a virtual agent and a humanoid robot. In this study, we refined the motion retargeting algorithm for the humanoid robot and conducted a user study using four questions representing different aspects of extroversion. Our results show an improved capability in controlling the perceived degree of extroversion in the humanoid robot compared to previous methods. Furthermore, we discovered that different aspects of extroversion interact uniquely with motion statistics
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Cloned voices are easier to understand in noise than their human originals: the voice cloning intelligibility benefit
+AU  - Han Wang
+AU  - Patti Adank
+PY  - 2025
+DO  - https://doi.org/10.31234/osf.io/6xnj5_v1
+AB  - Voice cloning technology has developed at an extremely rapid pace and recent work suggests the quality of synthesis now produces humanlike voices. Recent research on cloned voices focused on listeners’ capabilities to discriminate between cloned, ‘deepfake’ and human voices, due to perils associated with the misuse of this technology. However, the relative intelligibility of cloned and human voices is unknown. We compared the relative intelligibility ten human voices with their ten clones in background noise. Participants (N=80) listened to 80 sentences, 40 human and 40 cloned in +3dB, 0dB, -3dB and -6dB signal-to-noise ratios (SNR) in an online experiment. We found that cloned voices were more intelligible in noise than their human counterparts; up to 20% higher across all four noise levels. We also asked participants to rate the clarity and accent strength of all human and cloned voices; and asked participants to identify which voice was human in an 2AFC task. The cloned voices were rated as having marginally higher clarity and perceived to have a less standard accent. Participants identified the human voices with ~70% accuracy. The acoustic analysis of both types of voices revealed that the intelligibility benefit was linked to voice source characteristics including mean pitch and period variation, plus a smoother voice source and improved harmonic-to-noise ratio in the 500-3500 frequency range in the cloned voices. Our results have implications for applications of cloned voices, such as voice restoration, speech synthesis for non-verbal people, and for people with hearing loss.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - From Universe to Metaverse: A Leap Into Virtual Collaboration at NASA JPL
+AU  - Samuel-Hunter Berndt
+AU  - Wayne Burke
+AU  - M. Gandara
+AU  - Michael Kimes
+AU  - Lyle Klyne
+AU  - Chris A. Mattmann
+AU  - Michael Milano
+AU  - Jasmine Nelson
+AU  - Benjamin Nuernberger
+AU  - Miho Sekiya
+AU  - Amanda Towler
+AU  - Austin Tran
+PY  - 2023
+JO  - IEEE Transactions on Industrial Cyber-Physical Systems
+DO  - https://doi.org/10.1109/ticps.2023.3327948
+AB  - During the upheaval of the COVID-19 pandemic, the Jet Propulsion Laboratory (JPL), like most organizations, found itself trying to adjust to a new reality of remote and hybrid work. An emerging concept that seemed promising was the notion of a metaverse—a collection of technologies that could create, or recreate, our physical spaces and interactions. In response, JPL experimented with a rollout of its own metaverse, with mixed results. While some technologies filled a vital role in reconnecting the workforce, others were novelties at best and hindrances at worst. This article provides a candid review of the technical and policy elements that were explored as part of the Welcome to Our Metaverse experiment, the results that were observed, and the key takeaways and lessons learned for further exploration and technology adoption.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Agent affective computing in human-computer interaction
+AU  - Liu Tingting
+AU  - Zhen Liu
+AU  - Chai Yanjie
+AU  - Wang Jin
+AU  - Yuanyi Wang
+PY  - 2021
+JO  - Journal of Image and Graphics
+DO  - https://doi.org/10.11834/jig.200498
+AB  - 机器的情感是通过融入具有情感能力的智能体实现的，虽然目前在人机交互领域已经有大量研究成果，但有关智能体情感计算方面的研究尚处起步阶段，深入开展这项研究对推动人机交互领域的发展具有重要的科学和应用价值。本文通过检索Scopus数据库选择有代表性的文献，重点关注情感在智能体和用户之间的双向流动，分别从智能体对用户的情绪感知和对用户情绪调节的角度开展分析总结。首先梳理了用户情绪的识别方法，即通过用户的表情、语音、姿态、生理信号和文本信息等多通道信息分析用户的情绪状态，归纳了情绪识别中的一些机器学习方法。其次从用户体验角度分析具有情绪表现力的智能体对用户的影响，总结了智能体的情绪生成和表现技术，指出智能体除了通过表情之外，还可以通过注视、姿态、头部运动和手势等非言语动作来表现情绪。并且梳理了典型的智能体情绪架构，举例说明了强化学习在智能体情绪设计中的作用。同时为了验证模型的准确性，比较了已有的情感评估手段和评价指标。最后指出智能体情感计算急需解决的问题。通过对现有研究的总结，智能体情感计算研究是一个很有前景的研究方向，希望本文能够为深入开展相关研究提供借鉴。
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Unmasking Communication Partners: A Low-Cost AI Solution for Digitally Removing Head-Mounted Displays in VR-Based Telepresence
+AU  - Philipp Ladwig
+AU  - Alexander Pech
+AU  - Ralf Dörner
+AU  - Christian Geiger
+PY  - 2020
+DO  - https://doi.org/10.1109/aivr50618.2020.00025
+AB  - Face-to-face conversation in Virtual Reality (VR) is a challenge when participants wear head-mounted displays (HMD). A significant portion of a participant's face is hidden and facial expressions are difficult to perceive. Past research has shown that high-fidelity face reconstruction with personal avatars in VR is possible under laboratory conditions with high-cost hardware. In this paper, we propose one of the first low-cost systems for this task which uses only open source, free software and affordable hardware. Our approach is to track the user's face underneath the HMD utilizing a Convolutional Neural Network (CNN) and generate corresponding expressions with Generative Adversarial Networks (GAN) for producing RGBD images of the person's face. We use commodity hardware with low-cost extensions such as 3Dprinted mounts and miniature cameras. Our approach learns end-to-end without manual intervention, runs in real time, and can be trained and executed on an ordinary gaming computer. We report evaluation results showing that our low-cost system does not achieve the same fidelity of research prototypes using high-end hardware and closed source software, but it is capable of creating individual facial avatars with personspecific characteristics in movements and expressions.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Measuring System Visual Latency through Cognitive Latency on Video See-Through AR devices
+AU  - Robert Gruen
+AU  - Eyal Ofek
+AU  - Anthony Steed
+AU  - Ran Gal
+AU  - Mike Sinclair
+AU  - Mar González-Franco
+PY  - 2020
+JO  - 2020 IEEE Conference on Virtual Reality and 3D User Interfaces (VR)
+DO  - https://doi.org/10.1109/vr46266.2020.1580498468656
+AB  - Measuring Visual Latency in VR and AR devices has become increasingly complicated as many of the components will influence others in multiple loops and ultimately affect the human cognitive and sensory perception. In this paper we present a new method based on the idea that the performance of humans on a rapid motor task will remain constant, and that any added delay will correspond to the system latency. We ask users to perform a task inside different video see-through devices and also in front of a computer. We also calculate the latency of the systems using a hardware instrumentation-based measurement technique for bench-marking. Results show that this new form of latency measurement through human cognitive performance can be reliable and comparable to hardware instrumentation-based measurement. Our method is adaptable to many forms of user interaction. It is particularly suitable for systems, such as AR and VR, where externalizing signals is difficult, or where it is important to measure latency while the system is in use by a user.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - A study of self-reflection and intelligent adjustment mechanism in artificial intelligence-assisted vocal training
+AU  - Yan Li
+PY  - 2024
+JO  - Applied Mathematics and Nonlinear Sciences
+DO  - https://doi.org/10.2478/amns-2024-3547
+AB  - Abstract In the current domestic vocal music industry, there are many misunderstandings in many people’s singing, such as singing loudly, overpowering heavy skills, and non-uniformity of vocal areas. Based on the neural network structure model, this paper proposes a relevant method for extracting music features from vocal signals. After downsampling, normalization, frame splitting, and other processing, the time-frequency transformation of the audio signal is achieved, so as to improve the analysis of the information it carries. The audio segmentation algorithm DIS based on metric distance is used to segment the notes, while the spectral variance method is used to determine the turbid and non-turbid segments in the sound clips. Using the amplitude compression-based fundamental estimation filter. The fundamental frequency is extracted to complete the tracking of the dominant fundamental frequency trajectory of vocal features. On the basis of the neural network model, a sparse encoder and softmax classifier are added to build the training fundamental frequency discrimination model. In an empirical investigation of vocal training, the resonance peaks of the vocal singing clip of “Song of the Mother Deer”, the 3rd resonance peak appeared in the interval of 0s-0.52s, 3.81s-4s, 7.15s-9s, 10.85s-11s, and 14.87s-16.24s, with the change amplitude ranging from 2574Hz to 4436Hz, and there is a certain rule of change of the other resonance peaks. The performance of the students trained with the vocal training model was 78.61, and the performance of the students trained with the traditional vocal training was 75.34, and the vocal training model has a good practical effect.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Generación de Animaciones Faciales Expresivas en 3D a partir de Datos de Audio y Video
+AU  - Guillermo Lopez, Luis Angel
+AU  - Rojas Guimarey, Jose Maria Ansset
+PY  - 2024
+JO  - Universidad Peruana de Ciencias Aplicadas (UPC)
+DO  - https://doi.org/10.19083/tesis/684205
+AB  - La presente investigación está basada en el trabajo previo de los autores en “Emotional 3D Speech Visualization from 2D Audio Visual Data” [1] que consiste en: Análisis y propósito de la investigación: La animación facial es una de las tareas más complejas para desarrolladores debido a la necesidad de mantener los detalles en las expresiones que satisfagan tanto a ellos como al público. Actualmente, se ha desarrollado tecnología para facilitar este proceso, como herramientas de animación procedural o sincronización de labios y habla que utilizan, en su mayoría, Visión Computacional y Machine Learning; sin embargo, estas soluciones frecuentemente presentan uno o más de los siguientes problemas: dificultad en adaptarse al lenguaje, actor u otro software, requerimiento de hardware de gama alta, o resultados que no son convincentes para la audiencia. Diseño o Metodología o Aproximación: Se diseñó un modelo de Deep Learning que anima rostros expresivos en hardware de gama media/baja introduciendo audio. El proceso empieza por la extracción de características de audio de conversaciones emocionales ricas en fonemas. Estos audios son obtenidos de videos de los cuales se extraen las marcas faciales del actor y se alinean con las características de audio en cada fotograma. Se entrenaron cuatro modelos utilizando dos funciones de pérdida con y sin condición emocional para evaluarse en una encuesta de percepción. Resultados: Se encontró que el modelo con Función de Pérdida de Reconstrucción y Condición Emocional obtuvo mejores resultados, con un 38.89% de votos en sincronización de lenguaje a partir de tres idiomas distintos y un 65.55% de aprobación para percepción de naturalidad. Principal conclusión: Utilizar un modelo LSTM ayuda a mantener características de tiempo secuencial del dato de entrada usado en esta propuesta. Los modelos entrenados a partir de las descripciones gráficas detalladas de rostros humanos, como los puntos de referencia, y las características de audio obtienen rápidamente animaciones generadas y una aceptación decente bajo la perspectiva del usuario.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - An Integrated Vision-Audio Architecture for Responsive Humanoid Robot Interaction with Dynamic Attention Switching
+AU  - M. Tanseer Ali
+AU  - Mahidul Islam Nihad
+AU  - Shafayet Ullah
+AU  - Md Radowan Sikder
+AU  - Navid Rahman Nadvi
+AU  - Ishmam Newaz
+AU  - Abir Ahmed
+PY  - 2025
+JO  - Research Square
+DO  - https://doi.org/10.21203/rs.3.rs-8054965/v1
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - A Study of Accomodation of Prosodic and Temporal Features in Spoken Dialogues in View of Speech Technology Applications
+AU  - Spyridon Kousidis
+PY  - 2010
+JO  - Arrow - TU Dublin (Technological University Dublin)
+DO  - https://doi.org/10.21427/d7vc8s
+AB  - Inter-speaker accommodation is a well-known property of human speech and human interaction in general. Broadly it refers to the behavioural patterns of two (or more) interactants and the effect of the (verbal and non-verbal) behaviour of each to that of the other(s). Implementation of thisbehavior in spoken dialogue systems is desirable as an improvement on the naturalness of humanmachine interaction. However, traditional qualitative descriptions of accommodation phenomena do not provide sufficient information for such an implementation. Therefore, a quantitativedescription of inter-speaker accommodation is required. This thesis proposes a methodology of monitoring accommodation during a human or humancomputer dialogue, which utilizes a moving average filter over sequential frames for each speaker. These frames are time-aligned across the speakers, hence the name Time Aligned Moving Average (TAMA). Analysis of spontaneous human dialogue recordings by means of the TAMA methodology reveals ubiquitous accommodation of prosodic features (pitch, intensity and speech rate) across interlocutors, and allows for statistical (time series) modeling of the behaviour, in a way which is meaningful for implementation in spoken dialogue system (SDS) environments.In addition, a novel dialogue representation is proposed that provides an additional point of view to that of TAMA in monitoring accommodation of temporal features (inter-speaker pause length and overlap frequency). This representation is a percentage turn distribution of individual speakercontributions in a dialogue frame which circumvents strict attribution of speaker-turns, by considering both interlocutors as synchronously active. Both TAMA and turn distribution metrics indicate that correlation of average pause length and overlap frequency between speakers can be attributed to accommodation (a debated issue), and point to possible improvements in SDS “turntaking” behaviour. Although the findings of the prosodic and temporal analyses can directly inform SDS implementations, further work is required in order to describe inter-speaker accommodation sufficiently, as well as to develop an adequate testing platform for evaluating the magnitude ofperceived improvement in human-machine interaction. Therefore, this thesis constitutes a first step towards a convincingly useful implementation of accommodation in spoken dialogue systems.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Geospatial AIoT for Personalized Slow Tourism Experiences Meeting Urban Senior Care Needs and Promoting Mental Well-Being
+AU  - Shuriya. B Shuriya. B
+PY  - 2026
+JO  - Preprints.org
+DO  - https://doi.org/10.20944/preprints202603.0861.v1
+AB  - Inclusive communication remains a critical challenge for individuals with hearing impairments, speech disorders, or multilingual barriers, particularly in educational and urban settings. This paper proposes a multimodal LLM framework that transforms auditory inputs such as noisy speech, accents, or sign language into coherent speech synthesis and written outputs, enabling seamless accessibility. Leveraging transformer-conformer architectures, our system fuses audio spectrograms, lip-reading visuals, and textual context via cross-modal attention mechanisms, achieving superior performance in real-time transcription (WER &amp;lt; 5% on diverse datasets) and voice cloning tailored to user prosody. Key innovations include adaptive noise suppression for hearing aid integration, ethical personalization to preserve speaker identity, and deployment on edge devices for low-latency applications like VR classrooms. Evaluations on benchmarks (e.g., LibriSpeech, VoxCeleb) and user trials with 50 participants (including seniors and hard-of-hearing students) demonstrate 30% improvements in comprehension accuracy and user satisfaction over baselines like Whisper and GPT-4V. By bridging auditory-to-text/speech gaps, this framework advances AI pedagogies for immersive learning, promotes equity in communication, and sets foundations for scalable IoT-enhanced inclusive tools. Future directions explore federated learning for privacy-preserving multilingual expansions.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - A Survey on Deep Multi-modal Learning for Body Language Recognition and Generation
+AU  - Li Liu
+AU  - Lufei Gao
+AU  - Wentao Lei
+AU  - Fengji Ma
+AU  - Xiaotian Lin
+AU  - Jinting Wang
+PY  - 2023
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2308.08849
+AB  - Body language (BL) refers to the non-verbal communication expressed through physical movements, gestures, facial expressions, and postures. It is a form of communication that conveys information, emotions, attitudes, and intentions without the use of spoken or written words. It plays a crucial role in interpersonal interactions and can complement or even override verbal communication. Deep multi-modal learning techniques have shown promise in understanding and analyzing these diverse aspects of BL. The survey emphasizes their applications to BL generation and recognition. Several common BLs are considered i.e., Sign Language (SL), Cued Speech (CS), Co-speech (CoS), and Talking Head (TH), and we have conducted an analysis and established the connections among these four BL for the first time. Their generation and recognition often involve multi-modal approaches. Benchmark datasets for BL research are well collected and organized, along with the evaluation of SOTA methods on these datasets. The survey highlights challenges such as limited labeled data, multi-modal learning, and the need for domain adaptation to generalize models to unseen speakers or languages. Future research directions are presented, including exploring self-supervised learning techniques, integrating contextual information from other modalities, and exploiting large-scale pre-trained multi-modal models. In summary, this survey paper provides a comprehensive understanding of deep multi-modal learning for various BL generations and recognitions for the first time. By analyzing advancements, challenges, and future directions, it serves as a valuable resource for researchers and practitioners in advancing this field. n addition, we maintain a continuously updated paper list for deep multi-modal learning for BL recognition and generation: https://github.com/wentaoL86/awesome-body-language.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Voice "Cloning" is Style Transfer
+AU  - Kaitlyn Zhou
+AU  - Federico Bianchi
+AU  - Martijn Bartelds
+AU  - Anna Pot
+AU  - Yongchan Kwon
+AU  - James Zou
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Artificially generated speech is increasingly embedded in everyday life. Voice cloning in particular enables applications where identity preservation is important, such as completing a recording, dubbing in a new language, or preserving the voices of individuals with speech loss. However, in our work, we find that despite the term, voice cloning does not faithfully ''clone'' an individual's voice. Instead, we find that widely-used voice cloning models systematically apply style transfer to source voices. As rated by human annotators, cloned voices are perceived as more authoritative, warm, customer-service-like, and human-like compared to their sources. Human annotators also report greater trust in cloned voices than source voices, and a greater willingness to disclose sensitive personal information to them. Our work furthermore shows that voice cloning leads to homogenization of speaker characteristics, as measured by reduced variance in accent, speaking rate, and the audio embedding space. Together, our results highlight a new set of limitations and risks of voice cloning technology and their potential impact on human behavior.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Talking to an AI Mirror: Designing Self-Clone Chatbots for Enhanced Engagement in Digital Mental Health Support
+AU  - Mehrnoosh Sadat Shirvani
+AU  - Jackie Liu
+AU  - Thomas Chao
+AU  - Suky Martinez
+AU  - Laura Brandt
+AU  - Ig-Jae Kim
+AU  - Dongwook Yoon
+PY  - 2025
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2509.06393
+AB  - Mental health conversational agents have the potential to deliver valuable therapeutic impact, but low user engagement remains a critical barrier hindering their efficacy. Existing therapeutic approaches have leveraged clients' internal dialogues (e.g., journaling, talking to an empty chair) to enhance engagement through accountable, self-sourced support. Inspired by these, we designed novel AI-driven self-clone chatbots that replicate users' support strategies and conversational patterns to improve therapeutic engagement through externalized meaningful self-conversation. Validated through a semi-controlled experiment (N=180), significantly higher emotional and cognitive engagement was demonstrated with self-clone chatbots than a chatbot with a generic counselor persona. Our findings highlight self-clone believability as a mediator and emphasize the balance required in maintaining convincing self-representation while creating positive interactions. This study contributes to AI-based mental health interventions by introducing and evaluating self-clones as a promising approach to increasing user engagement, while exploring implications for their application in mental health care.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Interactive Communication -- cross-disciplinary perspectives from psychology, acoustics, and media technology
+AU  - Mareike Daeglau
+AU  - Stephan Getzmann
+AU  - Bender, Moritz
+AU  - Janina Fels
+AU  - Rainer Martin
+AU  - Alexander Raake
+AU  - Isabel Schiller
+AU  - Sabine J. Schlittmeier
+AU  - Katrin Schoenenberg
+AU  - Felix Stärz
+AU  - Leon O. H. Kroczek
+PY  - 2025
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2512.04692
+AB  - Interactive communication (IC), i.e., the reciprocal exchange of information between two or more interactive partners, is a fundamental part of human nature. As such, it has been studied across multiple scientific disciplines with different goals and methods. This article provides a cross-disciplinary primer on contemporary IC that integrates psychological mechanisms with acoustic and media-technological constraints across theory, measurement, and applications. First, we outline theoretical frameworks that account for verbal, nonverbal and multimodal aspects of IC, including distinctions between face-to-face and computer-mediated communication. Second, we summarize key methodological approaches, including behavioral, cognitive, and experiential measures of communicative synchrony and acoustic signal quality. Third, we discuss selected applications, i.e. assistive listening technologies, conversational agents, alongside ethical considerations. Taken together, this review highlights how human capacities and technical systems jointly shape IC, consolidating concepts, findings, and challenges that have often been discussed in separate lines of research.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Learning to Understand Multimodal Commands and Feedback for Human-Robot Interaction
+AU  - Anja Austermann
+PY  - 2010
+JO  - Institutional Repositories DataBase (IRDB)
+AB  - Understanding a user's natural interaction is a challenge that needs to be addressed in order to enable novice users to use robots smoothly and intuitively. While using a set of hard-coded commands to control a robot is usually rather reliable and easy to implement, it is troublesome for the user, because it requires him/her to learn and remember special commands in order to interact with the robot and does not allow the user to use his or her natural interaction style. Understanding natural, unrestricted spoken language and multi-modal user behavior would be desirable but is still an unsolved problem. Therefore, this dissertation proposes a domain-specific approach to enable a robot to learn to understand its user's natural way of giving commands and feedback through natural interaction in special virtual training tasks. The user teaches the robot to understand his/her individual way of expressing approval, disapproval and a limited number of commands using speech, prosody and touch. In order to enable the robot to pro-actively explore how the user gives commands and provoke approving and disapproving reactions, the system uses special training tasks. During the training, the robot cannot actually understand its user. In order to enable the robot to react appropriately anyway, the training tasks are designed in such a way that the robot can anticipate the user's commands and feedback - e.g. by using games which allow the user to judge easily whether a move of the robot was good or bad and give appropriate feedback, so that the robot can accurately guess whether to expect positive or negative feedback and even provoke the feedback it wants to learn by deliberately making good or bad moves. In this work, "virtual" training tasks are used to avoid time-consuming walking motion and to enable the robot to access all properties of the task instantly. The task-scene is shown on a screen and the robot visualizes its actions by motion, sounds and its LEDs. A first experiment for learning positive and negative feedback uses easy games, like "Connect Four" and "Pairs" in which the robot could explore the user's feedback behavior by making good or bad moves. In a follow-up study, which was conducted with a child-sized humanoid robot as well as pet-robot AIBO, this work has been extended for learning simple commands. The experiments used a "virtual living room", a simplified living room scene, in which the user can ask the robot to fulfill tasks such as switching on the TV or serying a coffee. After learning the names of the different objects in the room by pointing at them and asking the user to name them, the robot requests from the task server to show a situation that requires a certain action to be performed by the robot: E.g. the light is switched off so that the room is too dark. The user responds to this situation by giving the appropriate command to the robot: "Hey robot, can you switch the light on?" or "It's too dark here!". By correct/incorrect performance, the robot can provoke positive/negative feedback from the user. One of the benefits of "virtual" training tasks is that the robot can learn commands, that the user cannot teach by demonstration, but which seem to be necessary for a service or entertainment robot, like showing the battery status, recharging, shutting down, etc. The robot learns by a two-staged algorithm based on Hidden Markov Models and classical conditioning, which is inspired by associative learning in humans and animals. In the first stage, which corresponds to the stimulus encoding in natural learning, unsupervised training of HMMs is used to model the incoming speech and prosody stimuli. Touch stimuli are represented using a simple duration-based model. Unsupervised training of HMMs allows the system to cluster similar perceptions without depending on explicit transcriptions of what the user has said or done, which are not available when learning through natural interaction. Utterances and meanings can usually not be mapped one-to-one, because the same meaning can be expressed by multiple utterances, and utterances can have different meanings. This is handled by the associative learning stage. It associates the trained HMMs with meanings and integrates perceptions from different modalities, using an implementation of classical conditioning. The meanings are inferred from the robot's situation. E.g. If the robot just requested the task server to show a dirty spot on the carpet, the robot assumes, the following utterance means clean(carpet), so the system first searches for a match of any of the HMMs, associated with the meaning "carpet". Then, the remainder of the utterance is used to train a HMM sequence to be associated with the meaning "to clean". The positions of the detected parameters are used to insert appropriate placeholders in the recognition grammar. In a first study, based on game-like tasks, the robot learned to discriminate between positive and negative feedback based on speech, prosody and touch with an average accuracy of 95.97%. The performance in the more complex command learning task is 84.45% for distinguishing eight commands with 16 possible parameters.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Computational Creativity for Game Development (Dagstuhl Seminar 24261)
+AU  - Cakmak, Duygu
+AU  - Maghsudi, Setareh
+AU  - Liebana, Diego Perez
+AU  - Spronck, Pieter
+PY  - 2024
+JO  - DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+DO  - https://doi.org/10.4230/dagrep.14.6.130
+AB  - Developments in artificial intelligence are currently dominated by deep neural networks, trained on large data sets, which excel at pattern recognition. Variants of the "classic" deep neural networks have the ability to generate new data with statistical properties similar to the training set. Despite the impressive products of such creative artificial intelligence, the results are usually lacking in meaning. They contain mistakes that humans would avoid, and often produce content which is not functional. While the product of creative artificial intelligence can be used as a strong basis for humans to build upon, human intelligence and human creativity are almost always a necessary ingredient of the creative process. Moreover, the more relevant the meaning, purpose, and functionality of the product are, the less the creative process benefits from the involvement of artificial intelligence. Game design and implementation are tasks which require a high amount of creativity, and which must lead to products which require a high amount of fine-tuned functionality. For example, a game "level" should not only look appealing, it should also be playable and it should be interesting to play. These are not features which can be acquired simply by "training on big data," which is what most developments in modern artificial intelligence are based on. This report on Dagstuhl Seminar 24261 discusses to what extent modern artificial intelligence techniques can produce meaningful and functional game content.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - "Songs from Vessels" for Ensemble and Live Electronics and Vessels: A Virtual Reality Micro-Opera
+AU  - Christopher Poovey
+PY  - 2022
+DO  - https://doi.org/10.12794/metadc1985683
+AB  - Starting in the mid-2010s VR's high cost of entry became low enough for consumers and artists to explore and experiment with the technology. There have been a few VR operas developed by medium to large sized teams such as Michel Van Der Aa's Eight (2018) and Alexander Schubert's ⁂ASTERISM⁂ (2021), but no widespread work has been produced by a small team comprising only a librettist and composer. Vessels engages in this process with a libretto written by Bea Goodwin and music, audio processing, visual design, and programming by Christopher Poovey. The first step in the process of creating Vessels was the creation of the song cycle Songs from Vessels for soprano, extended tenor, flute, bass flute, A clarinet, viola, contrabass, percussion, and live electronics. These songs are the basis of the micro-opera Vessels which presents recordings of the songs with live processing alongside two songs exclusive to the opera in a VR environment with immersive projections and audio. The development of an ensemble and electronic work along with a VR micro-opera necessitates the implementation and creation of software. Both the Grainflow and cpDelayNetworks packages for Cycling ‘74 Max are pivotal to audio processing in both versions of the work. In addition to these packages and other programming done in Max, the VR opera version of the work relies on custom scripts and implementations of tools for VR interaction, networking, spatial audio, and procedural animations to create an immersive environment to be shared between a VR participant and their audience.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Index
+AU  - Achintya K. Bhowmik
+PY  - 2026
+DO  - https://doi.org/10.1002/9781119615996.index
+AB  - a accessibility and inclusivity 589.see also ethical considerations and user safety; human-centric design; multimodal interactions access barriers 593 accessibility features 592 auditory impairments 594-596 cognitive challenges 598-599 cultural sensitivity 600-601 digital divide 589, 601 emotional accessibility 599-600 hearing thresholds 595-596 inclusive user interfaces and experiences 601-602 localization and adaptability 601 mobility and interaction accessibility 596-598 multicultural and global contexts 600 principles of accessible and inclusive design 590-592 sensory impairments 48, 572, 590 visual impairments 593-594 acoustic models.see also audio signal processing; speech recognition CNN-based language models 435 deep neural network models (DNNs) 426 gated recurrent units (GRUs) 431-432 Gaussian mixture models (GMMs) 425-426 Hidden Markov Models (HMMs) 425-426 hybrid HMM-DNN models 427 language models 427-435 large language models (LLMs) 432-435 long short-term memory (LSTM) networks 430-431 model training and fine-tuning 436 N-grams 427-430 noise reduction 423-424 recurrent neural network models (RNNs) 429-432 transformer architecture 432-435 action potentials 479 affordability 105, 255, 601 AI. see artificial intelligence amygdala 306-307, 332 ancestor simulations.see simulation hypothesis animation and motion keyframe animation and interpolation 140-141 procedural animation and simulation 142 skeletal animation and rigging 141 API (Application Programming Interfaces) 151, 362, 401, 542 Apple Vision Pro 41-43, 93, 248, 530, 532, 534-535 applications.see also applications of multimodal interactions; case studies arts, culture, and tourism 568-572 cultural preservation and exploration 569 education and accessibility in arts and tourism
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Haptic feedback in room-scale VR
+AU  - Philipp Erler
+PY  - 2018
+JO  - reposiTUm (TU Wien)
+DO  - https://doi.org/10.34726/hss.2017.40661
+AB  - Virtuelle Realität ( VR ) wird im Moment zu einem verbreiteten Medium. Aktuelle Systeme wie die HTC Vive bieten ein genaues Tracking des HMD und der Controller. Dies ermöglicht extrem immersive Interaktionen mit der virtuellen Umgebung. Diese Interaktionen können durch Feedback weiter verbessert werden. Zum Beispiel kann ein Controller vibrieren, wenn er in der Nähe eines aufnehmbaren Balles ist. Wir haben eine Nutzerstudie durchgeführt, um Folgendes zu analysieren: 1. Das Aufnehmen und Werfen mit Controllern in einem einfachen Basketball-Spiel. 2. Den Einfluss von haptischen und optischen Feedback auf Leistung, Präsenz, Benutzerfreundlichkeit und Arbeitsbelastung. 3. Die Vorteile von Punktwolken-Bearbeitung in VR gegenüber Punktwolken-Bearbeitung am Computer. Durch die Entwicklung den Punktwolken Editors für VR sind einige neue Verfahren entstanden. Unsere neue Betrachtungsmethode, die beidhändige Zwick-Geste, erweitert die Handgriff-Metapher, um Punktwolken in VR effizient zu bewegen, drehen und skalieren. Unsere neue Renderingtechnik nutzt den Geometry Shader, um dünn besetzte Punktwolken schnell zu zeichnen. Selektionvolumen am Controller sind unsere neue Methode, um Punkte in der Punktwolke effizient zu selektieren. Die sich ergebende Selektion kann in Echtzeit dargestellt werden. Die Ergebnisse der Nutzerstudie zeigen, dass: 1. das Aufnehmen mit einem Controllerknopf intuitiv ist, das Werfen aber nicht. Den Knopf loszulassen ist eine schlechte Metapher für das Loslassen eines virtuellen Objekts, um es zu werfen. 2. das Hinzufügen von haptischen, optischen oder beiden Feedbacktypen zum Aufnehmen die Leistung der Nutzer und die Präsenz verbessert. Allerdings sind nur Teilbereiche wie Genauigkeit und Vorhersagbarkeit signifikant verbessert. Das Feedback hat fast keinen Einfluss auf Benutzerfreundlichkeit und Arbeitsbelastung. 3. das Editieren von Punktwolken in VR mit der beidhändigen Zwick-Geste und den Selektionsvolumen ist signifikant besser als am Computer mit Orbitkamera und Lasso-Selektionen.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Enhancing Human–Computer Interaction Through Emotion Detection in Chatbots
+AU  - Rida Akram
+AU  - Taib Ali
+AU  - Nabeel Ali Khan
+AU  - Haseeb Ahmed Khan
+AU  - Ali Hasnain
+AU  - Kanwal Zahra
+PY  - 2026
+JO  - Saudi Journal of Engineering and Technology
+DO  - https://doi.org/10.36348/sjet.2026.v11i04.016
+AB  - The ongoing use of chatbots in healthcare, education, customer service, and mental health has made more apparent the weaknesses of entirely task-focused conversational systems that are non-emotional. Emotion detection has become an essential process of improving human-computer interaction that allows the chatbots to detect the affective states of users and react in a more human-centric and situational behalf. This paper gives a synthesis of the research on emotion-aware chatbot systems and how emotion detection methods, data modalities, and architecture can be used to enhance the quality of interaction. Fifty chosen studies were systematically analyzed to study the trends of publications, prevalent emotion detecting techniques, effectiveness of modality, and system design method. The results show that there is an increasing concentration of quality research in traditional human-computer interaction and artificial intelligence outlets, and there is a growing global concern in the last few years. The use of text-based emotion detection is the most popular in that it is more scalable, whereas the speech, visual, and multimodal detection use more emotion expressiveness and resilience in real life. Multimodal architectures can capture more complex emotional cues better than other electric stimuli, but face difficulties in terms of complexity, privacy and evaluation of the system. The review also shows that most of the current chatbot frameworks are more focused on the technical measures of performance rather than long-term, human-focused evaluation outcomes. In general, the present study provides an insight into the achievements and limitations of the existing research on emotion-sensitive chatbots and emphasizes the necessity to create ethically oriented, culturally sensitive and systematically tested conversational agents in order to promote the development of emotionally intelligent human-computer interaction.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Goetterfunke: Creativity in Machinae Sapiens. About the Qualitative Shift in Generative AI with a Focus on Text-To-Image
+AU  - Jens Knappe
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2411.10448
+AB  - The year 2022 marks a watershed in technology, and arguably in human history, with the release of powerful generative AIs capable of convincingly performing creative tasks. With the help of these systems, anyone can create something that would previously have been considered a remarkable work of art. In human-AI collaboration, the computer seems to have become more than a tool. Many who have made their first contact with current generative AIs see them as "creativity machines" while for others the term "machine creativity" remains an oxymoron. This article is about (the possibility of) creativity in computers within the current Machine Learning paradigm. It outlines some of the key concepts behind the technologies and the innovations that have contributed to this qualitative shift, with a focus on text-to-image systems. The nature of Artificial Creativity as such is discussed, as well as what this might mean for art. AI may become a responsible collaborator with elements of independent machine authorship in the artistic process.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - INNOVATIVE TECHNOLOGIES IN ALZHEIMER’S DISEASE MANAGEMENT: A COMPREHENSIVE REVIEW OF DIAGNOSTIC AI, VIRTUAL REALITY INTERVENTIONS, AND WEARABLE MONITORING SYSTEMS
+AU  - Radosław Swędrak
+AU  - Marzena Swojnóg
+AU  - Zuzanna Dobrakowska
+AU  - Jakub Klepacz
+PY  - 2026
+JO  - International Journal of Innovative Technologies in Social Science
+DO  - https://doi.org/10.31435/ijitss.1(49).2026.4583
+AB  - Alzheimer’s Disease (AD) constitutes one of the most critical public health challenges of the 21st century, imposing an immense socioeconomic burden on global healthcare systems. As pharmacological treatments remain limited, there is a paradigm shift towards integrating digital health solutions into the continuum of care. This review article synthesizes recent advancements (2019–2025) across the full spectrum of assistive technologies: from Artificial Intelligence (AI) algorithms for early diagnosis and predictive analytics, through Virtual Reality (VR) and Socially Assistive Robotics (SAR) for non-pharmacological therapy, to Wearable IoT ecosystems for patient safety. Furthermore, the review expands the scope to the macro-level, analyzing the economic impact of these innovations and the role of Smart Cities in creating dementia-friendly environments. The findings indicate that while digital phenotypes and remote monitoring offer superior precision and can significantly reduce caregiver burden, their widespread adoption is hindered by the "digital divide," ethical concerns regarding privacy, and reimbursement gaps. The paper concludes that the future of AD management lies in a hybrid "High-Tech, High-Touch" model that balances technological efficiency with human empathy.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Realistic Lip Motion Generation Based on 3D Dynamic Viseme and Coarticulation Modeling for Human-Robot Interaction
+AU  - Sheng Li
+AU  - Jingcheng Huang
+AU  - Min Li
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Realistic lip synchronization is essential for the natural human-robot non-verbal interaction of humanoid robots. Motivated by this need, this paper presents a lip motion generation framework based on 3D dynamic viseme and coarticulation modeling. By analyzing Chinese pronunciation theory, a 3D dynamic viseme library is constructed based on the ARKit standard, which offers coherent prior trajectories of lips. To resolve motion conflicts within continuous speech streams, a coarticulation mechanism is developed by incorporating initial-final (Shengmu-Yunmu) decoupling and energy modulation. After developing a strategy to retarget high-dimensional spatial lip motion to a 14-DOF lip actuation system of a humanoid head platform, the efficiency and accuracy of the proposed architecture is experimentally validated and demonstrated with quantitative ablation experiments using the metrics of the Pearson Correlation Coefficient (PCC) and the Mean Absolute Jerk (MAJ). This research offers a lightweight, efficient, and highly practical paradigm for the speech-driven lip motion generation of humanoid robots. The 3D dynamic viseme library and real-world deployment videos are available at {https://github.com/yuesheng21/Phoneme-to-Lip-14DOF}
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Emotion Recognition in Javanese Music: A Comparative Study of Classifier Models with a Human-Annotated Dataset
+AU  - Moh Erwin Septianto
+AU  - Ariana Tulus Purnomo
+AU  - Ding‐Bing Lin
+AU  - Chang-Soo Kim
+PY  - 2025
+JO  - Indonesian Journal of Computing Engineering and Design (IJoCED)
+DO  - https://doi.org/10.35806/ijoced.v7i2.544
+AB  - With advancements in machine learning and the increasing availability of music datasets, Music Emotion Recognition (MER) has gained significant attention. However, research focusing on Indonesian traditional music, particularly Javanese music, remains limited. Understanding emotions in Javanese music is crucial for preserving cultural heritage and enabling emotion-aware applications tailored to Indonesian traditional music. This study investigates the effectiveness of three well-established machine learning models, 1D Convolutional Neural Networks (1D-CNNs), support Vector Machines (SVMs), and XGBoost, in classifying emotions in Javanese music using a manually annotated dataset. The dataset consists of 100 Javanese songs from various genres, including Dangdut, Koplo, and Campur Sari, annotated based on the Thayer emotion model. The models’ performance was assessed using different data split ratios, with accuracy rates exceeding 70%. Among the tested classifiers, SVM exhibited the highest and most stable accuracy.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Unmasking Communication Partners: A Low-Cost AI Solution for Digitally\n Removing Head-Mounted Displays in VR-Based Telepresence
+AU  - Philipp Ladwig
+AU  - Alexander Pech
+AU  - Ralf Dörner
+AU  - Christian Geiger
+PY  - 2020
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2011.03630
+AB  - Face-to-face conversation in Virtual Reality (VR) is a challenge when\nparticipants wear head-mounted displays (HMD). A significant portion of a\nparticipant's face is hidden and facial expressions are difficult to perceive.\nPast research has shown that high-fidelity face reconstruction with personal\navatars in VR is possible under laboratory conditions with high-cost hardware.\nIn this paper, we propose one of the first low-cost systems for this task which\nuses only open source, free software and affordable hardware. Our approach is\nto track the user's face underneath the HMD utilizing a Convolutional Neural\nNetwork (CNN) and generate corresponding expressions with Generative\nAdversarial Networks (GAN) for producing RGBD images of the person's face. We\nuse commodity hardware with low-cost extensions such as 3D-printed mounts and\nminiature cameras. Our approach learns end-to-end without manual intervention,\nruns in real time, and can be trained and executed on an ordinary gaming\ncomputer. We report evaluation results showing that our low-cost system does\nnot achieve the same fidelity of research prototypes using high-end hardware\nand closed source software, but it is capable of creating individual facial\navatars with person-specific characteristics in movements and expressions.\n
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Speech2Anim Animació procedural d'avatars basada en anàlisi de vídeos
+AU  - Del Castillo Lite, Gerard
+PY  - 2018
+JO  - UPCommons institutional repository (Universitat Politècnica de Catalunya)
+AB  - En aquest document descrivim una plataforma per ajudar en la producció d'un dels aspectes que consumeixen més temps de la generació d'imatges per ordinador: l'animació. Aquesta plataforma utilitza eines d'avantguarda de múltiples camps com Machine Learning i Computer Vision
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Animació procedural d'avatars basada en anàlisi de vídeos
+AU  - Gerard Del Castillo Lite
+PY  - 2018
+JO  - RECERCAT (Consorci de Serveis Universitaris de Catalunya)
+AB  - En aquest document descrivim una plataforma per ajudar en la producció d'un dels aspectes que consumeixen més temps de la generació d'imatges per ordinador: l'animació. Aquesta plataforma utilitza eines d'avantguarda de múltiples camps com Machine Learning i Computer Vision
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - ISR-RobotHead v2.0: New Hardware and Software Modules
+AU  - Ricardo Manuel Teixeira Pereira
+PY  - 2019
+JO  - Estudo Geral (Universidade de Coimbra)
+AB  - Dissertação de Mestrado Integrado em Engenharia Electrotécnica e de Computadores apresentada à Faculdade de Ciências e Tecnologia
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - 多模态实时交互式数字人综述
+AU  - Du Ruiqi
+AU  - Yang Boai
+AU  - Zhou Fengbo
+AU  - Qu Wei
+AU  - LI TAO
+PY  - 2026
+JO  - Journal of Image and Graphics
+DO  - https://doi.org/10.11834/jig.250511
+AB  - 多模态实时交互式数字人作为新一代人机交互的核心载体，正随着多模态大模型、AR（augmented reality）/VR （virtual reality），以及5G（5th-generation mobile communication technology）/6G（6th-generation mobile communication technology）等技术的快速发展，逐步从传统的单模态输入方式，演进为融合语音、视觉、动作乃至情感信号的多模态自然交互形式。数字人本身也经历了从非交互式虚拟形象到具备语义理解、情感感知与主动响应能力的智能体的转变。本文从发展脉络、关键特征与技术体系三方面系统梳理了这一进程：首先回顾了数字人由静态展示向多模态交互演进的轨迹，突出其在沉浸感、实时响应与情感共鸣能力上的提升；随后重点剖析了建模、实时驱动与渲染三大核心技术，涵盖3D高斯溅射（3D gaussian splatting）、神经辐射场（neural radiance fields，NeRF）隐式表征、多模态融合驱动及神经渲染等前沿手段，揭示了高保真视觉呈现与低延迟交互之间的技术权衡；进一步提出了多模态数字人的通用系统框架，划分为感知、融合、生成与拓展四个层次，并总结了语言生成、情感语音合成与表情驱动等关键模块间的协同机制。未来，数字人技术的发展将更加注重轻量化部署、跨模态一致性保障与情感共生智能的实现，有望在教育培训、医疗健康、文化娱乐及人机协作等场景中，提供更加自然、可信且富有温度的人机交互体验。
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - AN LLM-DRIVEN SYSTEM FOR DOCTOR-PATIENT SIMULATION
+AU  - Akilan Amithasagaran
+PY  - 2026
+JO  - Scholar Works at UT Tyler (The University of Texas at Tyler)
+AB  - Effective physician-patient communication is fundamental to clinical competence, yet traditional simulation-based training methods using standardized patients and high-fidelity manikins are costly, resource-intensive, and difficult to scale. This dissertation presents CLiVR (Conversational Learning system in Virtual Reality), an LLM-driven system that integrates large language models and 3D avatars to simulate doctor-patient interactions for medical communication training. CLiVR addresses three key limitations in existing virtual reality medical training platforms. First, the system operates on standalone Meta Quest 3 hardware with realistic 3D patient avatars featuring synchronized lip movements and speech-based interaction. Second, CLiVR grounds LLM responses using a curated syndrome-symptom database, constraining patient dialogue to clinically accurate scenarios while preserving conversational flexibility. Third, the system employs sentiment analysis to classify trainee communication tone, providing quantitative feedback on empathy and interpersonal effectiveness. The system was evaluated through a user study with medical school faculty (n=13). Quantitative results indicated acceptance of the technology for teaching physician-patient interactions. Qualitative feedback identified the platform's value in providing repeatable practice opportunities while noting areas for enhancement including expanded patient diversity and integration of clinical data. These findings demonstrate the feasibility of LLM-driven VR systems as scalable supplements to traditional standardized patient training.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - DEEPTalk: Dynamic Emotion Embedding for Probabilistic Speech-Driven 3D Face Animation
+AU  - Jisoo Kim
+AU  - Jungbin Cho
+AU  - Joonho Park
+AU  - Soonmin Hwang
+AU  - Da Eun Kim
+AU  - Geon Kim
+AU  - Youngjae Yu
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - https://doi.org/10.48550/arxiv.2408.06010
+AB  - Speech-driven 3D facial animation has garnered lots of attention thanks to its broad range of applications. Despite recent advancements in achieving realistic lip motion, current methods fail to capture the nuanced emotional undertones conveyed through speech and produce monotonous facial motion. These limitations result in blunt and repetitive facial animations, reducing user engagement and hindering their applicability. To address these challenges, we introduce DEEPTalk, a novel approach that generates diverse and emotionally rich 3D facial expressions directly from speech inputs. To achieve this, we first train DEE (Dynamic Emotion Embedding), which employs probabilistic contrastive learning to forge a joint emotion embedding space for both speech and facial motion. This probabilistic framework captures the uncertainty in interpreting emotions from speech and facial motion, enabling the derivation of emotion vectors from its multifaceted space. Moreover, to generate dynamic facial motion, we design TH-VQVAE (Temporally Hierarchical VQ-VAE) as an expressive and robust motion prior overcoming limitations of VAEs and VQ-VAEs. Utilizing these strong priors, we develop DEEPTalk, a talking head generator that non-autoregressively predicts codebook indices to create dynamic facial motion, incorporating a novel emotion consistency loss. Extensive experiments on various datasets demonstrate the effectiveness of our approach in creating diverse, emotionally expressive talking faces that maintain accurate lip-sync. Our project page is available at https://whwjdqls.github.io/deeptalk\_website/
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Other Kinds of Mind There
+AU  - Trace Reddell
+PY  - 2023
+JO  - Dancecult
+DO  - https://doi.org/10.12801/1947-5403.2023.15.01.02
+AB  - Cognition in extended brain-body music systems becomes especially agile during psychedelic experience, necessitating a sonic rhetoric emphasizing transformative agency. Rooted in the recursive listening spaces of dub, three forms of psychedelic electronica—ambient house, trip-hop and glitch—foster an echological sensibility unique to records made largely from the bits and pieces of other recordings. In this article, longform albums representing each of these genres are offered as sonic pharmakomedia, pharmacologically activated non-human agencies that sustain psychedelic mind-machine systems. Managing the psychedelic experience by mediating set and setting through music selection is adopted in psychedelic research, therapy sessions and personal practices alike. I consider set and setting in terms of their contributions to a liminal sonic substance that facilitates encounters with non-human agencies. Putting indigenous shamanic practices in conversation with contemporary neuropsychopharmacology, sound studies and psychedelic music production, this article offers a diagnostic inventory of the effects of the sonic substance.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Chapter 1 Affect theory and performance intention
+AU  - Peta Tait
+PY  - 2021
+JO  - Directory of Open access Books (OAPEN Foundation)
+AB  - "Forms of Emotion analyses how drama, theatre and contemporary performance present emotion and its human and nonhuman diversity. This book explores the emotions, emotional feelings, mood, and affect, which make up a spectrum of ‘emotion’, to illuminate theatrical knowledge and practice and reflect the distinctions and debates in philosophy, neuroscience, psychology, and other disciplines. This study asserts that specific forms of emotion are intentionally unified in drama, theatre, and performance to convey meaning, counteract separation and subversively champion emotional freedom. The book progressively shows that the dramatic and theatrical representation of the nonhuman reveals how human dominance is offset by emotional connection with birds, animals, and the natural environment. This book will be of great interest to students and researchers interested in the emotions and affect in dramatic literature, theatre studies, performance studies, psychology, and philosophy as well as artists working with emotionally expressive performance."
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Visual Effects
+AU  - Newton Lee
+PY  - 2024
+JO  - Encyclopedia of Computer Graphics and Games
+DO  - https://doi.org/10.1007/978-3-031-23161-2_301304
+AB  - curves.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Sonic Citizenship, Aesthetics, and Ecological Awareness
+AU  - Vandsø, Anette; id_orcid 0000-0002-4767-6935
+PY  - 2025
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Thinking Beyond the Human: Design Approaches for Robots and AI in Opera
+AU  - Evelyn Ficarra
+AU  - Tim Hopkins
+AU  - Elizabeth Jochum
+AU  - Chris Kiefer
+PY  - 2024
+JO  - CONCEPT
+DO  - https://doi.org/10.37130/esmtzj69
+AB  - &#x0D; &#x0D; &#x0D; Opera has historically been a site for developing new and emerging technologies. More recently, opera has proven a rich environment for investigating future scenarios involving human-robot interaction and exploring the potential of robot performers. The explosion of enthusiasm for AI and the ubiquity of machine learning tools have created numerous possibilities for generating creative content in music, poetry, images, and choreography. This article outlines efforts to explore the creative possibilities of robots and AI through a dedicated workshop with researchers from diverse fields. Our goal is to begin thinking beyond the human to investigate what robot performers might look and behave like when designed from a relational rather than a representational approach. We provide a brief history of robots on stage, including the authors’ prior work developing original performances featuring robots and human performers. We describe our iterative design approach and low- fi prototypes, summarizing key insights from the workshop. Finally, we analyze the workshop outcomes and consider the trade-offs of working with existing robots and the possibilities for working with open, configurable systems. &#x0D; &#x0D; &#x0D;
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Abstraction Beats Realism: Physiological Visualizations Enhance Arousal Synchrony in VR Concert Recreations
+AU  - Xiaru Meng
+AU  - Yulan Ju
+AU  - Yan He
+AU  - M. Hoppe
+AU  - Kouta Minamizawa
+AU  - Jiawen Han
+AU  - Kai Kunze
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Live cultural experiences like concerts generate shared physiological arousal among audience members, a collective resonance that contributes to their emotional power. Recreating such experiences in virtual reality therefore requires not just audiovisual fidelity, but reproduction of this physiological dimension. Yet current VR evaluation methods rely on post-hoc self-reports that interrupt immersion and cannot capture moment-to-moment arousal dynamics. We propose cross-temporal physiological synchrony as an unobtrusive methodology for evaluating VR cultural recreations: measuring how closely a VR participant's arousal patterns align with those of the original live audience. In a two-phase study, we recorded electrodermal activity from 40 live concert attendees, then created three VR recreations with varying abstraction levels (realistic 360-degree video, mixed video-plus-visualization, and fully abstract physiological representations) and measured synchrony with 22 laboratory participants using Dynamic Time Warping. Contrary to assumptions favoring realism, abstract visualizations achieved the strongest synchrony with live audiences. During musical climaxes, the abstract condition maintained correlation while realistic video showed none. These findings suggest that abstract physiological representations may be more effective than realistic footage for evoking authentic collective engagement in VR cultural recreations.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - From VR to Transactional Art
+AU  - MoBen Benayoun
+PY  - 2019
+JO  - CityU Scholars
+AB  - ISEA2019 x Hyundai Motorstudio Seoul (Keynote Speaker)
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Prompt-to-Gesture: Measuring the Capabilities of Image-to-Video Deictic Gesture Generation
+AU  - Hassan Ali
+AU  - Doreen Jirak
+AU  - Luca Müller
+AU  - Stefan Wermter
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Gesture recognition research, unlike NLP, continues to face acute data scarcity, with progress constrained by the need for costly human recordings or image processing approaches that cannot generate authentic variability in the gestures themselves. Recent advancements in image-to-video foundation models have enabled the generation of photorealistic, semantically rich videos guided by natural language. These capabilities open up new possibilities for creating effort-free synthetic data, raising the critical question of whether video Generative AI models can augment and complement traditional human-generated gesture data. In this paper, we introduce and analyze prompt-based video generation to construct a realistic deictic gestures dataset and rigorously evaluate its effectiveness for downstream tasks. We propose a data generation pipeline that produces deictic gestures from a small number of reference samples collected from human participants, providing an accessible approach that can be leveraged both within and beyond the machine learning community. Our results demonstrate that the synthetic gestures not only align closely with real ones in terms of visual fidelity but also introduce meaningful variability and novelty that enrich the original data, further supported by superior performance of various deep models using a mixed dataset. These findings highlight that image-to-video techniques, even in their early stages, offer a powerful zero-shot approach to gesture synthesis with clear benefits for downstream tasks.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Human-Centric Content Generation with Diffusion Models: A Survey
+AU  - Songlin Yang
+AU  - Yueming Lyu
+AU  - Ziyuan Chen
+AU  - Yang Li
+AU  - Beibei Dong
+AU  - Xiaoxuan Han
+AU  - Pei Yang
+AU  - Ziye Wang
+AU  - Anyi Rao
+AU  - Ziwei Liu
+AU  - Jing Dong
+AU  - Hongbo Fu
+AU  - Caifeng Shan
+AU  - Xiaoming Liu
+AU  - Liang Wang
+AU  - Chenyang Si
+PY  - 2026
+DO  - https://doi.org/10.36227/techrxiv.177138906.63173113/v1
+AB  - Human-centric content generation, where faces, bodies, and their behaviors are the central subjects, has become a pivotal direction in the era of AI-generated content (AIGC). It encompasses a broad spectrum of tasks, ranging from appearance-level editing to motion-driven synthesis, enabling diverse real-world applications. Compared to generic content generation, human-centric generation poses stricter requirements, demanding not only high visual fidelity but also accurate identity preservation, fine-grained controllability, temporal and cross-view consistency, and strong generalization across scenarios. Diffusion models provide a powerful foundation for addressing these challenges. Their probabilistic denoising formulation enables stable optimization, broad mode coverage, and flexible conditioning mechanisms, making them particularly well-suited for human-centric modeling. In this survey, we organize diffusion-based human-centric generation through a two-axis perspective that captures both task-level categorization and technical analysis. From the task axis, we categorize generation problems by the nature of the human subject and its dynamics, encompassing facial and full-body content, appearance-oriented and motion-driven synthesis, as well as the driving modalities that condition generation. From the technical axis, we analyze how these tasks are addressed by diffusion models, examining core requirements-accuracy, controllability, consistency, and generalization-and contrasting models trained from scratch with approaches adapted from pretrained models. Beyond this taxonomy, we review the foundational components underlying these tasks and conclude by summarizing open challenges and future research directions. Overall, this survey provides a unified and task-grounded roadmap for diffusion-based human-centric generation, offering a structured lens to understand existing methods, identify design trade-offs, and guide future research in this rapidly evolving field. To support the community, a curated list of literature is maintained at Awesome-Diffusion-Human-Centric.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Analyse automatique de la confiance au cours d'une interaction homme-robot par descripteurs multi-modaux et architectures neuronales récurrentes
+AU  - Marc Hulcelle
+PY  - 2023
+JO  - theses.fr (ABES)
+AB  - La confiance est une notion importante en interaction homme-robot puisqu'elle impacte la qua-lite des relations entre les partenaires d'interaction et ainsi les performances de la tâche en cours. Les recherches autour de la confiance se sont essentiellement circonscrites autour des analyses des effets socio-psychologiques sur l'utilisateur du design du robot, ou de son comportement. Les mesures de la confiance se font généralement au début et fin de l'interaction par des questionnaires remplis par les utilisateurs eux-mêmes. Dans cette thèse, nous nous intéressons à une analyse de la dynamique de la confiance conduite régulièrement tout au long de l'interaction. Comme les approches usuelles de Psychologie dites mentalistes ne nous permettent pas de faire ceci, nous faisons appel aux théories de la Sociologie Interactioniste afin d'établir un schéma de codage TURIN (Trust in hUman Robot INteraction) dédié à cela. Ensuite, nous utilisons des outils de Machine Learning afin de développer des modèles d'analyse automatique de la confiance. Nous proposons une nouvelle méthodologie permettant de conduire l'analyse au cours de l'interaction, en s'appuyant sur des approches simples dans un premier temps, puis sur une nouvelle architecture neuronale récurrente dans un deuxième temps. Nous analysons ensuite nos modèles afin de déterminer les indices comportementaux les plus pertinents et comprendre les types d'erreur que ceux-ci commettent.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Translating Life Experience into Experiential Narratives Through Designing for Presence in VR
+AU  - Daniel Martyn Bacchus
+PY  - 2025
+JO  - Sheffield Hallam University
+DO  - https://doi.org/10.7190/shu-thesis-00768
+AB  - This enquiry extends practical understanding of how designing for presence in VR may translate life experiences into virtual reality (VR) experiential narratives. The enquiry includes collaborative research projects undertaken with individuals who shared their life experiences for translation into VR experiential narratives. Through their individual perspectives, they challenge complex, practical understandings of presence and enhance critical examination of how presence may be actively experienced through making and engaging with VR works. This enquiry produced three VR experiential narrative works: ‘Life is Beautiful. Always.’ – A translation of the life experience of multi-disciplinary artist, Marcel Schreur; oral cancer and vascular dementia survivor. This work, co-designed with Schreur, translates physical characteristics of Schreur’s condition into the embodied capacities of VR. ‘I Look for Them’ – Translates the life experiences of Ivanna Maszczak, a Ukrainian and survivor of the Soviet Gulag. This project considers appropriate VR design methods to translate Maszczak’s life experiences in collaboration with her and supports the interpretation of a VR experiential narrative based on her experiences. ‘Be That Ocean’ – A work that re-visits collaboration with Maszczak to explore the embodied, responsive capacities of presence in VR to encourage affective, embodied relationality with Maszczak’s experiences. Presence is understood to be the central defining quality of embodied engagement with VR experience; where a sense of embodied self and agency becomes manifest through active engagement with the phenomenal capacities of VR. By exploring some of the core properties of VR that relate to presence through a review of contemporary academic research and active engagement with VR design, the enquiry examines how designing for presence encourages affective, subjective relationships with VR experiential narratives. Through collaborative methodologies, the enquiry explores where collaborative VR design methods actively include collaborators in the production of VR works that translate aspects of their lives. This critically examines issues of authorship in the production of VR experiential narrative works and extends understanding of how VR can be used ethically as an experiential narrative platform. The enquiry critically examines how strategies to design for presence in VR invite affective, embodied engagement with translations of my collaborator’s life experiences, and where this encourages an embodied knowledge of their experiences in a way that is unique to VR. This yields insight into the nuances of designing for presence within VR experiential narratives. It contributes to knowledge within contemporary critical debates on the creative possibilities and ethical limitations of VR as an experiential narrative platform.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Investigation of police decision making using combined EEG and virtual reality methods
+AU  - Nicholas Alexander
+PY  - 2020
+JO  - Aston Publications Explorer (Aston University)
+DO  - https://doi.org/10.48780/publications.aston.ac.uk.00042445
+AB  - Police officers in the UK are granted additional powers to allow them to protect life and property crime. Of these powers, the sanction to use stopping, potentially lethal, force given to Authorised Firearms Officers (AFO) is arguably the most salient. Each decision made by an AFO to discharge their firearm or not has great impact and so it is important we research the cognitive processes that lead to such a decision.One challenge of researching these cognitive processes is eliciting ecologically valid behaviour while maintaining internal validity. We approached this challenge by developing combined electroencephalography (EEG) and virtual reality research methods. Using these methods, we produced scenarios that reflected features of AFO training. First, we tested simple versions of the scenarios on a novice population. Following this, we increased the complexity of the scenarios and collected data from both AFOs and novices.We found that participants were fastest when responding to threatening scenarios. Further, AFOs had consistently faster response times than novices. In line with similar ‘Go/No-Go’ paradigms, we found greater increases in pre-response frontal-midline theta when participants did not shoot versus when they did. Comparisons of EEG between AFOs and novices revealed greater pre-response increases in frontal-midline theta and central delta when they equipped a firearm. Greater differences in delta activity were also observed between different levels of threat in the AFO group.Together, these findings suggest that differences in performance between experts and novices may be due to their greater attention towards threat. Further investigation of expert decision making should build on our use of naturalistic stimuli and expert participants to ensure that findings are ecologically valid.With increasing accessibility of modern game engines and virtual reality technology, this approach will be beneficial to researchers in many fields where ecological validity is required.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Investigating Visuo-Haptic Interaction Fidelity and Display Metaphors on Near-Field Fine Motor Selection and Manipulation Tasks in Virtual Reality
+AU  - David Brickler
+PY  - 2021
+JO  - TigerPrints (Clemson University)
+AB  - Precision tasks are a very important part of virtual reality (VR). There are a wide variety of scenarios in virtual environments that employ these kinds of tasks, such as industrial machinery, electrical engineering, and robotic surgery. These precision tasks are much more effective when the apparatus is situated in a near-field space (at a range of about arm’s reach), so in order to optimize the experience in these tasks, it is important to maximize the realism of sensory fidelity. To this end, increasing sensory fidelity by adding cues such as haptic feedback and depth perception are key to regulating the perception-action cycle, which is the feedback loop in which users calibrate their actions to adapt to the sensory feedback they are given. In addition, the method that is used for tracking hand movements can play a very important role in determining how users interact with their environment. Hand movements in VR are not limited simply to the virtual hand matching the physical hand movements, as virtual movements can be scaled, offset, and redirected to fit the needs of the task design. Finally, precision tasks are mainly quantified by means of speed and accuracy, and those two cues are often in a trade-off. For this research, Fitts’ law is important in predicting this trade-off. To investigate these concepts, three experiments were conducted to determine how the perception-action cycle can be manipulated by changing sensory fidelity, interaction fidelity, and spatial distortions.\nThe first experiment was an evaluation of user performance and calibration in a pick-and-place task in the presence or absence of haptic feedback and stereoscopic rendering. This experiment used a stereoscopic 3D TV as an immersive head-tracked display, and it used the PHANToM OMNI haptic device to create a sensation of force feedback. This experiment was designed to determine if haptic feedback, stereoscopic rendering, and spatial distortion affected user performance by the metrics of speed, accuracy, and economy of movement. The findings of this experiment revealed that haptic feedback and stereoscopic viewing improved this type of performance, and spatial distortions hindered it as well. In addition, as the level of sensory fidelity and spatial distortions became less immersive, users were required to make larger calibrations, which could be problematic in situations where quick calibrations are important.\nThe second experiment was an evaluation of the speed-accuracy trade-off through the lens of Fitts' law. The study that was originally used as a basis for Fitts' law investigated performance in both selection and manipulation tasks, but only selection tasks are widely studied in the relevant literature, with manipulation tasks only recently being the subject of focus. The second study used a ring transfer task similar to the disc transfer task from Fitts' original study to determine how pick-and-place tasks comply with the predictive model of Fitts' law. In addition, this study aimed to determine the effects of haptic feedback, depth perception, and spatial distortion on task throughput as defined by Fitts' law. The findings from this study revealed that haptic feedback and visuo-proprioceptive mismatch affected movement time and index of performance. Finally, the correlation between difficulty and time was moderately strong, but there are more factors to consider when applying Fitts' law to manipulation tasks.\nThe final experiment evaluated the effects of screen parallax and vergence-accommodation conflicts on speed, accuracy, and economy of movement in a pick-and-place task. Specifically, this research aimed to determine if user performance was stronger in positive screen parallax (in front of the screen) or negative screen parallax (behind the screen). In negative screen parallax space, the display can render more levels of depth more finely than in positive screen parallax space. In addition, vergence-accommodation conflicts can be different in positive screen parallax space than in negative screen parallax space specifically because the convergence point is behind the focus point in positive parallax while it is behind the focus point in negative parallax. The results of the study showed that user performance was stronger in negative parallax, likely due to improved distance judgments. This held true both when moving between parallax zones and within the same parallax zone.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Service robots have entered the game
+AU  - Hongjun Ye
+AU  - Hasan Ayaz
+AU  - Rajneesh Suri
+PY  - 2021
+DO  - https://doi.org/10.17918/00000812
+AB  - Research and practice in Human-Robot-Interaction often focus on improving the human-likeness of the robots. Developers often place their focus on how to make robots more human-like, aesthetically (e.g., facial features), functionally (e.g., finger movements), or both. However, these types of improvements can be costly. Through a series of studies, in the first essay, I find that customers may not perceive humanoid robots to be superior to other self-service technology products (SSTs) such as kiosks. Additionally, customers expectation of service performance by humanoid robots is guided by their past experiences with SSTs. In the second essay, I propose that to enhance the evaluation of service robots, providers will need to increase the perceived liveliness of the robots. To assess this prediction, in addition to traditional methods (e.g., surveys), I employ a multi-modal approach that measures perceptions, behavioral reactions, and neuro-physiological responses to a lively humanoid robot.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - On electric owls : implicit life-stories of robots and their impact on human empathy
+AU  - Palash Nandy
+PY  - 2016
+JO  - DSpace@MIT (Massachusetts Institute of Technology)
+AB  - Thesis: S.M., Massachusetts Institute of Technology, School of Architecture and Planning, Program in Media Arts and Sciences, 2016.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Implicit life-stories of robots and their impact on human empathy
+AU  - Palash Nandy
+PY  - 2016
+JO  - DSpace@MIT (Massachusetts Institute of Technology)
+AB  - Thesis: S.M., Massachusetts Institute of Technology, School of Architecture and Planning, Program in Media Arts and Sciences, 2016.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Indra : exploring human agency and creative collaboration with embodied AI robotic systems
+AU  - ナカガワ, マリナ
+AU  - ミナミザワ, コウタ
+AU  - Nakagawa, Marina
+AU  - Minamizawa, Kouta
+AU  - 中川, 真里奈
+AU  - 南澤, 孝太
+PY  - 2025
+JO  - KeiO Associated Repository of Academic Resources (Keio University)
+AB  - 修士学位論文. 2025年度メディアデザイン学 第1173号
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Entanglement : reimaging the crystal-image through the quantum lens
+AU  - John Robert Janson-Moore
+PY  - 2018
+JO  - UTS ePRESS (University of Technology Sydney)
+AB  - What is a photograph? What can a photograph be? This doctorate synthesises quantum theory and post-structuralist discourse, within a media-arts context, to examine photography in new ways. Rather than the conventionally held view of the photograph as a static, purely material object, this exegesis argues that the photograph is better understood as a relational, fluctuating process. The identity of photography, its operation and the resulting formal and narrative consequences are the main areas of this inquiry. The original contribution that this doctorate makes towards research and creative practice is to provide a unique understanding of how photography operates through the philosophical lens of quantum science. Quantum theories such as ‘entanglement’, the ‘many-worlds interpretation’, the ‘uncertainty principle’ and ‘nonlocality’ are employed to consider photography as a destabilised and diffuse medium. Gilles Deleuze’s concept of the ‘crystal-image’ (1989) is applied to explore these questions within a media-arts setting. In this context, the actual and virtual converge, the real and the imaginary entwine, and the photographer, subject and spectator merge with the image itself. Together, quantum theory and Deleuzian post-structuralist discourse are engaged to reveal photography as an indeterminate and open-ended assemblage. The practice-led component of this doctorate, Duplicity, is a large-scale, site-specific photomedia installation that embodies these ideas. Out of this work, the concept of the intra-image is proposed as a novel interpretation of the photographic image – one that is fragmented, entangled and relational. This research aims to contribute towards work by scholars and image-makers operating in the domain of photomedia, within a media-arts context.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - James Ensor, Paul Haesaerts and Cinéma Critique in 'Masques et Visages de James Ensor' (1952) and 'Moi, Ensor' (1972)
+AU  - Joséphine Vandekerckhove
+PY  - 2019
+JO  - Ghent University Academic Bibliography (Ghent University)
+AB  - Late nineteenth-century artist James Ensor proved to be a beloved subject for Belgian filmmakers such as Charles Dekeukeleire, Henri Storck, André Cauvin, and Luc de Heusch, who contributed to a veritable boom of mid-century high-quality experimental art documentaries. Highly aware of the power of modern media himself, Ensor showed a great interest in film as well, and he often got involved in the production of documentaries on his artworks. Notwithstanding the significance of the cinematic explorations of his oeuvre, hitherto the interconnections between Ensor’s artistry and cinema have never been substantially investigated. Aiming to remedy this overlooked intersection of art and film, this article focuses on the representation of Ensor in the oeuvre of leading art historian-cum-filmmaker Paul Haesaerts. Following his concept of cinéma critique, Haesaerts’s exceptional 1952 film Masques et visages de James Ensor is a brilliant piece of art analysis. It self-consciously touches upon the ontological boundaries between Ensor’s visual arts and cinema as it wavers between stillness and movement, and between pictorial surface and cinematic space. Drawing on press articles, original archival research, and textual and film analysis, this article investigates how Haesaerts creates a specific cinematic syntax to analyze the formal elements of Ensor’s paintings. In addition, it takes Masques et visages de James Ensor as a starting point for discussions on broader themes concerning the Ensor scholarship, such as Ensor’s affinities with Belgian cinema; the convergence of Ensor’s pictorial strategies and cinematography; and the impact of experimental art documentaries on the reception of Ensor’s work by both filmmakers and art critics.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Comedy in the ludonarrative
+AU  - Oskari Kallio
+PY  - 2018
+JO  - Aaltodoc (Aalto University)
+AB  - Although humor is a prevalent component of numerous video games, thus far it has not been converted to an established genre of its own. Comedy—the deliberate act to harness and perform humor—represents one, but an important segment of the emotional range that games should aspire to cover in order for them to be considered an artistic medium. This study examines the prospects, but also the challenges, that interactivity introduces to comedic narratives. The theoretical substructure of this thesis comes from the academic field of humor studies, and from various expert opinions as well. Ludonarrative comedy is approached through examples that illustrate trends that can be discerned from games that introduce humor through their narrative and gameplay-related, i.e. ludic, elements. The findings confirm the initial hypothesis that there are enough conventions present for ludonarrative comedy genre to surface. As a conclusion for the findings, a proposition for a general framework for defining comedic video games is presented.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Change blindness: eradication of gestalt strategies
+AU  - Steve Wilson
+AU  - Paul Goddard
+PY  - 2011
+JO  - Lincoln Repository (University of Lincoln)
+DO  - https://doi.org/10.1068/v110304
+AB  - Arrays of eight, texture-defined rectangles were used as stimuli in a one-shot change blindness (CB) task where there was a 50% chance that one rectangle would change orientation between two successive presentations separated by an interval. CB was eliminated by cueing the target rectangle in the first stimulus, reduced by cueing in the interval and unaffected by cueing in the second presentation. This supports the idea that a representation was formed that persisted through the interval before being 'overwritten' by the second presentation (Landman et al, 2003 Vision Research 43149–164]. Another possibility is that participants used some kind of grouping or Gestalt strategy. To test this we changed the spatial position of the rectangles in the second presentation by shifting them along imaginary spokes (by ±1 degree) emanating from the central fixation point. There was no significant difference seen in performance between this and the standard task [F(1,4)=2.565, p=0.185]. This may suggest two things: (i) Gestalt grouping is not used as a strategy in these tasks, and (ii) it gives further weight to the argument that objects may be stored and retrieved from a pre-attentional store during this task.
+DB  - OpenAlex
+ER  - 
+
+TY  - JOUR
+TI  - Visual, spatial and temporal quality in video-based reconstruction of people: Achieving, prototyping and evaluating
+AU  - Rob Aspin
+PY  - 2014
+JO  - University of Salford Institutional Repository (University of Salford)
+AB  - Capturing, recreating and representing a high fidelity virtual representation of the dynamic human form has long been a target for a diverse range of applications including tele-presence, games, film and TV special effects. The complexity of the challenge, to achieve a lifelike, faithful and believable representation, is such that a wide range of techniques and approaches have been developed. These are both due to research lead curiosity and requirements to address specific objective for particular problems.&#13;\n&#13;\nThis work starts from a novel standpoint: that the processes of surfacing, tessellation and texturing, commonly used in 3D reconstruction, are computationally expensive and un-necessary. This work argues that by integrating the reconstruction and rendering processes into a single process that is aligned with the architecture of modern graphics hardware, a lightweight component solution can be achieved that is suitable for application on the end user systems within the many application domains. &#13;\n&#13;\nIn order to achieve this aim the research undertaken seeks to both define an appropriate technique and develop detailed understanding of the reconstruction process pipeline and impacting factors. This is achieved through a complementary investigation of the tools and frameworks that are necessary to support iterative development of the approach with reliable, repeatable objective assessment. This reasons that by understanding the nature of the capture, reconstruction and presentation pipeline and by objective evaluation of the emerging reconstruction techniques this research will define an approach for 3D video based reconstruction that effectively utilises the processing potential of a single system to deliver acceptable levels of performance (speed) and fidelity (visual quality) for a componentised, multi-purpose 3D reconstruction and rendering solution. &#13;\n&#13;\nThis thesis describes the research that has driven the evolution of technique and documents the iterations made. It presents a novel framework for experimentation and evaluation of the techniques and demonstrates how the use of these tools has enabled both rapid prototyping of approach and objective evaluation of improvement. The work concludes with a review of the approach taken and identifies approaches for evaluation of performance (speed) and fidelity (visual quality) that enable both repeatable experimentation within the research pipeline and reliable comparison of the end-to-end process against other techniques.
+DB  - OpenAlex
+ER  - 
+

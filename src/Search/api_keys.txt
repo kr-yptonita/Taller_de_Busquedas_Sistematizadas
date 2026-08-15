@@ -1,0 +1,7 @@
+# Configuración de Claves de API para Búsqueda Bibliométrica
+# Si tienes claves para estas bases de datos, ingrésalas a continuación.
+# Si no las tienes, el script omitirá la búsqueda en esa base de datos.
+
+SCOPUS_API_KEY=
+WOS_API_KEY=
+DIMENSIONS_API_KEY=

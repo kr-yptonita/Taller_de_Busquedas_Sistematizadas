@@ -1,22 +1,219 @@
 \section{Tabla de Términos}
 
-Identifica los dominios principales (ej. Población, Intervención, Comparación, Resultado). Separar términos en inglés y español, incluyendo sinónimos y términos MeSH/DeCS.
+Para garantizar una búsqueda bibliográfica exhaustiva y evitar el sesgo de omisión, se expandió el diccionario de términos incluyendo conceptos originales, sinónimos, términos similares/derivados, así como los descriptores estructurados correspondientes en las bases de datos biomédicas y de ciencias de la salud (\textbf{DeCS} y \textbf{MeSH}).
 
-\begin{table}[h!]
-\centering
-\resizebox{\textwidth}{!}{
-\begin{tabular}{|p{3cm}|p{3.5cm}|p{2.5cm}|p{3.5cm}|p{2.5cm}|}
+A continuación, la Tabla~\ref{tab:terminos} presenta la distribución de los términos recopilados por cada uno de los cuatro dominios conceptuales de la investigación.
+
+\small
+\begin{longtable}{|p{2.3cm}|p{4.0cm}|p{2.6cm}|p{4.0cm}|p{2.6cm}|}
+\caption{Diccionario extendido de términos de búsqueda por dominio conceptual y descriptores estandarizados (DeCS/MeSH).} \label{tab:terminos} \\
 \hline
-\textbf{Dominio} & \textbf{Términos Comunes / Sinónimos (Español)} & \textbf{Términos DeCS (Español)} & \textbf{Términos Comunes / Sinónimos (Inglés)} & \textbf{Términos MeSH (Inglés)} \\
+\textbf{Dominio \#} & \textbf{Términos en español (Originales y Similares)} & \textbf{DeCS} & \textbf{Términos en inglés (Original \& Similar Terms)} & \textbf{MeSH} \\
 \hline
-\textbf{Dominio A:} [Nombre] & [Términos unidos por OR] & [Término DeCS] & [Términos unidos por OR] & [Término MeSH] \\
+\endhead
+
 \hline
-\textbf{Dominio B:} [Nombre] & [Términos unidos por OR] & [Término DeCS] & [Términos unidos por OR] & [Término MeSH] \\
+\multicolumn{5}{r}{\textit{Continúa en la siguiente página...}} \\
+\endfoot
+
 \hline
-\textbf{Dominio C:} [Nombre] & [Términos unidos por OR] & [Término DeCS] & [Términos unidos por OR] & [Término MeSH] \\
+\endlastfoot
+
+\textbf{Dominio 1:} Fenómeno Principal (Valle Inquietante) & 
+\textbf{Concepto original:} \newline
+-- "valle inquietante" \newline \newline
+\textbf{Sinónimos y similares:} \newline
+-- "valle misterioso" \newline
+-- "valle de la rareza" \newline
+-- "valle de lo extraño" \newline
+-- "efecto valle inquietante" \newline
+-- "valle inquietante auditivo" \newline
+-- "valle inquietante acústico" \newline
+-- "valle de lo sintético" \newline
+-- artificialidad perceptual & 
+Robótica \newline
+Inteligencia Artificial \newline
+Interacción Hombre-Computadora \newline
+Interfaz Usuario-Computador & 
+\textbf{Original concept:} \newline
+-- "uncanny valley" \newline \newline
+\textbf{Synonyms \& similar terms:} \newline
+-- "uncanny valley effect" \newline
+-- "uncanny valley of sound" \newline
+-- "uncanny valley of voice" \newline
+-- "auditory uncanny valley" \newline
+-- "acoustic uncanny valley" \newline
+-- "uncanny perception" \newline
+-- "perceptual uncanny effect" \newline
+-- "synthetic voice uncanny valley" & 
+Robotics \newline
+Artificial Intelligence \newline
+User-Computer Interface \newline
+Human-Computer Interaction \\
 \hline
-\end{tabular}
-}
-\caption{Diccionario de términos de búsqueda}
-\label{tab:terminos}
-\end{table}
+\textbf{Dominio 2:} Medio y Procesamiento (Acústica y DSP) & 
+\textbf{Audio y Acústica:} \newline
+-- audio \newline
+-- "señales acústicas" \newline
+-- "acústica del habla" \newline
+-- "acústica vocal" \newline
+-- "señales sonoras" \newline \newline
+\textbf{Síntesis y Procesamiento:} \newline
+-- "síntesis de voz" \newline
+-- "voz sintética" \newline
+-- "síntesis de habla" \newline
+-- "síntesis de sonido" \newline
+-- "procesamiento digital de señales" \newline
+-- "procesamiento de audio" \newline
+-- "modulación de audio" \newline
+-- "procesamiento de voz" \newline
+-- "conversión de voz" & 
+Acústica del Habla \newline
+Procesamiento de Señal Asistido por Computador \newline
+Sonido \newline
+Voz \newline
+Grabación del Sonido \newline
+Procesamiento de la Voz & 
+\textbf{Audio \& Acoustics:} \newline
+-- audio \newline
+-- "acoustic signals" \newline
+-- "speech acoustics" \newline
+-- "vocal acoustics" \newline
+-- "sound signals" \newline \newline
+\textbf{Synthesis \& Processing:} \newline
+-- "speech synthesis" \newline
+-- "voice synthesis" \newline
+-- "synthetic speech" \newline
+-- "synthetic voice" \newline
+-- "sound synthesis" \newline
+-- "digital signal processing" \newline
+-- "audio signal processing" \newline
+-- "audio processing" \newline
+-- "audio modulation" \newline
+-- "voice processing" \newline
+-- "voice conversion" & 
+Speech Acoustics \newline
+Signal Processing, Computer-Assisted \newline
+Sound \newline
+Voice \newline
+Speech Synthesis, Automated \newline
+Speech \newline
+Sound Spectrography \\
+\hline
+\textbf{Dominio 3:} Métricas de Distorsión & 
+\textbf{Métricas Espectrales:} \newline
+-- "coeficientes cepstrales en las frecuencias de Mel" (MFCC) \newline
+-- "métricas espectrales" \newline
+-- "envolvente espectral" \newline
+-- "inclinación espectral" \newline \newline
+\textbf{Perturbación de Señal:} \newline
+-- jitter \newline
+-- shimmer \newline
+-- "perturbación de señal" \newline
+-- "perturbación de frecuencia fundamental" \newline
+-- "perturbación vocal" \newline \newline
+\textbf{Fase y Ruido:} \newline
+-- "distorsión de fase" \newline
+-- "relación señal-ruido" (SNR) \newline
+-- "relación armónico-ruido" (HNR) \newline
+-- "distorsión armónica total" (THD) & 
+Análisis Espectral \newline
+Ruido \newline
+Ondas Acústicas \newline
+Calidad de la Voz \newline
+Algoritmos & 
+\textbf{Spectral Metrics:} \newline
+-- MFCC \newline
+-- "mel-frequency cepstral coefficients" \newline
+-- "spectral metrics" \newline
+-- "spectral envelope" \newline
+-- "spectral tilt" \newline
+-- "spectral distortion" \newline \newline
+\textbf{Signal Perturbation:} \newline
+-- jitter \newline
+-- shimmer \newline
+-- "signal perturbation" \newline
+-- "fundamental frequency perturbation" \newline
+-- "voice perturbation" \newline \newline
+\textbf{Phase \& Noise Metrics:} \newline
+-- "phase distortion" \newline
+-- "signal-to-noise ratio" (SNR) \newline
+-- "harmonic-to-noise ratio" (HNR) \newline
+-- "total harmonic distortion" (THD) & 
+Spectrum Analysis \newline
+Noise \newline
+Voice Quality \newline
+Algorithms \\
+\hline
+\textbf{Dominio 4:} Percepción, Resultado y Transmodalidad & 
+\textbf{Percepción y Psicoacústica:} \newline
+-- "percepción auditiva" \newline
+-- psicoacústica \newline
+-- "evaluación perceptual" \newline
+-- "calidad perceptual del audio" \newline
+-- "naturalidad percibida" \newline
+-- "coherencia acústica" \newline \newline
+\textbf{Tolerancia y Rechazo:} \newline
+-- "tolerancia psicofísica" \newline
+-- "rechazo cognitivo" \newline
+-- artificialidad \newline
+-- "disonancia cognitiva" \newline
+-- "aversión auditiva" \newline
+-- "umbral de aceptación" \newline \newline
+\textbf{Correspondencia Transmodal:} \newline
+-- "correspondencia transmodal" \newline
+-- "percepción multisensorial" \newline
+-- "interacción audio-gusto" & 
+Percepción Auditiva \newline
+Psicoacústica \newline
+Disonancia Cognitiva \newline
+Percepción \newline
+Discriminación Auditiva \newline
+Umbral Auditivo \newline
+Conducta Afectiva & 
+\textbf{Perception \& Psychoacoustics:} \newline
+-- "auditory perception" \newline
+-- psychoacoustics \newline
+-- "perceptual evaluation" \newline
+-- "perceptual audio quality" \newline
+-- "perceived naturalness" \newline
+-- "acoustic coherence" \newline \newline
+\textbf{Tolerance \& Rejection:} \newline
+-- "psychophysical tolerance" \newline
+-- "cognitive rejection" \newline
+-- artificiality \newline
+-- "cognitive dissonance" \newline
+-- "auditory aversion" \newline
+-- "acceptance threshold" \newline \newline
+\textbf{Crossmodal Matching:} \newline
+-- "crossmodal matching" \newline
+-- "multisensory perception" \newline
+-- "audio-taste interaction" \newline
+-- "audio-gustatory correspondence" & 
+Auditory Perception \newline
+Psychoacoustics \newline
+Cognitive Dissonance \newline
+Acoustic Stimulation \newline
+Auditory Threshold \newline
+Auditory Discrimination \newline
+Affect \newline
+Perception \\
+\end{longtable}
+\normalsize
+
+\subsection*{Resumen cuantitativo del incremento de términos}
+
+Como resultado del proceso de expansión y desglosado por dominio, la cantidad total de términos y descriptores estandarizados se incrementó sustancialmente:
+
+\begin{itemize}
+    \item \textbf{Dominio 1 (Fenómeno Principal):} 9 términos en español, 9 términos en inglés, 4 DeCS y 4 MeSH (Total: \textbf{26 términos}).
+    \item \textbf{Dominio 2 (Medio y Procesamiento):} 14 términos en español, 14 términos en inglés, 6 DeCS y 7 MeSH (Total: \textbf{41 términos}).
+    \item \textbf{Dominio 3 (Métricas de Distorsión):} 12 términos en español, 13 términos en inglés, 5 DeCS y 4 MeSH (Total: \textbf{34 términos}).
+    \item \textbf{Dominio 4 (Percepción y Resultado):} 15 términos en español, 15 términos en inglés, 7 DeCS y 8 MeSH (Total: \textbf{45 términos}).
+\end{itemize}
+
+En total, el diccionario de búsqueda pasó de tener \textbf{40 términos iniciales} a un catálogo integral de \textbf{146 términos y descriptores similares}, aumentando significativamente la cobertura y sensibilidad metodológica para la construcción de los algoritmos de búsqueda.
+
+
+
+

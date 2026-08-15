@@ -1,17 +1,203 @@
-\section{Diagrama de Venn y operadores booleanos}
+\section{Diagrama de Venn y Operadores Booleanos}
 
-\textit{Inserta aquí las imágenes o representaciones de tus diagramas de Venn (uno para cada dominio a, b, c). Recuerda que cada círculo representa un dominio conteniendo el conjunto de sinónimos unidos por OR.}
+Para visualizar la estrategia de búsqueda, estructuramos nuestra lógica booleana a través de cuatro dominios principales que se intersectan. Cada círculo (o dominio) agrupa los sinónimos y términos relacionados mediante el operador \textbf{OR}, lo que amplía la recuperación de documentos dentro de ese concepto particular. La intersección central de todos los dominios se logra mediante el operador \textbf{AND}, lo que garantiza que los resultados obtenidos aborden de forma simultánea el fenómeno, el medio, la métrica de análisis y la percepción psicofísica.
 
-% Ejemplo de inclusión de imagen:
-% \begin{figure}[h!]
-%     \centering
-%     \includegraphics[width=0.5\textwidth]{ruta/a/tu/imagen.png}
-%     \caption{Diagrama de Venn del dominio}
-%     \label{fig:venn1}
-% \end{figure}
+\begin{itemize}
+    \item \textbf{Dominio 1:} Fenómeno Principal (Valle Inquietante).
+    \item \textbf{Dominio 2:} Medio y Procesamiento (Audio, acústica, síntesis y DSP).
+    \item \textbf{Dominio 3:} Métricas de Distorsión (MFCC, jitter, shimmer, fase).
+    \item \textbf{Dominio 4:} Percepción y Resultado (Psicoacústica, tolerancia).
+\end{itemize}
+
+\begin{figure}[h!]
+    \centering
+    \begin{tikzpicture}[scale=1.05, transform shape]
+        % Definición de colores con opacidad
+        \colorlet{circleA}{blue!40}
+        \colorlet{circleB}{red!40}
+        \colorlet{circleC}{green!40}
+        \colorlet{circleD}{orange!40}
+
+        % Coordenadas centrales de los 4 círculos
+        \def\r{3.8cm} % Radio de los círculos
+        \def\d{2.1} % Distancia al centro
+        
+        \coordinate (A) at (-\d, \d);
+        \coordinate (B) at (\d, \d);
+        \coordinate (C) at (-\d, -\d);
+        \coordinate (D) at (\d, -\d);
+
+        % Dibujo de los círculos
+        \draw[fill=circleA, opacity=0.6, draw=black, thick] (A) circle (\r);
+        \draw[fill=circleB, opacity=0.6, draw=black, thick] (B) circle (\r);
+        \draw[fill=circleC, opacity=0.6, draw=black, thick] (C) circle (\r);
+        \draw[fill=circleD, opacity=0.6, draw=black, thick] (D) circle (\r);
+
+        % Etiquetas de los dominios más centradas
+        \node[text width=4cm, align=center, font=\bfseries] at (-\d-0.7, \d+0.7) {Dominio 1\\(Valle Inquietante)};
+        \node[text width=4cm, align=center, font=\bfseries] at (\d+0.7, \d+0.7) {Dominio 2\\(Acústica y DSP)};
+        \node[text width=4cm, align=center, font=\bfseries] at (-\d-0.7, -\d-0.7) {Dominio 3\\(Métricas)};
+        \node[text width=4cm, align=center, font=\bfseries] at (\d+0.7, -\d-0.7) {Dominio 4\\(Percepción)};
+
+        % Texto de la intersección central
+        \node[font=\bfseries, text=black, align=center] at (0, 0) {LITERATURA\\OBJETIVA\\(1 $\wedge$ 2 $\wedge$ 3 $\wedge$ 4)};
+        
+        % Textos de intersecciones dobles
+        \node[font=\footnotesize, align=center] at (0, \d+0.8) {1 $\wedge$ 2};
+        \node[font=\footnotesize, align=center] at (0, -\d-0.8) {3 $\wedge$ 4};
+        \node[font=\footnotesize, align=center] at (-\d-0.8, 0) {1 $\wedge$ 3};
+        \node[font=\footnotesize, align=center] at (\d+0.8, 0) {2 $\wedge$ 4};
+
+    \end{tikzpicture}
+    \caption{Diagrama conceptual de la estrategia de búsqueda sistematizada, mostrando la intersección lógica (AND) de los cuatro dominios definidos.}
+    \label{fig:venn_diagram}
+\end{figure}
 
 \subsection*{Lógica de búsqueda y resultados esperados (Inglés)}
-[Describe qué esperas obtener con la combinación booleana de los dominios, es decir, la intersección]
+Al aplicar la cadena de búsqueda en inglés (intersecando los cuatro dominios), esperamos recuperar literatura científica, principalmente artículos de investigación en ingeniería acústica, procesamiento de voz y psicoacústica. Estos documentos deben analizar de manera cuantitativa cómo las variaciones en las métricas (ej. MFCC, jitter) inducen respuestas perceptuales y umbrales de tolerancia directamente vinculados al \textit{uncanny valley}.
 
 \subsection*{Lógica de búsqueda y resultados esperados (Español)}
-[Describe qué esperas obtener con la combinación booleana de los dominios, es decir, la intersección]
+En español, la intersección de los dominios busca recuperar literatura regional, estudios de caso o tesis de posgrado en repositorios de Iberoamérica. Aunque anticipamos que el volumen de resultados será sustancialmente menor que en inglés, esta búsqueda asegurará la inclusión de marcos metodológicos locales sobre psicoacústica aplicada y percepción de voces sintéticas en hispanohablantes.
+
+\section{Descripción de Intersecciones por Dominio}
+
+Para comprender la aportación de cada concepto a la búsqueda sistematizada, a continuación se detallan las intersecciones desde la perspectiva de cada dominio. Éstas se clasifican en \textbf{simples} (cruce con un dominio adicional), \textbf{múltiples} (cruce con dos dominios adicionales) y \textbf{complejas} (la intersección central de los cuatro dominios).
+
+\subsection*{Dominio 1: Fenómeno Principal (Valle Inquietante)}
+
+\begin{figure}[h!]
+    \centering
+    \begin{tikzpicture}
+        \coordinate (A) at (-1.5,0);
+        \coordinate (B) at (1.5,0);
+        \draw[fill=blue!30, opacity=0.7, thick] (A) circle (2cm);
+        \draw[fill=blue!10, opacity=0.7, thick] (B) circle (2cm);
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (-2,0) {Concepto\\original};
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (2,0) {Conceptos\\derivados};
+        \node[font=\footnotesize\bfseries] at (0,0) {OR};
+    \end{tikzpicture}
+    \caption{Sub-diagrama del Dominio 1: Unión de términos.}
+\end{figure}
+\begin{itemize}
+    \item \textbf{Intersecciones Simples:}
+    \begin{itemize}
+        \item \textbf{1 $\cap$ 2:} Estudios del valle inquietante que analizan señales acústicas o de voz generadas sintéticamente, sin profundizar en métricas objetivas.
+        \item \textbf{1 $\cap$ 3:} Investigaciones teóricas o de otro tipo sobre el valle inquietante que mencionan métricas de distorsión o error de forma genérica.
+        \item \textbf{1 $\cap$ 4:} Documentos enfocados puramente en la respuesta psicoacústica o de rechazo generada por el valle inquietante (ej. en robótica o animación).
+    \end{itemize}
+    \item \textbf{Intersecciones Múltiples:}
+    \begin{itemize}
+        \item \textbf{1 $\cap$ 2 $\cap$ 3:} Análisis paramétrico de voces en el valle inquietante a nivel de procesamiento de señales (DSP) y métricas.
+        \item \textbf{1 $\cap$ 2 $\cap$ 4:} Estudios sobre el rechazo cognitivo o la percepción auditiva al escuchar síntesis de voz en el umbral del valle inquietante.
+        \item \textbf{1 $\cap$ 3 $\cap$ 4:} Correlación entre métricas de distorsión y la percepción del valle inquietante, independientemente del medio de estudio.
+    \end{itemize}
+    \item \textbf{Intersecciones Complejas:}
+    \begin{itemize}
+        \item \textbf{1 $\cap$ 2 $\cap$ 3 $\cap$ 4:} Literatura objetiva de la revisión: Estudios que evalúan la respuesta psicoacústica en humanos al escuchar síntesis de voz, correlacionándola matemáticamente con métricas de distorsión en el contexto del valle inquietante.
+    \end{itemize}
+\end{itemize}
+
+\subsection*{Dominio 2: Medio y Procesamiento (Acústica y DSP)}
+
+\begin{figure}[h!]
+    \centering
+    \begin{tikzpicture}
+        \coordinate (A) at (-1.5,0);
+        \coordinate (B) at (1.5,0);
+        \draw[fill=red!30, opacity=0.7, thick] (A) circle (2cm);
+        \draw[fill=red!10, opacity=0.7, thick] (B) circle (2cm);
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (-2,0) {Audio y\\Acústica};
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (2,0) {Síntesis y\\Procesamiento};
+        \node[font=\footnotesize\bfseries] at (0,0) {OR};
+    \end{tikzpicture}
+    \caption{Sub-diagrama del Dominio 2: Unión de subdominios.}
+\end{figure}
+\begin{itemize}
+    \item \textbf{Intersecciones Simples:}
+    \begin{itemize}
+        \item \textbf{2 $\cap$ 1:} (Ver 1 $\cap$ 2). Aplicación de procesamiento de audio en estudios del valle inquietante.
+        \item \textbf{2 $\cap$ 3:} Medición de parámetros como MFCC, jitter y shimmer en señales acústicas puras (ej. mejora de calidad en telecomunicaciones).
+        \item \textbf{2 $\cap$ 4:} Evaluación general de la psicoacústica y percepción humana frente a señales de audio y síntesis de voz.
+    \end{itemize}
+    \item \textbf{Intersecciones Múltiples:}
+    \begin{itemize}
+        \item \textbf{2 $\cap$ 1 $\cap$ 3:} (Ver 1 $\cap$ 2 $\cap$ 3).
+        \item \textbf{2 $\cap$ 1 $\cap$ 4:} (Ver 1 $\cap$ 2 $\cap$ 4).
+        \item \textbf{2 $\cap$ 3 $\cap$ 4:} Estudios psicoacústicos que determinan cómo variaciones en parámetros como jitter o MFCC afectan la percepción auditiva (independientes del valle inquietante).
+    \end{itemize}
+    \item \textbf{Intersecciones Complejas:}
+    \begin{itemize}
+        \item \textbf{2 $\cap$ 1 $\cap$ 3 $\cap$ 4:} Idéntica para todos los dominios (Núcleo de la investigación).
+    \end{itemize}
+\end{itemize}
+
+\subsection*{Dominio 3: Métricas de Distorsión}
+
+\begin{figure}[h!]
+    \centering
+    \begin{tikzpicture}
+        \coordinate (A) at (0,1.2);
+        \coordinate (B) at (-1.5,-0.8);
+        \coordinate (C) at (1.5,-0.8);
+        \draw[fill=green!30, opacity=0.7, thick] (A) circle (2cm);
+        \draw[fill=green!20, opacity=0.7, thick] (B) circle (2cm);
+        \draw[fill=green!10, opacity=0.7, thick] (C) circle (2cm);
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (0,2.2) {Métricas\\Espectrales};
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (-2,-1.5) {Perturbación\\de Señal};
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (2,-1.5) {Métricas de\\Fase y Ruido};
+        \node[font=\footnotesize\bfseries] at (0,0) {OR};
+    \end{tikzpicture}
+    \caption{Sub-diagrama del Dominio 3: Unión de subdominios.}
+\end{figure}
+\begin{itemize}
+    \item \textbf{Intersecciones Simples:}
+    \begin{itemize}
+        \item \textbf{3 $\cap$ 1:} (Ver 1 $\cap$ 3).
+        \item \textbf{3 $\cap$ 2:} (Ver 2 $\cap$ 3).
+        \item \textbf{3 $\cap$ 4:} Relación aislada entre métricas de error y tolerancias psicofísicas teóricas.
+    \end{itemize}
+    \item \textbf{Intersecciones Múltiples:}
+    \begin{itemize}
+        \item \textbf{3 $\cap$ 1 $\cap$ 2:} (Ver 1 $\cap$ 2 $\cap$ 3).
+        \item \textbf{3 $\cap$ 1 $\cap$ 4:} (Ver 1 $\cap$ 3 $\cap$ 4).
+        \item \textbf{3 $\cap$ 2 $\cap$ 4:} (Ver 2 $\cap$ 3 $\cap$ 4).
+    \end{itemize}
+    \item \textbf{Intersecciones Complejas:}
+    \begin{itemize}
+        \item \textbf{3 $\cap$ 1 $\cap$ 2 $\cap$ 4:} Idéntica para todos los dominios (Núcleo de la investigación).
+    \end{itemize}
+\end{itemize}
+
+\subsection*{Dominio 4: Percepción y Resultado}
+
+\begin{figure}[h!]
+    \centering
+    \begin{tikzpicture}
+        \coordinate (A) at (-1.5,0);
+        \coordinate (B) at (1.5,0);
+        \draw[fill=orange!30, opacity=0.7, thick] (A) circle (2cm);
+        \draw[fill=orange!10, opacity=0.7, thick] (B) circle (2cm);
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (-2,0) {Percepción y\\Psicoacústica};
+        \node[text width=2.5cm, align=center, font=\footnotesize\bfseries] at (2,0) {Tolerancia y\\Rechazo};
+        \node[font=\footnotesize\bfseries] at (0,0) {OR};
+    \end{tikzpicture}
+    \caption{Sub-diagrama del Dominio 4: Unión de subdominios.}
+\end{figure}
+\begin{itemize}
+    \item \textbf{Intersecciones Simples:}
+    \begin{itemize}
+        \item \textbf{4 $\cap$ 1:} (Ver 1 $\cap$ 4).
+        \item \textbf{4 $\cap$ 2:} (Ver 2 $\cap$ 4).
+        \item \textbf{4 $\cap$ 3:} (Ver 3 $\cap$ 4).
+    \end{itemize}
+    \item \textbf{Intersecciones Múltiples:}
+    \begin{itemize}
+        \item \textbf{4 $\cap$ 1 $\cap$ 2:} (Ver 1 $\cap$ 2 $\cap$ 4).
+        \item \textbf{4 $\cap$ 1 $\cap$ 3:} (Ver 1 $\cap$ 3 $\cap$ 4).
+        \item \textbf{4 $\cap$ 2 $\cap$ 3:} (Ver 2 $\cap$ 3 $\cap$ 4).
+    \end{itemize}
+    \item \textbf{Intersecciones Complejas:}
+    \begin{itemize}
+        \item \textbf{4 $\cap$ 1 $\cap$ 2 $\cap$ 3:} Idéntica para todos los dominios (Núcleo de la investigación).
+    \end{itemize}
+\end{itemize}

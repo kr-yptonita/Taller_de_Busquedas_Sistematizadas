@@ -1,13 +1,107 @@
 \section{Algoritmo de búsqueda integrado}
 
-\textit{Sustituye ``a'', ``b'' y ``c'' por tus términos reales y dominios para obtener la intersección.}
+El diseño de la estrategia de búsqueda sistematizada parte de una formulación canónica o \textbf{Algoritmo General}, el cual resulta de la intersección lógica estricta (\textbf{AND}) de todos los términos definidos en los cuatro dominios conceptuales (\textit{Fenómeno $\wedge$ Medio $\wedge$ Métricas $\wedge$ Percepción}).
 
-\subsection*{Algoritmo en Inglés}
+\subsection*{Algoritmo General de Búsqueda (Canónico / Cuatro Dominios)}
+
+Este algoritmo representa la expresión completa de la pregunta de investigación en la sintaxis booleana universal, exigiendo la presencia simultánea de al menos un término de cada uno de los cuatro dominios.
+
+\textbf{Inglés (Cadena completa de 4 dominios):}
 \begin{verbatim}
-([Términos Dominio A]) AND ([Términos Dominio B]) AND ([Términos Dominio C])
+("uncanny valley" OR "uncanny valley effect" OR "uncanny valley of sound" 
+OR "uncanny valley of voice" OR "auditory uncanny valley" 
+OR "acoustic uncanny valley" OR "uncanny perception" 
+OR "perceptual uncanny effect" OR "synthetic voice uncanny valley") 
+AND (audio OR "acoustic signals" OR "speech acoustics" OR "vocal acoustics" 
+OR "sound signals" OR "speech synthesis" OR "voice synthesis" 
+OR "synthetic speech" OR "synthetic voice" OR "sound synthesis" 
+OR "digital signal processing" OR "audio signal processing" 
+OR "audio processing" OR "audio modulation" OR "voice conversion") 
+AND (MFCC OR "mel-frequency cepstral coefficients" OR "spectral metrics" 
+OR "spectral envelope" OR "spectral tilt" OR "spectral distortion" 
+OR jitter OR shimmer OR "signal perturbation" 
+OR "fundamental frequency perturbation" OR "voice perturbation" 
+OR "phase distortion" OR "signal-to-noise ratio" OR SNR 
+OR "harmonic-to-noise ratio" OR HNR OR "total harmonic distortion" OR THD) 
+AND ("auditory perception" OR psychoacoustics OR "perceptual evaluation" 
+OR "perceptual audio quality" OR "perceived naturalness" 
+OR "acoustic coherence" OR "psychophysical tolerance" 
+OR "cognitive rejection" OR artificiality OR "cognitive dissonance" 
+OR "auditory aversion" OR "acceptance threshold" OR unnaturalness 
+OR "crossmodal matching" OR "multisensory perception" 
+OR "audio-taste interaction" OR "audio-gustatory correspondence")
 \end{verbatim}
 
-\subsection*{Algoritmo en Español}
+\textbf{Español (Cadena completa de 4 dominios):}
 \begin{verbatim}
-([Términos Dominio A]) AND ([Términos Dominio B]) AND ([Términos Dominio C])
+("valle inquietante" OR "valle misterioso" OR "valle de la rareza" 
+OR "valle de lo extraño" OR "efecto valle inquietante" 
+OR "valle inquietante auditivo" OR "valle inquietante acústico" 
+OR "valle de lo sintético" OR "artificialidad perceptual") 
+AND (audio OR "señales acústicas" OR "acústica del habla" 
+OR "acústica vocal" OR "señales sonoras" OR "síntesis de voz" 
+OR "voz sintética" OR "síntesis de habla" OR "síntesis de sonido" 
+OR "procesamiento digital de señales" OR "procesamiento de audio" 
+OR "modulación de audio" OR "procesamiento de voz" OR "conversión de voz") 
+AND (MFCC OR "coeficientes cepstrales" OR "métricas espectrales" 
+OR "envolvente espectral" OR "inclinación espectral" OR jitter 
+OR shimmer OR "perturbación de señal" 
+OR "perturbación de frecuencia fundamental" OR "perturbación vocal" 
+OR "distorsión de fase" OR "relación señal-ruido" OR SNR 
+OR "relación armónico-ruido" OR HNR OR "distorsión armónica total" OR THD) 
+AND ("percepción auditiva" OR psicoacústica OR "evaluación perceptual" 
+OR "calidad perceptual del audio" OR "naturalidad percibida" 
+OR "coherencia acústica" OR "tolerancia psicofísica" 
+OR "rechazo cognitivo" OR artificialidad OR "disonancia cognitiva" 
+OR "aversión auditiva" OR "umbral de aceptación" 
+OR "correspondencia transmodal" OR "percepción multisensorial" 
+OR "interacción audio-gusto")
 \end{verbatim}
+
+\subsection*{Estrategias de Búsqueda Ajustadas e Iterativas}
+
+Debido a que la intersección estricta de los cuatro dominios (\textbf{Dominio 1 $\wedge$ 2 $\wedge$ 3 $\wedge$ 4}) resulta altamente restrictiva en algunos motores de búsqueda (p. ej., PubMed o IEEE Xplore) produciendo un número muy reducido o nulo de registros, se derivan tres estrategias de búsqueda ajustadas. Estas variantes flexibilizan el número de intersecciones (\textbf{AND}) e incorporan truncadores (\texttt{*}) para optimizar la sensibilidad y la especificidad en la recuperación de evidencia.
+
+\subsection*{Estrategia 1: Búsqueda Amplia (Alta Sensibilidad)}
+Este algoritmo busca capturar cualquier documento que aborde el valle inquietante en el contexto del audio, la voz o el habla, intersecando únicamente los Dominios 1 y 2.
+
+\textbf{Inglés:}
+\begin{verbatim}
+"uncanny valley" AND (audio OR acoustic* OR voice OR speech OR vocal)
+\end{verbatim}
+
+\textbf{Español:}
+\begin{verbatim}
+("valle inquietante" OR "valle misterioso") AND (audio OR acústi* OR voz OR habla)
+\end{verbatim}
+
+\subsection*{Estrategia 2: Búsqueda Intermedia (Recomendada)}
+Este algoritmo añade términos de procesamiento o percepción para refinar la búsqueda, combinando elementos selectos de los Dominios 3 y 4 en un solo bloque de términos para no restringir demasiado los resultados.
+
+\textbf{Inglés:}
+\begin{verbatim}
+"uncanny valley" AND (audio OR acoustic* OR voice OR speech) 
+AND (synthes* OR percept* OR psychoacoustic* OR artificial*)
+\end{verbatim}
+
+\textbf{Español:}
+\begin{verbatim}
+("valle inquietante" OR "valle misterioso") AND (audio OR acústi* OR voz OR habla) 
+AND (síntesis OR percept* OR psicoacústi* OR artificial*)
+\end{verbatim}
+
+\subsection*{Estrategia 3: Búsqueda Específica (Enfocada en métricas)}
+Para identificar literatura altamente técnica enfocada en análisis de señal en voces del valle inquietante, se intersecan los Dominios 1, 2 y 3 utilizando menos palabras clave.
+
+\textbf{Inglés:}
+\begin{verbatim}
+"uncanny valley" AND (audio OR voice OR speech) 
+AND (MFCC OR jitter OR shimmer OR "signal processing")
+\end{verbatim}
+
+\textbf{Español:}
+\begin{verbatim}
+("valle inquietante" OR "valle misterioso") AND (audio OR voz OR habla) 
+AND (MFCC OR jitter OR shimmer OR "procesamiento de señal")
+\end{verbatim}
+
