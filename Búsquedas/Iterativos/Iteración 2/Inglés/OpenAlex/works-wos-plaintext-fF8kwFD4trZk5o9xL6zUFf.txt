@@ -1,0 +1,1391 @@
+FN OpenAlex
+VR 1.0
+PT J
+AU Melissa Avdeeff
+AF Melissa Avdeeff
+TI Artificial Intelligence &amp; Popular Music: SKYGGE, Flow Machines, and the Audio Uncanny Valley
+SO Arts
+LA English
+DT Article
+C1 [Melissa Avdeeff] Coventry University, GB
+C3 Coventry University, GB
+RP Melissa Avdeeff (corresponding author), Coventry University, GB
+RI Melissa Avdeeff/https://openalex.org/A5043295004
+OI Melissa Avdeeff/0000-0003-2474-6053
+FU 
+CT 53
+NR 25
+PU Multidisciplinary Digital Publishing Institute
+SN 2076-0752
+EI 2076-0752
+PD OCT
+PY 2019
+VL 8
+IS 4
+BP 130
+EP 130
+DI 10.3390/arts8040130
+PG 1
+PM
+OA gold
+DA 2026-08-17
+ER
+
+PT P
+AU Mark Grimshaw
+AF Mark Grimshaw
+TI The audio Uncanny Valley: Sound, fear and the horror game
+SO UBIR (University of Greater Manchester)
+LA English
+DT Conference-paper
+C1 [Mark Grimshaw] Institut für Medien- und Kommunikationspolitik, DE
+C3 Institut für Medien- und Kommunikationspolitik, DE
+RP Mark Grimshaw (corresponding author), Institut für Medien- und Kommunikationspolitik, DE
+RI Mark Grimshaw/https://openalex.org/A5081439561
+OI Mark Grimshaw/0000-0003-0485-6087
+FU 
+CT 40
+NR 21
+PU University of Greater Manchester
+SN
+EI
+PD SEP
+PY 2009
+VL
+IS
+BP 21
+EP 26
+DI 
+PG 6
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT J
+AU Darragh Higgins
+   Katja Zibrek
+   João P. Cabral
+   Dónal Egan
+   Rachel McDonnell
+AF Darragh Higgins
+   Katja Zibrek
+   João P. Cabral
+   Dónal Egan
+   Rachel McDonnell
+TI Sympathy for the digital: Influence of synthetic voice on affinity, social presence and empathy for photorealistic virtual humans
+SO Computers & Graphics
+LA English
+DT Article
+C1 [Darragh Higgins] Trinity College Dublin, IE
+   [Katja Zibrek] Institut national de recherche en sciences et technologies du numérique, FR
+   [Katja Zibrek] Centre Inria de l'Université de Rennes, FR
+   [João P. Cabral] Trinity College Dublin, IE
+   [Dónal Egan] Trinity College Dublin, IE
+   [Rachel McDonnell] Trinity College Dublin, IE
+C3 Institut national de recherche en sciences et technologies du numérique, FR; Trinity College Dublin, IE; Centre Inria de l'Université de Rennes, FR
+RP Rachel McDonnell (corresponding author), Trinity College Dublin, IE
+RI Darragh Higgins/https://openalex.org/A5021935365, Katja Zibrek/https://openalex.org/A5039000254, João P. Cabral/https://openalex.org/A5001405685, Dónal Egan/https://openalex.org/A5044854524, Rachel McDonnell/https://openalex.org/A5079301210
+OI Darragh Higgins/0000-0003-1008-0051, Katja Zibrek/0000-0002-0204-3472, João P. Cabral/0000-0002-9298-1787, Dónal Egan/0000-0001-6491-9575, Rachel McDonnell/0000-0002-1957-2506
+FU 
+CT 78
+NR 61
+PU Elsevier BV
+SN 0097-8493
+EI 0097-8493
+PD MAR
+PY 2022
+VL 104
+IS
+BP 116
+EP 128
+DI 10.1016/j.cag.2022.03.009
+PG 13
+PM
+OA hybrid
+DA 2026-08-17
+ER
+
+PT J
+AU William D. Weisman
+   Jorge Peña
+AF William D. Weisman
+   Jorge Peña
+TI Face the Uncanny: The Effects of Doppelganger Talking Head Avatars on Affect-Based Trust Toward Artificial Intelligence Technology are Mediated by Uncanny Valley Perceptions
+SO Cyberpsychology Behavior and Social Networking
+LA English
+DT Article
+C1 [William D. Weisman] University of California, Davis, US
+   [Jorge Peña] University of California, Davis, US
+C3 University of California, Davis, US
+RP Jorge Peña (corresponding author), University of California, Davis, US
+RI William D. Weisman/https://openalex.org/A5063708272, Jorge Peña/https://openalex.org/A5050365567
+OI Jorge Peña/0000-0002-0025-4436
+FU 
+CT 48
+NR 29
+PU Mary Ann Liebert, Inc.
+SN 2152-2715
+EI 2152-2715
+PD MAR
+PY 2021
+VL 24
+IS 3
+BP 182
+EP 187
+DI 10.1089/cyber.2020.0175
+PG 6
+PM 33646048
+OA closed
+DA 2026-08-17
+ER
+
+PT J
+AU Melissa Avdeeff
+AF Melissa Avdeeff
+TI Artificial Intelligence & Popular Music: SKYGGE, Flow Machines, and the Audio Uncanny Valley
+SO
+LA English
+DT Article
+C1 [Melissa Avdeeff]
+C3 
+RP Melissa Avdeeff (corresponding author), None, None
+RI Melissa Avdeeff/https://openalex.org/A5043295004
+OI Melissa Avdeeff/0000-0003-2474-6053
+FU 
+CT 9
+NR 0
+PU
+SN
+EI
+PD JUL
+PY 2019
+VL
+IS
+BP
+EP
+DI 
+PG 
+PM
+OA closed
+DA 2026-08-17
+ER
+
+PT J
+AU Nidhi Mishra
+   Manoj Ramanathan
+   Gauri Tulsulkar
+   Nadia Magneat Thalmann
+AF Nidhi Mishra
+   Manoj Ramanathan
+   Gauri Tulsulkar
+   Nadia Magneat Thalmann
+TI Uncanny valley for interactive social agents: an experimental study
+SO Virtual Reality & Intelligent Hardware
+LA English
+DT Article
+C1 [Nidhi Mishra] Nanyang Technological University, SG
+   [Manoj Ramanathan] Nanyang Technological University, SG
+   [Gauri Tulsulkar] Nanyang Technological University, SG
+   [Nadia Magneat Thalmann] University of Geneva, CH
+   [Nadia Magneat Thalmann] Nanyang Technological University, SG
+C3 Nanyang Technological University, SG; University of Geneva, CH
+RP Manoj Ramanathan (corresponding author), Nanyang Technological University, SG
+RI Nidhi Mishra/https://openalex.org/A5010247793, Manoj Ramanathan/https://openalex.org/A5077871771, Gauri Tulsulkar/https://openalex.org/A5070677381, Nadia Magneat Thalmann/https://openalex.org/A5102496209
+OI Nidhi Mishra/0000-0002-6028-7723, Manoj Ramanathan/0000-0001-5860-5342
+FU 
+CT 20
+NR 68
+PU Elsevier BV
+SN 2096-5796
+EI 2096-5796
+PD OCT
+PY 2022
+VL 4
+IS 5
+BP 393
+EP 405
+DI 10.1016/j.vrih.2022.08.003
+PG 13
+PM
+OA diamond
+DA 2026-08-17
+ER
+
+PT J
+AU Alexander Diel
+   Michael B. Lewis
+AF Alexander Diel
+   Michael B. Lewis
+TI Deviation from typical organic voices best explains a vocal uncanny valley
+SO Computers in Human Behavior Reports
+LA English
+DT Article
+C1 [Alexander Diel] University of Duisburg-Essen, DE
+   [Alexander Diel] Cardiff University, GB
+   [Michael B. Lewis] Cardiff University, GB
+C3 Cardiff University, GB; University of Duisburg-Essen, DE
+RP Alexander Diel (corresponding author), University of Duisburg-Essen, DE
+RI Alexander Diel/https://openalex.org/A5041164084, Michael B. Lewis/https://openalex.org/A5068951835
+OI Alexander Diel/0000-0002-4362-8856, Michael B. Lewis/0000-0002-5735-5318
+FU 
+CT 11
+NR 78
+PU Elsevier BV
+SN 2451-9588
+EI 2451-9588
+PD MAY
+PY 2024
+VL 14
+IS
+BP 100430
+EP 100430
+DI 10.1016/j.chbr.2024.100430
+PG 1
+PM
+OA gold
+DA 2026-08-17
+ER
+
+PT J
+AU Costanza Scaffidi Abbate
+   Luca Taddeo
+   Santo Di Nuovo
+AF Costanza Scaffidi Abbate
+   Luca Taddeo
+   Santo Di Nuovo
+TI Humanoid interfaces in artificial intelligence-based language learning devices: Possible ‘Uncanny Valley’ effects?
+SO Acta Psychologica
+LA English
+DT Article
+C1 [Costanza Scaffidi Abbate] University of Palermo, IT
+   [Luca Taddeo] University of Palermo, IT
+   [Santo Di Nuovo] University of Catania, IT
+C3 University of Catania, IT; University of Palermo, IT
+RP Costanza Scaffidi Abbate (corresponding author), University of Palermo, IT
+RI Costanza Scaffidi Abbate/https://openalex.org/A5075017295, Luca Taddeo/https://openalex.org/A5117118692, Santo Di Nuovo/https://openalex.org/A5084273559
+OI Costanza Scaffidi Abbate/0000-0001-7898-188X, Santo Di Nuovo/0000-0001-6086-7624
+FU 
+CT 6
+NR 55
+PU Elsevier BV
+SN 0001-6918
+EI 0001-6918
+PD APR
+PY 2025
+VL 256
+IS
+BP 104997
+EP 104997
+DI 10.1016/j.actpsy.2025.104997
+PG 1
+PM 40215788
+OA gold
+DA 2026-08-17
+ER
+
+PT J
+AU Sophie J. Nightingale
+   Hany Farid
+AF Sophie J. Nightingale
+   Hany Farid
+TI AI-synthesized faces are indistinguishable from real faces and more trustworthy
+SO Proceedings of the National Academy of Sciences
+LA English
+DT Article
+C1 [Sophie J. Nightingale] Lancaster University, GB
+   [Hany Farid] University of California, Berkeley, US
+C3 Lancaster University, GB; University of California, Berkeley, US
+RP Sophie J. Nightingale (corresponding author), Lancaster University, GB
+RI Sophie J. Nightingale/https://openalex.org/A5046947058, Hany Farid/https://openalex.org/A5102969395
+OI Sophie J. Nightingale/0000-0002-6779-9203, Hany Farid/0000-0002-6095-8339
+FU 
+CT 373
+NR 14
+PU National Academy of Sciences
+SN 0027-8424
+EI 0027-8424
+PD FEB
+PY 2022
+VL 119
+IS 8
+BP
+EP
+DI 10.1073/pnas.2120481119
+PG 
+PM 35165187
+OA hybrid
+DA 2026-08-17
+ER
+
+PT P
+AU Alexander Diel
+   Michael B. Lewis
+AF Alexander Diel
+   Michael B. Lewis
+TI The vocal uncanny valley: Deviation from typical organic voices best explains uncanniness.
+SO Research Square
+LA English
+DT Preprint
+C1 [Alexander Diel] Cardiff University, GB
+   [Michael B. Lewis] Cardiff University, GB
+C3 Cardiff University, GB
+RP Alexander Diel (corresponding author), Cardiff University, GB
+RI Alexander Diel/https://openalex.org/A5041164084, Michael B. Lewis/https://openalex.org/A5068951835
+OI Alexander Diel/0000-0002-4362-8856, Michael B. Lewis/0000-0002-5735-5318
+FU 
+CT 1
+NR 60
+PU
+SN
+EI
+PD APR
+PY 2023
+VL
+IS
+BP
+EP
+DI 10.21203/rs.3.rs-2784067/v1
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT J
+AU Lipeng Cui
+   Jiarui Liu
+AF Lipeng Cui
+   Jiarui Liu
+TI Virtual Human: A Comprehensive Survey on Academic and Applications
+SO IEEE Access
+LA English
+DT Article
+C1 [Lipeng Cui] China Telecom (China), CN
+   [Lipeng Cui] China Telecom
+   [Jiarui Liu] China Telecom (China), CN
+   [Jiarui Liu] China Telecom
+C3 China Telecom; China Telecom (China), CN
+RI Lipeng Cui/https://openalex.org/A5023299223, Jiarui Liu/https://openalex.org/A5100752423
+OI Lipeng Cui/0000-0002-8646-5903, Jiarui Liu/0000-0001-6884-569X
+FU 
+CT 53
+NR 109
+PU Institute of Electrical and Electronics Engineers
+SN 2169-3536
+EI 2169-3536
+PD JAN
+PY 2023
+VL 11
+IS
+BP 123830
+EP 123845
+DI 10.1109/access.2023.3329573
+PG 16
+PM
+OA gold
+DA 2026-08-17
+ER
+
+PT J
+AU Yair Valbuena
+   Álvaro Uribe-Quevedo
+   Alexandra Velasco-Vivas
+AF Yair Valbuena
+   Álvaro Uribe-Quevedo
+   Alexandra Velasco-Vivas
+TI Audio effects on haptics perception during drilling simulation
+SO Ingeniería Investigación y Desarrollo
+LA English
+DT Article
+C1 [Yair Valbuena] Military University Nueva Granada, CO
+   [Álvaro Uribe-Quevedo] Military University Nueva Granada, CO
+   [Alexandra Velasco-Vivas] Military University Nueva Granada, CO
+C3 Military University Nueva Granada, CO
+RI Yair Valbuena/https://openalex.org/A5071482341, Álvaro Uribe-Quevedo/https://openalex.org/A5010849662, Alexandra Velasco-Vivas/https://openalex.org/A5027596772
+OI Álvaro Uribe-Quevedo/0000-0002-6728-3848
+FU 
+CT 2
+NR 33
+PU Pedagogical and Technological University of Colombia
+SN 1900-771X
+EI 1900-771X
+PD JUL
+PY 2017
+VL 17
+IS 2
+BP 6
+EP 15
+DI 10.19053/1900771x.v17.n2.2017.7179
+PG 10
+PM
+OA diamond
+DA 2026-08-17
+ER
+
+PT P
+AU Alice Baird
+   Emilia Parada‐Cabaleiro
+   Simone Hantke
+   Felix Burkhardt
+   Nicholas Cummins
+   Björn W. Schuller
+AF Alice Baird
+   Emilia Parada‐Cabaleiro
+   Simone Hantke
+   Felix Burkhardt
+   Nicholas Cummins
+   Björn W. Schuller
+TI The Perception and Analysis of the Likeability and Human Likeness of Synthesized Speech
+SO
+LA English
+DT Conference-paper
+C1 [Alice Baird] University of Augsburg, DE
+   [Emilia Parada‐Cabaleiro] University of Augsburg, DE
+   [Simone Hantke] Technical University of Munich, DE
+   [Felix Burkhardt] Deutsche Telekom (Germany), DE
+   [Nicholas Cummins] University of Augsburg, DE
+   [Björn W. Schuller] Imperial College London, GB
+C3 Deutsche Telekom (Germany), DE; Technical University of Munich, DE; University of Augsburg, DE; Imperial College London, GB
+RI Alice Baird/https://openalex.org/A5030891676, Emilia Parada‐Cabaleiro/https://openalex.org/A5073718976, Simone Hantke/https://openalex.org/A5067527166, Felix Burkhardt/https://openalex.org/A5019602951, Nicholas Cummins/https://openalex.org/A5090485343, Björn W. Schuller/https://openalex.org/A5043060302
+OI Alice Baird/0000-0002-7003-5650, Emilia Parada‐Cabaleiro/0000-0003-1843-3632, Simone Hantke/0000-0002-9606-2913, Felix Burkhardt/0000-0002-2689-0545, Nicholas Cummins/0000-0002-1178-917X, Björn W. Schuller/0000-0002-6478-8699
+FU 
+CT 35
+NR 27
+PU
+SN
+EI
+PD AUG
+PY 2018
+VL
+IS
+BP 2863
+EP 2867
+DI 10.21437/interspeech.2018-1093
+PG 5
+PM
+OA closed
+DA 2026-08-17
+ER
+
+PT J
+AU Katharina Kühne
+   Martin H. Fischer
+   Yuefang Zhou
+AF Katharina Kühne
+   Martin H. Fischer
+   Yuefang Zhou
+TI The Human Takes It All: Humanlike Synthesized Voices Are Perceived as Less Eerie and More Likable. Evidence From a Subjective Ratings Study
+SO Frontiers in Neurorobotics
+LA English
+DT Article
+C1 [Katharina Kühne] University of Potsdam, DE
+   [Martin H. Fischer] University of Potsdam, DE
+   [Yuefang Zhou] University of Potsdam, DE
+C3 University of Potsdam, DE
+RP Katharina Kühne (corresponding author), University of Potsdam, DE
+RI Katharina Kühne/https://openalex.org/A5062882356, Martin H. Fischer/https://openalex.org/A5048822179, Yuefang Zhou/https://openalex.org/A5081437704
+OI Martin H. Fischer/0000-0003-3818-7272, Yuefang Zhou/0000-0003-3489-2900
+FU 
+CT 124
+NR 102
+PU Frontiers Media
+SN 1662-5218
+EI 1662-5218
+PD DEC
+PY 2020
+VL 14
+IS
+BP 593732
+EP 593732
+DI 10.3389/fnbot.2020.593732
+PG 1
+PM 33390923
+OA gold
+DA 2026-08-17
+ER
+
+PT P
+AU Zhixin Li
+   Ying Xu
+AF Zhixin Li
+   Ying Xu
+TI Designing a realistic peer-like embodied conversational agent for supporting children's storytelling
+SO arXiv (Cornell University)
+LA English
+DT Preprint
+C1 [Zhixin Li]
+   [Ying Xu]
+C3 
+RI Zhixin Li/https://openalex.org/A5100701695, Ying Xu/https://openalex.org/A5101535733
+OI Zhixin Li/0000-0002-5313-6134, Ying Xu/0000-0001-7722-4385
+FU 
+CT 5
+NR 0
+PU Cornell University
+SN 2331-8422
+EI 2331-8422
+PD APR
+PY 2023
+VL
+IS
+BP
+EP
+DI 10.48550/arxiv.2304.09399
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT P
+AU Eason Chen
+   Chen-Yu Lin
+   Yu-Kai Huang
+   Xinyi Tang
+   Aprille Xi
+   Jionghao Lin
+   Kenneth R. Koedinger
+AF Eason Chen
+   Chen-Yu Lin
+   Yu-Kai Huang
+   Xinyi Tang
+   Aprille Xi
+   Jionghao Lin
+   Kenneth R. Koedinger
+TI VTutor: An Animated Pedagogical Agent SDK that Provide Real Time Multi-model Feedback
+SO Communications in computer and information science
+LA English
+DT Conference-paper
+C1 [Eason Chen] Carnegie Mellon University, US
+   [Chen-Yu Lin] New York University, US
+   [Yu-Kai Huang] Carnegie Mellon University, US
+   [Xinyi Tang] Carnegie Mellon University, US
+   [Aprille Xi] Carnegie Mellon University, US
+   [Jionghao Lin] Carnegie Mellon University, US
+   [Jionghao Lin] University of Hong Kong, HK
+   [Kenneth R. Koedinger] Carnegie Mellon University, US
+C3 New York University, US; University of Hong Kong, HK; Carnegie Mellon University, US
+RP Eason Chen (corresponding author), Carnegie Mellon University, US
+RI Eason Chen/https://openalex.org/A5009929815, Chen-Yu Lin/https://openalex.org/A5101734829, Yu-Kai Huang/https://openalex.org/A5063460242, Xinyi Tang/https://openalex.org/A5041117574, Aprille Xi/https://openalex.org/A5116188227, Jionghao Lin/https://openalex.org/A5021833341, Kenneth R. Koedinger/https://openalex.org/A5062550465
+OI Eason Chen/0000-0003-1486-8559, Chen-Yu Lin/0000-0001-9323-3038, Yu-Kai Huang/0000-0003-1736-8701, Jionghao Lin/0000-0003-3320-3907, Kenneth R. Koedinger/0000-0002-5850-4768
+FU 
+CT 6
+NR 22
+PU Springer Science+Business Media
+SN 1865-0929
+EI 1865-0929
+PD JAN
+PY 2025
+VL
+IS
+BP 152
+EP 159
+DI 10.1007/978-3-031-99267-4_19
+PG 8
+PM
+OA closed
+DA 2026-08-17
+ER
+
+PT P
+AU Maria Smedegård Andersen
+   Gunver Majgaard
+AF Maria Smedegård Andersen
+   Gunver Majgaard
+TI Generative AI and the Uncanny Valley in Chatbot Design
+SO Lecture notes in computer science
+LA English
+DT Conference-paper
+C1 [Maria Smedegård Andersen] University of Southern Denmark, DK
+   [Gunver Majgaard] University of Southern Denmark, DK
+C3 University of Southern Denmark, DK
+RP Gunver Majgaard (corresponding author), University of Southern Denmark, DK
+RI Maria Smedegård Andersen/https://openalex.org/A5103054646, Gunver Majgaard/https://openalex.org/A5021766788
+OI Maria Smedegård Andersen/0000-0002-8206-4221, Gunver Majgaard/0000-0001-5203-3224
+FU 
+CT 0
+NR 8
+PU Springer Science+Business Media
+SN 0302-9743
+EI 0302-9743
+PD JAN
+PY 2026
+VL
+IS
+BP 175
+EP 189
+DI 10.1007/978-3-032-30860-3_12
+PG 15
+PM
+OA closed
+DA 2026-08-17
+ER
+
+PT J
+AU Ariel Yixuan Liu
+AF Ariel Yixuan Liu
+TI The Psychoacoustics of Unease: A Comparison Between Granular and Physical Modeling Synthesis
+SO Communications in Humanities Research
+LA
+DT Article
+C1 [Ariel Yixuan Liu]
+C3 
+RP Ariel Yixuan Liu (corresponding author), None, None
+RI Ariel Yixuan Liu/https://openalex.org/A5120160903
+OI 
+FU 
+CT 0
+NR 0
+PU
+SN 2753-7064
+EI 2753-7064
+PD OCT
+PY 2025
+VL 89
+IS 1
+BP 159
+EP 165
+DI 10.54254/2753-7064/2025.km28806
+PG 7
+PM
+OA hybrid
+DA 2026-08-17
+ER
+
+PT P
+AU Rodion Sorokin
+AF Rodion Sorokin
+TI Crossing the Uncanny Valley through Behavioral Authenticity: Synthesizing Photorealistic Avatars from Multi-Modal Personality Models
+SO SSRN Electronic Journal
+LA English
+DT Preprint
+C1 [Rodion Sorokin] University of Fort Lauderdale, US
+   [Rodion Sorokin] Capsugel (United States), US
+C3 Capsugel (United States), US; University of Fort Lauderdale, US
+RP Rodion Sorokin (corresponding author), University of Fort Lauderdale, US
+RI Rodion Sorokin/https://openalex.org/A5120265972
+OI 
+FU 
+CT 0
+NR 0
+PU RELX Group (Netherlands)
+SN 1556-5068
+EI 1556-5068
+PD JAN
+PY 2025
+VL
+IS
+BP
+EP
+DI 10.2139/ssrn.5728582
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Sorokin, Rodion
+AF Sorokin, Rodion
+TI Crossing the Uncanny Valley through Behavioral Authenticity: Synthesizing Photorealistic Avatars from Multi-Modal Personality Models.
+SO Zenodo (CERN European Organization for Nuclear Research)
+LA
+DT Other
+C1 [Sorokin, Rodion] Capsugel (United States), US
+C3 Capsugel (United States), US
+RP Sorokin, Rodion (corresponding author), Capsugel (United States), US
+RI 
+OI 
+FU 
+CT 0
+NR 0
+PU European Organization for Nuclear Research
+SN
+EI
+PD SEP
+PY 2025
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.17567366
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Sorokin, Rodion
+AF Sorokin, Rodion
+TI Crossing the Uncanny Valley through Behavioral Authenticity: Synthesizing Photorealistic Avatars from Multi-Modal Personality Models.
+SO Zenodo (CERN European Organization for Nuclear Research)
+LA
+DT Other
+C1 [Sorokin, Rodion] Capsugel (United States), US
+C3 Capsugel (United States), US
+RP Sorokin, Rodion (corresponding author), Capsugel (United States), US
+RI 
+OI 
+FU 
+CT 0
+NR 0
+PU European Organization for Nuclear Research
+SN
+EI
+PD SEP
+PY 2025
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.17567367
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT J
+AU Jan Stasieńko
+AF Jan Stasieńko
+TI Między singularity i uncanny valley – pornografia wspierana przez sztuczną inteligencję a estetyka i narracja „obcości”
+SO Przegląd Kulturoznawczy
+LA English
+DT Article
+C1 [Jan Stasieńko] AGH University of Krakow, PL
+C3 AGH University of Krakow, PL
+RP Jan Stasieńko (corresponding author), AGH University of Krakow, PL
+RI Jan Stasieńko/https://openalex.org/A5015632498
+OI Jan Stasieńko/0000-0003-3444-696X
+FU 
+CT 0
+NR 20
+PU Wydawnictwo Uniwersytetu Jagiellońskiego
+SN 1895-975X
+EI 1895-975X
+PD AUG
+PY 2024
+VL
+IS 2 (60)
+BP 285
+EP 306
+DI 10.4467/20843860pk.24.018.20329
+PG 22
+PM
+OA diamond
+DA 2026-08-17
+ER
+
+PT J
+AU Yang Hu
+AF Yang Hu
+TI When Robots Become More Human: Emotional Disruption and the Boundaries of Social Acceptance
+SO AI & Future Society
+LA
+DT Article
+C1 [Yang Hu] National University of Malaysia, MY
+C3 National University of Malaysia, MY
+RP Yang Hu (corresponding author), National University of Malaysia, MY
+RI Yang Hu/https://openalex.org/A5124893319
+OI 
+FU 
+CT 1
+NR 1
+PU
+SN 3053-4011
+EI 3053-4011
+PD FEB
+PY 2026
+VL 2
+IS 1
+BP 7
+EP 10
+DI 10.63802/afs.v2.i1.215
+PG 4
+PM
+OA hybrid
+DA 2026-08-17
+ER
+
+PT P
+AU Eason Chen
+   Chen-Yu Lin
+   Yu-Kai Huang
+   Xinyi Tang
+   Aprille Xi
+   Jionghao Lin
+   Kenneth R. Koedinger
+AF Eason Chen
+   Chen-Yu Lin
+   Yu-Kai Huang
+   Xinyi Tang
+   Aprille Xi
+   Jionghao Lin
+   Kenneth R. Koedinger
+TI VTutor: An Animated Pedagogical Agent SDK that Provide Real Time Multi-Model Feedback
+SO arXiv (Cornell University)
+LA English
+DT Preprint
+C1 [Eason Chen]
+   [Chen-Yu Lin]
+   [Yu-Kai Huang]
+   [Xinyi Tang]
+   [Aprille Xi]
+   [Jionghao Lin]
+   [Kenneth R. Koedinger]
+C3 
+RI Eason Chen/https://openalex.org/A5009929815, Chen-Yu Lin/https://openalex.org/A5101734829, Yu-Kai Huang/https://openalex.org/A5063460242, Xinyi Tang/https://openalex.org/A5041117574, Aprille Xi/https://openalex.org/A5116188227, Jionghao Lin/https://openalex.org/A5021833341, Kenneth R. Koedinger/https://openalex.org/A5062550465
+OI Eason Chen/0000-0003-1486-8559, Chen-Yu Lin/0000-0001-9323-3038, Yu-Kai Huang/0000-0003-1736-8701, Jionghao Lin/0000-0003-3320-3907, Kenneth R. Koedinger/0000-0002-5850-4768
+FU 
+CT 0
+NR 0
+PU Cornell University
+SN 2331-8422
+EI 2331-8422
+PD MAY
+PY 2025
+VL
+IS
+BP
+EP
+DI 10.48550/arxiv.2505.06676
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT D
+AU Raya Sengupta
+AF Raya Sengupta
+TI Generative AI and creative labour : reshaping the role of the designer
+SO LUTPub (LUT University)
+LA English
+DT Dissertation
+C1 [Raya Sengupta]
+C3 
+RP Raya Sengupta (corresponding author), None, None
+RI Raya Sengupta/https://openalex.org/A5136526028
+OI 
+FU 
+CT 0
+NR 0
+PU Lappeenranta-Lahti University of Technology
+SN
+EI
+PD JAN
+PY 2026
+VL
+IS
+BP
+EP
+DI 
+PG 
+PM
+OA closed
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Danish AI: Bridging the Localization Gap
+SO Open MIND
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5133978727, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU
+SN
+EI
+PD APR
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19646617
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Danish AI: Bridging the Localization Gap
+SO Zenodo (CERN European Organization for Nuclear Research)
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5133978727, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU European Organization for Nuclear Research
+SN
+EI
+PD APR
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19646618
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT J
+AU Vesna Perić
+AF Vesna Perić
+TI Generative arts and digital likenesses: Art of cinema in the age of digital reproduction
+SO Kultura
+LA English
+DT Article
+C1 [Vesna Perić]
+C3 
+RP Vesna Perić (corresponding author), None, None
+RI Vesna Perić/https://openalex.org/A5102373566
+OI 
+FU 
+CT 0
+NR 10
+PU
+SN 0023-5164
+EI 0023-5164
+PD JAN
+PY 2024
+VL
+IS 184
+BP 107
+EP 124
+DI 10.5937/kultura2484107p
+PG 18
+PM
+OA diamond
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 732: Mastering Your Sound: AI EQ and the Perfect Vocal Chain
+SO Open MIND
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5128791034, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU
+SN
+EI
+PD FEB
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19360976
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 732: Mastering Your Sound: AI EQ and the Perfect Vocal Chain
+SO Zenodo (CERN European Organization for Nuclear Research)
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5128791034, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU European Organization for Nuclear Research
+SN
+EI
+PD FEB
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19360975
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 748: Evolution of the Machine: The Future of Our Show
+SO Zenodo (CERN European Organization for Nuclear Research)
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5128791034, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU European Organization for Nuclear Research
+SN
+EI
+PD FEB
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19361050
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 748: Evolution of the Machine: The Future of Our Show
+SO Open MIND
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5128791034, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU
+SN
+EI
+PD FEB
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19361049
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 2590: How Disfluency Detection Models Clean Up Speech
+SO Open MIND
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5136097124, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU
+SN
+EI
+PD MAY
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.20183995
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 2590: How Disfluency Detection Models Clean Up Speech
+SO Zenodo (CERN European Organization for Nuclear Research)
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5136097124, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU European Organization for Nuclear Research
+SN
+EI
+PD MAY
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.20183996
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 132: Can AI Map Your House Just by Looking Around?
+SO Zenodo (CERN European Organization for Nuclear Research)
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5128791034, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU European Organization for Nuclear Research
+SN
+EI
+PD JAN
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19357869
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+AF Daniel Rosehill
+   Gemini 3.1 (Flash)
+   Chatterbox TTS
+TI Ep. 132: Can AI Map Your House Just by Looking Around?
+SO Open MIND
+LA English
+DT Other
+C1 [Daniel Rosehill] Prompt (Canada), CA
+   [Gemini 3.1 (Flash)] Google (United States), US
+   [Gemini 3.1 (Flash)] Google DeepMind (United Kingdom), GB
+   [Chatterbox TTS] Renewable Energy Systems (United States), US
+C3 Prompt (Canada), CA; Renewable Energy Systems (United States), US; Google DeepMind (United Kingdom), GB; Google (United States), US
+RI Daniel Rosehill/https://openalex.org/A5128325680, Gemini 3.1 (Flash)/https://openalex.org/A5128791034, Chatterbox TTS/https://openalex.org/A5128778162
+OI 
+FU 
+CT 0
+NR 0
+PU
+SN
+EI
+PD JAN
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.5281/zenodo.19357868
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT U
+AU Ren Xu
+   Jonathan Giron
+   Justine Saint-Aubert
+AF Ren Xu
+   Jonathan Giron
+   Justine Saint-Aubert
+TI Editorial: Unlocking the potential of XR: shaping a pro-social metaverse
+SO Frontiers in Virtual Reality
+LA
+DT Editorial
+C1 [Ren Xu] Hochschule Campus Wien, AT
+   [Ren Xu] Pädagogische Hochschule Wien, AT
+   [Jonathan Giron] Brandman University, US
+   [Justine Saint-Aubert] Centre Inria de l'Université de Rennes, FR
+C3 Pädagogische Hochschule Wien, AT; Brandman University, US; Centre Inria de l'Université de Rennes, FR; Hochschule Campus Wien, AT
+RP Ren Xu (corresponding author), Hochschule Campus Wien, AT
+RI Ren Xu/https://openalex.org/A5122902633, Jonathan Giron/https://openalex.org/A5034771267, Justine Saint-Aubert/https://openalex.org/A5015606892
+OI Jonathan Giron/0000-0001-9200-7004, Justine Saint-Aubert/0000-0001-8412-653X
+FU 
+CT 0
+NR 0
+PU Frontiers Media
+SN 2673-4192
+EI 2673-4192
+PD MAY
+PY 2026
+VL 7
+IS
+BP
+EP
+DI 10.3389/frvir.2026.1863245
+PG 
+PM
+OA gold
+DA 2026-08-17
+ER
+
+PT U
+AU Andrew James McFadzean
+AF Andrew James McFadzean
+TI Book review
+SO The Bottom Line Managing Library Finances
+LA English
+DT Book-review
+C1 [Andrew James McFadzean] IP Australia, AU
+C3 IP Australia, AU
+RP Andrew James McFadzean (corresponding author), IP Australia, AU
+RI Andrew James McFadzean/https://openalex.org/A5098928386
+OI 
+FU 
+CT 0
+NR 2
+PU Emerald Publishing Limited
+SN 0888-045X
+EI 0888-045X
+PD MAY
+PY 2024
+VL 37
+IS 2
+BP 238
+EP 252
+DI 10.1108/bl-07-2024-231
+PG 15
+PM
+OA bronze
+DA 2026-08-17
+ER
+
+PT J
+AU Matthew Wilson Smith
+AF Matthew Wilson Smith
+TI The Womb of Virtuality: From Plato to Posthumanism
+SO PAJ A Journal of Performance and Art
+LA English
+DT Article
+C1 [Matthew Wilson Smith]
+C3 
+RP Matthew Wilson Smith (corresponding author), None, None
+RI Matthew Wilson Smith/https://openalex.org/A5098008065
+OI 
+FU 
+CT 0
+NR 0
+PU The MIT Press
+SN 1520-281X
+EI 1520-281X
+PD MAY
+PY 2024
+VL 46
+IS 2
+BP 1
+EP 16
+DI 10.1162/pajj_a_00706
+PG 16
+PM
+OA closed
+DA 2026-08-17
+ER
+

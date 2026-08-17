@@ -1,34 +1,80 @@
 \section{Reporte de resultados de la búsqueda sistematizada}
 
-\textit{Ejecuta los algoritmos en PubMed, BVS, Dimensions, OpenAlex (mínimo), Scopus/WoS y Google Scholar. Realiza la revisión de títulos, resúmenes y keywords para hacer ajustes iterativos.}
 
-\begin{table}[h!]
+\begin{table}[htbp]
 \centering
 \resizebox{\textwidth}{!}{
-\begin{tabular}{|p{6cm}|p{3cm}|p{3cm}|p{3cm}|}
+\begin{tabular}{|p{4.5cm}|c|c|c|c|c|c|c|c|}
 \hline
-\textbf{Algoritmo de búsqueda (incluir iteraciones)} & \textbf{Base de datos / Motor} & \textbf{Cantidad de registros} & \textbf{Fecha de búsqueda} \\
+\textbf{Algoritmo de búsqueda} & \textbf{Fecha} & \textbf{PubMed} & \textbf{BVS} & \textbf{Dimensions} & \textbf{OpenAlex} & \textbf{Scopus} & \textbf{WoS} & \textbf{G. Scholar} \\
 \hline
-\textit{Ej. Algoritmo v1 (Inglés)} & PubMed & [Cantidad] & [DD/MM/AAAA] \\
+Algoritmo General (Inglés) & 17/08/2026 & 0 & N/C & N/C & 0 & 1 & 98 & 9260 (711)* \\
 \hline
-\textit{Ej. Algoritmo v2 ajustado (Inglés)} & PubMed & [Cantidad] & [DD/MM/AAAA] \\
+Algoritmo General (Español) & 17/08/2026 & 1 & N/C & N/C & 0 & 0 & 100 & 95 (5)* \\
 \hline
-\textit{Ej. Algoritmo v1 (Español)} & BVS & [Cantidad] & [DD/MM/AAAA] \\
+Estrategia 1: Sin Percepción (Inglés) & 17/08/2026 & 0 & N/C & N/C & 3 & 1 & 98 & 9260 (711)* \\
 \hline
-& Dimensions & & \\
+Estrategia 1: Sin Percepción (Español) & 17/08/2026 & 58 & N/C & N/C & 0 & 0 & 97 & 97 (5)* \\
 \hline
-& OpenAlex & & \\
+Estrategia 2: Sin Métricas (Inglés) & 17/08/2026 & 2 & N/C & N/C & 39 & 3 & 98 & 9260 (711)* \\
 \hline
-& Scopus & & \\
+Estrategia 2: Sin Métricas (Español) & 17/08/2026 & 1 & N/C & N/C & 0 & 0 & 98 & 97 (5)* \\
 \hline
-\textit{Algoritmo en Inglés} & Web of Science & 100 & 08/07/2026 \\
+Estrategia 3: Sin Medio (Inglés) & 17/08/2026 & 0 & N/C & N/C & 0 & 1 & 100 & 9260 (711)* \\
 \hline
-\textit{Algoritmo en Español} & Web of Science & 100 & 08/07/2026 \\
+Estrategia 3: Sin Medio (Español) & 17/08/2026 & 1 & N/C & N/C & 0 & 0 & 100 & 97 (5)* \\
 \hline
-& Google Scholar & & \\
+Estrategia 4: Sin Fenómeno (Inglés) & 17/08/2026 & 348 & N/C & N/C & 1300 & 534 & 238 & 9260 (711)* \\
+\hline
+Estrategia 4: Sin Fenómeno (Español) & 17/08/2026 & 1 & N/C & N/C & 0 & 1 & 237 & 97 (5)* \\
 \hline
 \end{tabular}
 }
-\caption{Resultados de la búsqueda sistematizada}
+\caption{Resultados de la búsqueda sistematizada (Cantidad de registros por base de datos)}
 \label{tab:resultados}
 \end{table}
+
+\subsection*{Observaciones sobre la ejecución de los algoritmos (17/08/2026)}
+
+Durante la ejecución de estas iteraciones, se identificaron los siguientes comportamientos en los motores de búsqueda:
+
+\begin{itemize}
+    \item \textbf{Problemas generales de plataforma:} Las bases de datos \textbf{BVS} y \textbf{Dimensions} no cargaron o no pudieron procesar las sentencias en ninguna de las iteraciones (registrado como N/C).
+    
+    \item \textbf{Algoritmo General:} 
+    \begin{itemize}
+        \item \textbf{Inglés:} PubMed ignoró múltiples frases exactas (\textit{uncanny valley of sound, uncanny valley of voice, auditory uncanny valley, acoustic uncanny valley, uncanny perception, perceptual uncanny effect, synthetic voice uncanny valley, perceptual audio quality, psychophysical tolerance, cognitive rejection, audio-taste interaction, audio-gustatory correspondence}).
+        \item \textbf{Español:} El único registro en PubMed fue el estudio \textit{``Differences in acoustic and perceptual parameters of the voice between elderly and young women at habitual and high intensity''}.
+    \end{itemize}
+
+    \item \textbf{Estrategia 1 (Sin Percepción):}
+    \begin{itemize}
+        \item \textbf{Inglés:} Scopus identificó un registro relevante titulado \textit{``Progress in audio-driven digital human technologies''}.
+        \item \textbf{Español:} PubMed arrojó 58 resultados, pero el motor indicó que ignoró prácticamente la totalidad de las frases exactas de los dominios (ej. \textit{valle inquietante, valle de lo sintético, perturbación vocal, distorsión armónica total}, etc.), sugiriendo que la búsqueda se procesó con términos sueltos.
+    \end{itemize}
+
+    \item \textbf{Estrategia 2 (Sin Métricas):}
+    \begin{itemize}
+        \item \textbf{Inglés:} PubMed ignoró nuevamente las frases exactas del dominio perceptual y de fenómeno. Se obtuvieron pocos resultados (2 en PubMed, 3 en Scopus, 39 en OpenAlex).
+        \item \textbf{Español:} Se recuperó nuevamente el estudio \textit{``Differences in acoustic and perceptual parameters of the voice...''} en PubMed.
+    \end{itemize}
+
+    \item \textbf{Estrategia 3 (Sin Medio):}
+    \begin{itemize}
+        \item Mantuvo una tendencia muy similar al Algoritmo General, recuperando 100 resultados en WoS para ambos idiomas y el estudio comparativo de mujeres mayores/jóvenes en PubMed.
+    \end{itemize}
+
+    \item \textbf{Estrategia 4 (Sin Fenómeno):}
+    \begin{itemize}
+        \item \textbf{Inglés:} Al omitir el ``Uncanny Valley'', se recuperan grandes volúmenes de documentos técnicos 348 en PubMed, 534 en Scopus, 238 en WoS y 1300 en OpenAlex.
+        \item \textbf{Español:} Se siguió recuperando el estudio \textit{``Differences in acoustic and perceptual parameters of the voice...''}, ahora tanto en PubMed como en Scopus donde este último, fue reportado con el título bilingüe.
+    \end{itemize}
+
+    \item \textbf{Google Scholar (*):}
+    \begin{itemize}
+        \item Google Scholar mostró un comportamiento errático al procesar cadenas booleanas tan complejas, arrojando resultados virtualmente idénticos en todas las iteraciones (9,260 en inglés y alrededor de 97 en español), ignorando las exclusiones sistemáticas. Entre paréntesis se indica la cantidad de artículos identificados como \textit{Revisiones} por el motor (711 en inglés, 5 en español).
+    \end{itemize}
+\end{itemize}
+
+Además de ello de momento las exportaciones en WoS estaban fallando pero al menos para cada búsqueda se pudo obtener ya sea un archivo de exportación .ris o txt y en casos excepcionales .csv.
+

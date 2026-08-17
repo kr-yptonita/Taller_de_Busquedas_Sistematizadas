@@ -1,0 +1,131 @@
+FN OpenAlex
+VR 1.0
+PT P
+AU Shaoyang Xie
+   Xiaofeng Cong
+   Baosheng Yu
+   Zhipeng Gui
+   Jie Gui
+   Yuan Yan Tang
+   James Tin-Yau Kwok
+AF Shaoyang Xie
+   Xiaofeng Cong
+   Baosheng Yu
+   Zhipeng Gui
+   Jie Gui
+   Yuan Yan Tang
+   James Tin-Yau Kwok
+TI Toward Fine-Grained Facial Control in 3D Talking Head Generation
+SO arXiv (Cornell University)
+LA
+DT Preprint
+C1 [Shaoyang Xie]
+   [Xiaofeng Cong]
+   [Baosheng Yu]
+   [Zhipeng Gui]
+   [Jie Gui]
+   [Yuan Yan Tang]
+   [James Tin-Yau Kwok]
+C3 
+RI Shaoyang Xie/https://openalex.org/A5125662419, Xiaofeng Cong/https://openalex.org/A5100688534, Baosheng Yu/https://openalex.org/A5125660319, Zhipeng Gui/https://openalex.org/A5125625770, Jie Gui/https://openalex.org/A5125657980, Yuan Yan Tang/https://openalex.org/A5125629954, James Tin-Yau Kwok/https://openalex.org/A5139746449
+OI Xiaofeng Cong/0000-0001-8850-3507
+FU 
+CT 0
+NR 0
+PU Cornell University
+SN 2331-8422
+EI 2331-8422
+PD FEB
+PY 2026
+VL
+IS
+BP
+EP
+DI 
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT P
+AU Shaoyang Xie
+   Xiaofeng Cong
+   Baosheng Yu
+   Zhipeng Gui
+   Jie Gui
+   Yuan Yan Tang
+   James Tin-Yau Kwok
+AF Shaoyang Xie
+   Xiaofeng Cong
+   Baosheng Yu
+   Zhipeng Gui
+   Jie Gui
+   Yuan Yan Tang
+   James Tin-Yau Kwok
+TI Toward Fine-Grained Facial Control in 3D Talking Head Generation
+SO arXiv (Cornell University)
+LA
+DT Preprint
+C1 [Shaoyang Xie]
+   [Xiaofeng Cong]
+   [Baosheng Yu]
+   [Zhipeng Gui]
+   [Jie Gui]
+   [Yuan Yan Tang]
+   [James Tin-Yau Kwok]
+C3 
+RI Shaoyang Xie/https://openalex.org/A5125662419, Xiaofeng Cong/https://openalex.org/A5100688534, Baosheng Yu/https://openalex.org/A5125660319, Zhipeng Gui/https://openalex.org/A5125625770, Jie Gui/https://openalex.org/A5125657980, Yuan Yan Tang/https://openalex.org/A5125629954, James Tin-Yau Kwok/https://openalex.org/A5146612790
+OI Xiaofeng Cong/0000-0001-8850-3507
+FU 
+CT 0
+NR 0
+PU Cornell University
+SN 2331-8422
+EI 2331-8422
+PD FEB
+PY 2026
+VL
+IS
+BP
+EP
+DI 10.48550/arxiv.2602.09736
+PG 
+PM
+OA green
+DA 2026-08-17
+ER
+
+PT J
+AU Dale Hudson
+   Patricia R. Zimmermann
+AF Dale Hudson
+   Patricia R. Zimmermann
+TI Project Review: <i>SwampScapes</i>
+SO Afterimage
+LA English
+DT Article
+C1 [Dale Hudson]
+   [Patricia R. Zimmermann]
+C3 
+RI Dale Hudson/https://openalex.org/A5026090171, Patricia R. Zimmermann/https://openalex.org/A5109290338
+OI 
+FU 
+CT 0
+NR 0
+PU The Visual Studies Workshop
+SN 0300-7472
+EI 0300-7472
+PD DEC
+PY 2021
+VL 48
+IS 4
+BP 43
+EP 60
+DI 10.1525/aft.2021.48.4.43
+PG 18
+PM
+OA closed
+DA 2026-08-17
+ER
+
