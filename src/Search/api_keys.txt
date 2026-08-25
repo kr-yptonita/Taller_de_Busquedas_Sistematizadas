@@ -2,6 +2,6 @@
 # Si tienes claves para estas bases de datos, ingrésalas a continuación.
 # Si no las tienes, el script omitirá la búsqueda en esa base de datos.
 
-SCOPUS_API_KEY=
-WOS_API_KEY=
+SCOPUS_API_KEY=5c1c2a25cc5b6567ab9047929d78ab69
+WOS_API_KEY=861512e9-3332-4332-a772-9d8cd200583a
 DIMENSIONS_API_KEY=

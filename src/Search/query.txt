@@ -1,0 +1,15 @@
+("uncanny valley" OR "uncanny valley effect" OR "uncanny valley of sound" 
+OR "uncanny valley of voice" OR "auditory uncanny valley" 
+OR "acoustic uncanny valley" OR "uncanny perception" 
+OR "perceptual uncanny effect" OR "synthetic voice uncanny valley") 
+AND (audio OR "acoustic signals" OR "speech acoustics" OR "vocal acoustics" 
+OR "sound signals" OR "speech synthesis" OR "voice synthesis" 
+OR "synthetic speech" OR "synthetic voice" OR "sound synthesis" 
+OR "digital signal processing" OR "audio signal processing" 
+OR "audio processing" OR "audio modulation" OR "voice conversion") 
+AND (MFCC OR "mel-frequency cepstral coefficients" OR "spectral metrics" 
+OR "spectral envelope" OR "spectral tilt" OR "spectral distortion" 
+OR jitter OR shimmer OR "signal perturbation" 
+OR "fundamental frequency perturbation" OR "voice perturbation" 
+OR "phase distortion" OR "signal-to-noise ratio" OR SNR 
+OR "harmonic-to-noise ratio" OR HNR OR "total harmonic distortion" OR THD)

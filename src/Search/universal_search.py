@@ -12,9 +12,11 @@ except ImportError:
 # Rutas
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 API_KEYS_FILE = os.path.join(BASE_DIR, 'api_keys.txt')
-ALGORITMO_FILE = os.path.join(BASE_DIR, '..', '..', 'Reporte', 'secciones', '05_algoritmo.tex')
 BVS_FILE = os.path.join(BASE_DIR, 'bvs.ris')
-OUTPUT_FILE = os.path.join(BASE_DIR, 'resultados_totales.ris')
+RESULTS_DIR = os.path.join(BASE_DIR, 'resultados')
+if not os.path.exists(RESULTS_DIR):
+    os.makedirs(RESULTS_DIR)
+OUTPUT_FILE = os.path.join(RESULTS_DIR, 'resultados_totales.ris')
 
 def load_api_keys():
     keys = {'SCOPUS': None, 'WOS': None, 'DIMENSIONS': None}
@@ -31,24 +33,6 @@ def load_api_keys():
                     val = line.split('=', 1)[1].strip()
                     if val: keys['DIMENSIONS'] = val
     return keys
-
-def load_algorithm():
-    if not os.path.exists(ALGORITMO_FILE):
-        print(f"No se encontró el archivo de algoritmo en: {ALGORITMO_FILE}")
-        return ""
-    
-    with open(ALGORITMO_FILE, 'r', encoding='utf-8') as f:
-        content = f.read()
-        
-    # Extraer el bloque verbatim correspondiente al algoritmo en inglés
-    matches = re.findall(r'\\textbf\{Inglés[^\}]*\}\s*:\\begin\{verbatim\}(.*?)\\end\{verbatim\}', content, re.DOTALL)
-    if not matches:
-        matches = re.findall(r'\\begin\{verbatim\}(.*?)\\end\{verbatim\}', content, re.DOTALL)
-    if matches:
-        query = matches[0].replace('\n', ' ').strip()
-        query = re.sub(r'\s+', ' ', query)
-        return query
-    return ""
 
 def format_ris_entry(title, authors, year, journal, doi, abstract, db_source):
     ris = "TY  - JOUR\n"
@@ -191,9 +175,47 @@ def fetch_wos(query, api_key):
     if not api_key:
         print(" -> Saltado: No se proporcionó API Key para WoS.")
         return ""
-    # Esqueleto de consulta para Clarivate API
-    print(" -> Implementación WoS pendiente de Endpoint específico.")
-    return ""
+    results_ris = ""
+    try:
+        # Usamos woslite que es el endpoint de acceso común (Starter API)
+        url = f"https://wos-api.clarivate.com/api/woslite?databaseId=WOS&usrQuery={urllib.parse.quote(query)}&count=100&firstRecord=1"
+        headers = {'X-ApiKey': api_key, 'Accept': 'application/json'}
+        res = requests.get(url, headers=headers)
+        
+        if res.status_code == 200:
+            data = res.json()
+            records = data.get('Data', [])
+            print(f" -> Recuperados {len(records)} registros de WoS.")
+            for record in records:
+                title = ""
+                if record.get('Title', {}).get('Title'):
+                    title = record['Title']['Title'][0]
+                
+                journal = ""
+                if record.get('Source', {}).get('SourceTitle'):
+                    journal = record['Source']['SourceTitle'][0]
+                
+                doi = ""
+                if record.get('Other', {}).get('Identifier.Doi'):
+                    doi = record['Other']['Identifier.Doi'][0]
+                    
+                year = ""
+                if record.get('Source', {}).get('Published.BiblioYear'):
+                    year = record['Source']['Published.BiblioYear'][0]
+                
+                authors = record.get('Author', {}).get('Authors', [])
+                
+                abstract = ""  # Woslite rara vez devuelve abstract completo
+                results_ris += format_ris_entry(title, authors, year, journal, doi, abstract, "WoS")
+        else:
+            print(f" -> Error en WoS API: Código {res.status_code}")
+            try:
+                print(f"    Detalle: {res.json().get('message', res.text[:200])}")
+            except:
+                print(f"    Detalle: {res.text[:200]}")
+    except Exception as e:
+        print(f" -> Error en WoS: {e}")
+    return results_ris
 
 def fetch_dimensions(query, api_key):
     print("Consultando Dimensions...")
@@ -224,35 +246,70 @@ def main():
     print(" BÚSQUEDA BIBLIOMÉTRICA UNIVERSAL (RIS GENERATOR) ")
     print("==================================================")
     
-    query = load_algorithm()
-    if not query:
-        print("Error: No se pudo obtener la cadena de búsqueda del archivo 05_algoritmo.tex.")
+    query_file = os.path.join(BASE_DIR, 'query.txt')
+    if not os.path.exists(query_file):
+        with open(query_file, 'w', encoding='utf-8') as f:
+            f.write("Pega tu cadena de búsqueda aquí...")
+        print(f"Error: No se encontró el archivo '{query_file}'. Se ha creado uno vacío.")
+        print("Por favor, pega tu cadena de búsqueda en ese archivo y vuelve a ejecutar el script.")
+        return
+        
+    with open(query_file, 'r', encoding='utf-8') as f:
+        query = f.read().replace('\n', ' ').strip()
+        # Colapsar múltiples espacios
+        query = re.sub(r'\s+', ' ', query)
+        
+    if not query or query == "Pega tu cadena de búsqueda aquí...":
+        print("Error: La cadena de búsqueda en query.txt está vacía o es la por defecto.")
         return
         
     print(f"\n[+] Algoritmo cargado:\n{query[:100]}...\n")
     
+    unificar_input = input("¿Deseas unificar los resultados en un solo archivo? (s/n, por defecto 'n'): ").strip().lower()
+    unificar = (unificar_input == 's')
+    
     api_keys = load_api_keys()
     
-    final_ris = ""
+    resultados = {}
     
     # Fuentes Abiertas
-    final_ris += fetch_openalex(query)
-    final_ris += fetch_pubmed(query)
+    resultados['openalex'] = fetch_openalex(query)
+    resultados['pubmed'] = fetch_pubmed(query)
     
     # Fuentes Cerradas
-    final_ris += fetch_scopus(query, api_keys['SCOPUS'])
-    final_ris += fetch_wos(query, api_keys['WOS'])
-    final_ris += fetch_dimensions(query, api_keys['DIMENSIONS'])
+    resultados['scopus'] = fetch_scopus(query, api_keys['SCOPUS'])
+    resultados['wos'] = fetch_wos(query, api_keys['WOS'])
+    resultados['dimensions'] = fetch_dimensions(query, api_keys['DIMENSIONS'])
     
     # Fuentes Manuales
-    final_ris += read_bvs_ris()
+    resultados['bvs'] = read_bvs_ris()
     
-    if final_ris:
+    final_ris = ""
+    archivos_generados = []
+    
+    for fuente, ris_data in resultados.items():
+        if ris_data:
+            if fuente != 'bvs':
+                # Guardar archivo individual
+                file_path = os.path.join(RESULTS_DIR, f"{fuente}.ris")
+                with open(file_path, 'w', encoding='utf-8') as f:
+                    f.write(ris_data)
+                archivos_generados.append(file_path)
+            
+            if unificar:
+                final_ris += ris_data
+                
+    if archivos_generados:
+        print("\n[+] ÉXITO: Los resultados individuales se han guardado en:")
+        for path in archivos_generados:
+            print(f"  - {path}")
+            
+    if unificar and final_ris:
         with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
             f.write(final_ris)
         print(f"\n[+] ÉXITO: Los resultados unificados se han guardado en: {OUTPUT_FILE}")
         print("Puedes importar este archivo directamente en VOSviewer.")
-    else:
+    elif not archivos_generados and not final_ris:
         print("\n[-] No se encontraron resultados o hubo un error en las consultas.")
 
 if __name__ == "__main__":
